@@ -1,0 +1,15 @@
+b {color: #fbff03; font-size: 11px; font-weight: bold; font-family: monospace; letter-spacing: 0.5px;}
+.small {color: #03e2ff; font-family: monospace; font-size: 9px;}
+.s {color: #fbff03; font-family: monospace; font-size: 9px;}
+
+
+.uni {color: #49fc9d; font-size: 40px; letter-spacing: 1px; line-height: 10px;}
+
+.block_freak {background-color: #05080D; color: #DED3CC; font-size: 11px; font-style: monospace; letter-spacing: 0.6px; padding: 1px 0px 12px 5px; margin: 5px 0px 5px 0px;}
+
+
+.blank_note {
+    position: absolute;
+    transform: scale(5);
+    margin-top: -16px;
+}

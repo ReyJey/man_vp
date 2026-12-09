@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>PHP/Anki</title>
+	<link href="../man.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+
+
+	<div id="up" class="main_general_simple">
+		<h2 class="line">PHP / Anki</h2>
+
+
+		<div class="block left_menu">
+				<ul>
+					<span class="green_two_bold_big">PHP FUNDAMENTAL</span>
+					<li> <a href="#DATA AND OPERATORS" class="content_2">DATA AND TYPE</a> <span class="help"></span></li>
+					<li> <a href="#FUNCTIONS" class="content_2">OPERATORS</a> <span class="help"></span></li>
+					<li> <a href="#FUNCTIONS" class="content_2">FUNCTIONS</a> <span class="help"></span></li>
+					<li> <a href="#SESSION_COOKIE" class="content_2">SESSION / COOKIE</a> <span class="help"></span></li>
+					<li> <a href="#OTHER" class="content_2">OTHER</a> <span class="help"></span></li>
+				</ul><br>
+
+				<ul>
+					<span class="four_big">....</span>
+					<!-- <li> <a href="#DATA AND OPERATORS" class="content_2">DATA AND OPERATORS</a> <span class="help"></span></li> -->
+				</ul>
+		</div><br>
+
+
+
+
+<!-- DATA AND TYPE -->
+		<div class="block_simple">
+			<p class="p-0"><span id="DATA AND OPERATORS" class="one">DATA AND TYPE</span></p>
+			<p>
+				<span class="two_s">- Предопределенные переменные?</span> - Зарезервированные языком PHP переменные. Именна таких перем. нельзя ипользовать.<br>
+				<span class="two_s">- Какую область видимости по умолчанию имеет переменна в теле функции?</span> - Локальная область<br><br>
+
+				<span class="two_s">- Numeric strings?</span> - Тип данных. Представляет собой строку которую можно интерпретировать как число. <br><br>
+
+				<span class="two_s">- Callback/Callable<sup>[r]</sup></span> - Функции обратного вызова. Тип который создается при условии когда одной функции передается другая функция как параметер. <br>
+			</p>
+		</div><br>
+
+
+		<div class="block_simple">
+			<p class="p-0"><span id="OPERATORS" class="one">OPERATORS</span></p>
+			<p>
+				<span class="two_s">- Предопределенные переменные?</span> - Зарезервированные языком PHP переменные. Именна таких перем. нельзя ипользовать.<br>
+				<span class="two_s">- Область видимости переменной?</span> - Это способ об'явить переменную так что она будет доступна или не доступна функции.<br>
+				<span class="two_s">- Типы области видимости переменной</span> - Глобальная . Локальная<br>
+				<span class="two_s">- Что такое локальная область видимости переменной?</span> - Ограниченая обл. видимости переменной. Обратится к перем. можно только если мы находимся в ее обл. видимости.<br>
+				<span class="two_s">- Какую область видимости по умолчанию имеет переменна в теле функции?</span> - Локальная область<br><br>
+
+				<span class="two_s">- Numeric strings?</span> - Тип данных. Представляет собой строку которую можно интерпретировать как число. <br><br>
+
+				<span class="two_s">- Префиксный инкремент/декремент?  Постфиксный инкремент/декремент?</span> - * ++$a  // увеличивает $a на единицу, затем возвращает значение $a. * $a++  // возвращает значение $a, затем увеличивает $a на единицу.<br>
+				<span class="two_s">- <=></span>    - spaceship. Сравнение: если левое значение меньше чем правое, возвращает -1; если правое значение больше чем левое, возвращает 1; если значения одинаковы возвращает 0.<br>
+				<span class="two_s">- !</span> - Отрицание: Меняет false на true и наоборот.<br>
+				<span class="two_s">- &&</span> - Проверяет, истинны ли оба объединяемых выражения.<br>
+				<span class="two_s">- +$a</span> - Конвертирует в int или float.<br>
+				<span class="two_s">- -$a</span> - Смена знака.<br>
+				<span class="two_s">- === <sup>[r]</sup></span> - Тождественно равно. Возвращает true если значения и типы равны<br>
+				<span class="two_s">- **</span> - Exponentiation (возведение в степень)<br><br>
+
+				<span class="two_s">- Callback/Callable<sup>[r]</sup></span> - Функции обратного вызова. Тип который создается при условии когда одной функции передается другая функция как параметер. <br>
+			</p>
+		</div><br>
+
+
+<!-- FUNCTIONS -->
+		<div class="block_simple">
+			<p class="p-0"><span id="FUNCTIONS" class="one">FUNCTIONS</span></p>
+			<p>
+				<span class="two_s">- Definition (Prototype)</span> - Определение функции (Прототип). Формат синтаксиса языка который об`ясняет функцию.<br>
+				<span class="two_s">- Встроенные функции?</span> - Это уже написанные функции в языке PHP. Являются противоположностю пользовательских функций.<br>
+				<span class="two_s">- Обращение к функциям через переменные?</span> - Способ вызывать функцию через переменную<br>
+				<span class="two_s">- Способы передачи аргументов? </span> - <b>По значению.</b> Изменения вступают в силу только в нутри функции. <b>По ссылке</b> , знак &. Изменяет переданные аргументы за пределами функции.<br>
+				<span class="two_s">- return</span> - Оператор . Ключевое слово для возврат значения из функциы.<br><br>
+
+				<!-- Var -->
+				<span class="white_head">Var</span><br>
+				<span class="two_s">- var_dump()</span> - Вывод инфо. о переменне включая их тип и значение.<br><br>
+
+
+				<!-- String -->
+				<span class="white_head">String</span><br>
+				<span class="two_s">- number_format()</span> -  Форматирует число.<br>
+				<span class="two_s">- strcasecmp()</span> - Сравнение без учета регистра.<br>
+				<span class="two_s">- strcmp()</span> - Сравнивает строки абсолютно. Также заставляет интерпретатор PHP не преобразовывать числа внутри строки в числа.<br>
+				<span class="two_s">- strpos()<sup>[r]</sup></span> - Возвращает позицию подстроки<br>
+				<span class="two_s">- ucfirst() </span> - Преобразует первую букву строки.<br>
+				<span class="two_s">- unset()<sup>[r]</sup></span> - Удаление перемменой или элемент массива<br><br>
+
+				<!-- Math -->
+				<span class="white_head">Math</span><br>
+				<span class="two_s">- abc()<sup>[r]</sup> </span> -  Возвращает абсолютное значение числа.<br>
+				<span class="two_s">- round()</span> -  Округляет float.<br><br>
+
+				<!-- Array -->
+				<span class="white_head">Array</span><br>
+				<span class="two_s">- count()<sup>[r]</sup></span> - Подсчет элементов массива.<br>
+				<span class="two_s">- array_sum()</span> - Подсчет общей суммы числовых значений массива<br>
+				<span class="two_s">- strpos()</span> - Возвращает позицию подстроки. <br>
+				<span class="two_s">- sort()<sup>[r]</sup> </span> - Сортирует массив в порядке возрастания?<br>
+				<span class="two_s">- asort()</span> - Сортирует массив в порядке возрастания с сохранением порядка ключей.<br>
+				<span class="two_s">- ksort()</span> - Сортирует массив по ключам в порядке возрастания. <br>
+				<span class="two_s">- Функции антагонисты sort(); asort(); ksort()</span> - rsort(); arsort(); krsort()<br>
+				<span class="two_s">- in_array()</span> - Поиск по значению в массиве <br>
+				<span class="two_s">- explode()<sup>[r]</sup></span> - Формирует массив из строки.<br>
+				<span class="two_s">- implode()</span> - Формирует символьную строку из массива<br>
+				<span class="two_s">- array_key_exists()</span> - Поиск ключа или индекса массива<br>
+				<span class="two_s">- in_array()</span> - Поиск по значению в массиве<br><br>
+
+				<!-- Data and time -->
+				<span class="white_head">Data and Time</span><br>
+				<span class="two_s">- time()</span> - Возвращает текущую метку времени Unix<br><br>
+
+				<!-- Session/Cookie -->
+				<span class="white_head">Session/Cookie</span><br>
+				<span class="two_s">- setcookie()</span> - Отправляет cookie<br><br>
+
+				<span class="two_s"></span> - <br>
+				<span class="two_s"></span> - <br>
+				<span class="two_s"></span> - <br>
+				<span class="two_s"></span> - <br>
+				<span class="two_s"></span> - <br>
+				<span class="two_s"></span> - <br>
+				<span class="two_s"></span> - <br>
+				<span class="two_s"></span> - <br>
+			</p>
+		</div>
+
+
+
+
+<!-- SESSION / COOKIE -->
+		<div class="block_simple">
+			<p class="p-0"><span id="SESSION_COOKIE" class="one">SESSION / COOKIE</span></p>
+			<p>
+				<span class="two_s">- Где в коде обявляются cookie?</span> - Cookie передаются первыми. Поэтому их нужно определять первыми. <br>
+				<span class="two_s"></span> -  <br>
+			</p>
+		</div>
+
+
+ <!-- OTHER -->
+		<div class="block_simple">
+			<p class="p-0"><span id="OTHER" class="one">OTHER</span></p>
+			<p>
+				<span class="two_s">- PHP?</span> - Hypertext Preprocessor. <br>
+				<span class="two_s"></span> -  <br>
+			</p>
+		</div>
+
+
+
+
+
+<a class="up" href="#up">&#11145;</a>
+  </div>
+
+
+<!-- &nbsp; &lt;  &gt;  + -->
+	<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js"></script>
+    <script type="text/javascript" src="../fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+    <link rel="stylesheet" type="text/css" href="../fancybox/jquery.fancybox-1.3.4.css" media="screen" />
+<script type="text/javascript">
+jQuery(document).ready(function() {
+        jQuery(".fancybox").fancybox();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>NETWORK ENGINEERING / NI / Servers</title>
+	<link href="../../../man.css" rel="stylesheet" type="text/css">
+	<link href="../code_style.css" rel="stylesheet" type="text/css">
+</head>
+
+
+<body class="new_style">
+<div class="new_block_row">
+		<div id="show_info" class="resized">
+			<div class="info"></div>
+		</div>
+
+		<div class="block left_menu">
+				<ul>
+					<li> <a href="#GENERAL" class="content_2">GENERAL</a></li><br>
+					<li> <a href="#INSTALLATION CONFIGURATION" class="content_2">INSTALLATION CONFIGURATION</a></li><br>
+				</ul>
+		</div>
+
+		<div class="main_resized_v3">
+				<div class="main_resized_v3">
+						<h3 class="title">NETWORK ENGINEERING / NI / Servers</h3>
+
+						<h4 id="GENERAL" class="content_2">GENERAL</h4>
+						<div class="block">
+								<div class="block_list">
+									<p class="pm-0">
+										<a href="qwerty" class="content show_popup">qwerty</a><br>
+									</p>
+							 </div>
+						</div><br>
+
+
+            <h4 id="INSTALLATION CONFIGURATION" class="content_2">INSTALLATION CONFIGURATION</h4>
+            <div class="block">
+                <div class="block_list">
+                  <p class="pm-0">
+                    <a href="qwerty" class="content show_popup">qwerty</a><br>
+                  </p>
+               </div>
+            </div><br>
+
+
+						<!-- <h4 id="QWERTY" class="content_2">QWERTY</h4>
+						<div class="block">
+								<div class="block_list">
+									<p class="pm-0">
+										<a href="qwerty" class="content show_popup">qwerty</a><br>
+									</p>
+							 </div>
+						</div><br> -->
+
+			   </div>
+		</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<!-- <div>
+			<div id="qwerty" class="d-none">
+					<p><span class="one"><span class="comment">qwerty</span> / qwerty</span></p>
+					  <p class="pm-0"><span class="two_s">qwerty</span></p>
+						<div class="block_two">
+							<p class="pm-0">
+								<span class="green_two">qwerty</span>
+							</p>
+						</div>
+
+
+						<p class="pm-0"><span class="two_s">qwerty</span></p>
+						<div class="block_two">
+							<p class="pm-0">
+								<a href="qwerty" class="link" target="_blank">qwerty</a><br>
+							</p>
+						</div>
+			</div>
+	</div> -->
+
+
+
+
+
+
+
+
+
+
+
+	<!-- <div id="LINK" class="d-none">
+  		<p><span class="one">Link</span></p>
+  		<p class="pm-0"><span class="two_s">QWERTy</span></p>
+  		<div class="block_two">
+  			<p class="pm-0">
+  				<a href="" class="link">QWERT</a> <br>
+  			</p>
+  		</div>
+  </div> -->
+
+
+<!-- 
+  ## 🔹 **1. Основи серверів та веб-технологій**
+  📌 **Ціль:** Зрозуміти, як працюють веб-сервери та їхні основні функції.
+  ✅ Що вивчити:
+  - Як працює HTTP/HTTPS
+  - Основи веб-серверів (Apache, Nginx, IIS)
+  - Різниця між **Reverse Proxy** та **Forward Proxy**
+  - Файлова структура та конфігураційні файли
+  - Основні HTTP-статуси (200, 301, 403, 404, 500 тощо)
+
+  📚 **Ресурси:**
+  - [MDN Web Docs: HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP)
+  - Книга: *«NGINX HTTP Server» (Clément Nedelcu)*
+
+  ---
+  ## 🔹 **2. Встановлення та базова конфігурація серверів**
+  📌 **Ціль:** Навчитися встановлювати та запускати веб-сервери.
+  ✅ Що вивчити:
+  - Встановлення **Apache** та **Nginx** на Linux (Ubuntu, Debian, CentOS)
+  - Запуск, зупинка та перезапуск сервісів (`systemctl start/stop/restart nginx/apache2`)
+  - Структура конфігураційних файлів
+  - Додавання та налаштування **Virtual Hosts (Apache)** та **Server Blocks (Nginx)**
+
+  📚 **Ресурси:**
+  - [Apache Docs](https://httpd.apache.org/docs/)
+  - [Nginx Docs](https://nginx.org/en/docs/)
+
+  ---
+  ## 🔹 **3. Доменні імена, DNS та SSL/TLS**
+  📌 **Ціль:** Налаштувати домени та шифрування з HTTPS.
+  ✅ Що вивчити:
+  - Як працює DNS та доменні імена
+  - Налаштування `A`, `CNAME`, `MX`, `TXT` записів
+  - Встановлення та налаштування **Let's Encrypt SSL (Certbot)**
+  - Перенаправлення HTTP ➝ HTTPS
+
+  📚 **Ресурси:**
+  - [Let's Encrypt Docs](https://letsencrypt.org/docs/)
+
+  ---
+  ## 🔹 **4. Налаштування безпеки веб-серверів**
+  📌 **Ціль:** Захистити сервер від атак та зловмисників.
+  ✅ Що вивчити:
+  - Відключення небезпечних методів (`TRACE`, `PUT`, `DELETE`)
+  - Налаштування брандмауеру (**UFW, iptables**)
+  - Захист від DDoS (Rate Limiting, Fail2Ban)
+  - Використання WAF (**ModSecurity для Apache, NAXSI для Nginx**)
+  - Приховування версії сервера (`server_tokens off;`)
+
+  📚 **Ресурси:**
+  - [ModSecurity для Apache](https://modsecurity.org/)
+  - [Nginx Security Config](https://www.nginx.com/blog/creating-nginx-waf/)
+
+  ---
+  ## 🔹 **5. Оптимізація продуктивності**
+  📌 **Ціль:** Поліпшити швидкість та ефективність роботи сервера.
+  ✅ Що вивчити:
+  - Налаштування кешування (**FastCGI, Proxy Cache**)
+  - Використання CDN (**Cloudflare, AWS CloudFront**)
+  - Включення компресії Gzip/Brotli
+  - Налаштування Keep-Alive та HTTP/2
+
+  📚 **Ресурси:**
+  - [Nginx Performance Tuning](https://www.nginx.com/blog/tuning-nginx/)
+
+  ---
+  ## 🔹 **6. Балансування навантаження та зворотний проксі**
+  📌 **Ціль:** Навчитися розподіляти навантаження між серверами.
+  ✅ Що вивчити:
+  - Балансування навантаження з **Nginx, HAProxy**
+  - Налаштування **Round Robin, Least Connections, IP Hash**
+  - Зворотний проксі для backend-серверів (**Node.js, Python, PHP**)
+
+  📚 **Ресурси:**
+  - [HAProxy Documentation](http://www.haproxy.org/#docs)
+
+  ---
+  ## 🔹 **7. Логування, моніторинг та автоматизація**
+  📌 **Ціль:** Навчитися стежити за станом сервера та автоматизувати процеси.
+  ✅ Що вивчити:
+  - Аналіз логів (`access.log`, `error.log`)
+  - Встановлення моніторингу (**Zabbix, Prometheus, Grafana**)
+  - Автоматизація серверів з **Ansible**
+
+  📚 **Ресурси:**
+  - [Prometheus Docs](https://prometheus.io/docs/)   -->
+
+
+
+
+
+
+
+
+
+			<footer>
+					<ul class="list_footer foo">
+						<li><a class="icon" href="../skills.html">&#10700;</a></li>
+						<li><a class="icon" href="../../../info.html">&#128712;</a></li>
+						<li><a class="icon content show_popup" href="note">&#128458;</a></li>
+						<li><a class="icon" href="anki/anki.html" target="_blank" href="anki.html">&#9398;</a></li>
+						<li><a class="icon content show_popup" href="LINK">&#9409;</a></li>
+					</ul>
+			</footer>
+
+
+<!-- &nbsp; &lt; &gt; -->
+<a class="left" href="../man.html">&#11144;</a>
+			</div>
+
+
+
+			<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js"></script>
+			<script type="text/javascript" src="fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+			<link rel="stylesheet" type="text/css" href="fancybox/jquery.fancybox-1.3.4.css" media="screen" />
+			<script type="text/javascript">
+			jQuery(document).ready(function() {
+				jQuery(".fancybox").fancybox();
+			});
+			</script>
+
+
+		<!-- Output in window -->
+			<script>
+			var triggerTabList = [].slice.call(document.querySelectorAll('.show_popup'))
+			triggerTabList.forEach(function(triggerEl) {
+				triggerEl.addEventListener('click', function(e) {
+					e.preventDefault();
+
+					var tab = $(this).attr('href');
+					$("#show_info .info").html($(`#${tab}`).html());
+
+					let el = document.getElementById('show_info');
+
+					var tab = $(this).attr('href');
+					$("#show_info .info").html($(`#${tab}`).html());
+
+				});
+
+			});
+
+			// function printText(el) {
+			// 	let letterTimeout = 5
+			// 	let text = el.innerHTML
+			// 	let i = 1
+			// 	let print__fn = function() {
+			// 		if (i <= text.length) {
+			// 			el.innerHTML = text.substr(0, i);
+			// 			setTimeout(arguments.callee, letterTimeout);
+			// 		}
+			// 		i++;
+			// 	}
+			// 	print__fn() // init
+			// };
+			</script>
+
+
+
+			<!-- 	<script>
+			$("#show_info").hide();
+
+			var triggerTabList = [].slice.call(document.querySelectorAll('.show_popup'))
+			triggerTabList.forEach(function(triggerEl) {
+				triggerEl.addEventListener('click', function(e) {
+					e.preventDefault();
+
+			$("#show_info").hide("fast");
+					var tab = $(this).attr('href');
+					$("#show_info .info").html($(`#${tab}`).html());
+					$("#show_info").show("fast");
+				});
+
+			});
+
+
+				document.querySelector('.close').addEventListener('click', function(e) {
+					e.preventDefault();
+			$("#show_info").hide("fast");
+
+				});
+			</script> -->
+
+</body>
+
+</html>

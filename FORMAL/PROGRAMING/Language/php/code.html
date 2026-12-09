@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>PHP/CODE</title>
+	<link href="../man.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+
+
+	<div id="up" class="main_general_simple">
+		<h2 class="line">PHP / CODE</h2>
+
+
+		<div class="block_3">
+				<ul>
+					<li> <a href="#Boolean" class="content">Boolean</a></li>
+					<li> <a href="#Variables" class="content">Variables</a></li>
+					<li> <a href="#Strings" class="content">Strings</a></li>
+					<li> <a href="#Arrays" class="content">Arrays</a></li>
+					<li> <a href="#While_loop" class="content">While loop</a></li>
+					<li> <a href="#For_loop" class="content">For loop</a></li>
+				</ul>
+		</div><br>
+
+
+<!-- Boolean -->
+		<div class="block_simple">
+			<p class="p-0"><span id="Boolean" class="one">Boolean</span></p>
+			<div class="block">
+				<p>
+					<code class="code_style">
+						var_dump((bool) $var); <span class="comment"> // возвращает булевое значение переменной</span>
+					</code>
+				</p>
+			</div>
+		</div>
+
+
+<!-- Variables -->
+		<div class="block_simple">
+			<p class="p-0"><span id="Variables" class="one">Variables</span></p>
+			<div class="block">
+				<p>
+					<code class="code_style">
+						<span class="six">Составные операции:</span><br>
+						$price = $price + 3;<br>
+						$price += 3;<span class="comment"> // тоже самое, что первое.</span><br><br>
+
+						$username = $username . $domain;<br>
+						$username .= $domain;<span class="comment"> // тоже самое, что первое.</span>
+					</code>
+				</p>
+			</div>
+		</div>
+
+
+<!-- Strings -->
+		<div class="block_simple">
+			<p class="p-0"><span id="Strings" class="one">Strings</span></p>
+			<p>
+				<code class="code_style">
+						<span class="six">// Вывод строк, размеченных в формате HTML</span><br>
+					print '&lt;ul><br>
+					&nbsp;&nbsp;&lt;li&gt;Beef Chow-Fun&lt;/li&gt;<br>
+					&nbsp;&nbsp;&lt;li&gt;Sauteed Pea Shoots&lt;/li&gt;<br>
+					&nbsp;&nbsp;&lt;li&gt;Soy Sauce Noodles&lt;/li&gt;<br>
+					&nbsp;&lt;/ul&gt;';
+				</code><br><br>
+
+				<code class="code_style">
+					<span class="six">// heredoc.</span><br>
+					print <<&lt;HTMLBLOCK<br>
+								&nbsp;&lt;html&gt;<br>
+									&nbsp;&nbsp;&lt;head>&lt;title&gt;Menu&lt;/title&gt;&lt;/head&gt;<br>
+									&nbsp;&nbsp;&lt;body bgcolor= " # f ffed9 "&gt;<br>
+										&nbsp;&nbsp;&nbsp;&lt;hl>Dinner&lt;/hl&gt;<br>
+										&nbsp;&nbsp;&nbsp;&lt;ul&gt;<br>
+											&nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt; Beef Chow-Fun<br>
+											&nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt; Sauteed Реа Shoots<br>
+											&nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt; Soy Sauce Noodles<br>
+										&nbsp;&nbsp;&nbsp;&lt;/ul&gt;<br>
+								 &nbsp;&lt;/body&gt;<br>
+							 &nbsp;&lt;/html&gt;<br>
+							HTMLBLOCK;<br><br>
+				</code>
+
+
+				<code class="code_style">
+					<span class="six">// heredoc инициализация классов</span><br>
+					$divClass = "block";<br>
+					$ulClass = "list";<br>
+					$listItem = "strings";<br><br>
+
+					$html = <<< END <br>
+					&lt;div class="$divClass"&gt;  <br>
+					&nbsp;&nbsp; &lt;ul class="$ulClass"&gt;  <br>
+					&nbsp;&nbsp;&nbsp;&nbsp; &lt;li&gt; $listItem&lt;/li&gt;  <br>
+					&nbsp;&nbsp;&nbsp;&nbsp; &lt;li&gt; $listItem&lt;/li&gt;  <br>
+					&nbsp;&nbsp; &lt;/ul&gt;  <br>
+					&lt;/div&gt;  <br>
+					END; <br>
+					print $html; <br><br>
+				</code>
+
+
+				<code class="code_style">
+					<span class="six">// heredoc инициализация классов + конкатенация</span><br>
+					$divClass = "block"; <br>
+					$ulClass = "text"; <br>
+					$listItem = "strings"; <br> <br>
+
+					$html = <<< END <br>
+					&lt;div class="$divClass"&gt; <br>
+					&nbsp;&nbsp; &lt;p class="$ulClass"&gt; <br>
+					END
+					. $listItem . '&lt;/p&gt;&lt;/div&gt;'; <br>
+					print $html; <br><br>
+				</code>
+
+
+				<code class="code_style">
+					<span class="six">// Доступ к каждому байту строки</span><br>
+					$neighbor = 'Hilda'; <br>
+					print $neighbor[3];<br>
+					<span class="comment">PHP интерпретирует строку как массив, а каждый символ как элеметн массива.</span>
+				</code>
+			</p>
+		</div>
+
+
+
+<div> <!-- Arrays -->
+			<div class="block_simple">
+				<p class="p-0"><span id="Arrays" class="one">Arrays</span></p>
+				<div class="block">
+					<p>
+						<code class="code_style">
+							<span class="six">Подсчет общего количества значений</span><br>
+						$foods = array('Beef' => 12, 'Pork' => 10, 'Potato' => 15);<br><br>
+						$foods['total'] = $foods['Beef'] + $foods['Pork'];<br>
+						if ($foods['total'] > 15) {<br>
+						&nbsp;&nbsp; print "All products - " . $foods['total'];<br>
+					}<br><br>
+					</code>
+
+
+						<code class="code_style">
+							<span class="six">Вставка элементов массива в символьные строки</span><br>
+						$meals['breakfast'] = 'Walnut Bun';<br>
+						$meals['lunch'] = 'Eggplant with Chili Sauce';<br>
+						$amounts = array(3, 6);<br> <br>
+						print "For breakfast, I'd like $meals[breakfast] and for lunch,\n";<br>
+						print "I'd like $meals[lunch]. I want $amounts[0] at breakfast and\n";<br>
+						print "$amounts[1] at lunch.";<br><br>
+					</code>
+
+
+						<code class="code_style">
+							<span class="six">Вставка элементов массива в символьные строки с помощью фигурных скобок</span><br>
+							$meals['Walnut Bun'] = '$3.95';<br>
+							$hosts['www.example.com'] = 'website';<br> <br>
+
+							print "A Walnut Bun costs {$meals['Walnut Bun']}.\n";<br>
+							print "www.example.com is a {$hosts['www.example.com']}.";<br>
+							<span class="comment">// сначала вычисляется выражение, указанное в фигурных скобках</span><br>
+					</code>
+					</p>
+				</div>
+			</div>
+</div>
+
+
+
+<div> <!-- While loop -->
+			<div class="block_simple">
+				<p class="p-0"><span id="While_loop" class="one">While loop</span></p>
+				<div class="block">
+					<p>
+						<code class="code_style">
+							<span class="six">Обратный отсчет</span><br>
+							$top = 5; <br>
+							while ($top > 0) { <br>
+							&nbsp;&nbsp;	 print "$top.."; <br>
+							&nbsp;&nbsp;	 $top--; <br>
+							} <br>
+							print "boom!\n"; <br>
+					</code>
+					</p>
+				</div>
+			</div>
+</div>
+
+
+<div> <!-- For loop -->
+			<div class="block_simple">
+				<p class="p-0"><span id="For_loop" class="one">For loop</span></p>
+				<div class="block">
+					<p>
+						<code class="code_style">
+								<span class="six">Перебор: Числовой массив</span><br>
+							$countries = array("Tokio", "France", "Italia");<br><br>
+							for ($i = 0, $num = count($countries); $i < $num; $i++) {<br>
+							&nbsp;&nbsp; print "Number $i $countries[$i] &lt;br&gt;";<br>
+							}<br>
+						 <span class="comment"> // Ключ копируется в $key а значение в $value.</span>
+				 		</code><br><br>
+
+						<code class="code_style">
+							<span class="six">Перебор: Многомерный массив</span><br>
+							$specials = array( array('Chestnut Bun',<br>
+								&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'Walnut Bun',<br>
+								&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'Peanut Bun'),<br>
+								&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;array('Chestnut Salad',<br>
+								&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'Walnut Salad',<br>
+								&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'Peanut Salad') );<br><br>
+
+							for ($i = 0, $num_specials = count($specials); $i < $num_specials; $i++) {<br>
+								&nbsp;&nbsp;&nbsp;for ($m = 0, $num_sub = count($specials[$i]); $m < $num_sub; $m++) {<br>
+								&nbsp;&nbsp; &nbsp;&nbsp; print "Element [$i][$m] is " . $specials[$i][$m] . "&lt;br&gt;";<br>
+							&nbsp;&nbsp;}<br>
+						}<br>
+						<span class="comment"> // Переменная $num_specials содержит значение 2: количество элементов в первой размерности массива $specials</span><br>
+						<span class="comment"> // Переменная $num_sub содержит значение 3: количество элементов в каждом подмассиве</span>
+					</code>
+					</p>
+				</div>
+			</div>
+</div>
+
+
+
+<a class="up" href="#up">&#11145;</a>
+  </div>
+
+
+<!-- &nbsp; &lt;  &gt;  + -->
+	<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js"></script>
+    <script type="text/javascript" src="../fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+    <link rel="stylesheet" type="text/css" href="../fancybox/jquery.fancybox-1.3.4.css" media="screen" />
+<script type="text/javascript">
+jQuery(document).ready(function() {
+        jQuery(".fancybox").fancybox();
+});
+</script>
+</body>
+</html>

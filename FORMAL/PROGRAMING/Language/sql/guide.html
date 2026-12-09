@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>SQL Guide</title>
+	<link href="../man.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+
+
+	<div id="up" class="main_general_simple">
+		<h2 class="line">GUIDE</h2>
+
+
+		<div class="block_3">
+				<ul>
+					<li> <a href="#INPUT_EXIT" class="content">INPUT/EXIT</a></li>
+					<li> <a href="#INFO" class="content">INFO</a></li>
+					<li> <a href="#LOAD" class="content">LOAD DATABASES</a></li>
+					<li> <a href="#CREATE" class="content">CREATE</a></li>
+					<li> <a href="#USE" class="content">USE</a></li>
+					<li> <a href="#COBWEB" class="content">COBWEB</a></li>
+				</ul>
+		</div><br>
+
+
+ <!-- INPUT -->
+		<div class="block_simple">
+			<p class="p-0"><span id="INPUT_EXIT" class="one">INPUT/EXIT</span></p>
+			<p>
+				- <span class="two_s">mysql -u root -p</span><br>
+				- <span class="two_s">EXIT / QITE</span><br>
+			</p>
+		</div>
+
+
+		<div class="block_simple">
+			<p class="p-0"><span id="INFO" class="one">INFO</span></p>
+			<p>
+				<span class="two_s">SHOW DATABASES;</span> - Показать все доступные базы.<br>
+				<span class="two_s">SHOW CHARACTER SET;</span> - Показать поддерживаемый набор символов на сервере.<br> <span class="four">// Если значение в четвертом столбце , maxlen , больше 1, то набор символов является многобайтовым .</span><br>
+				<span class="two_s"></span> -  <br>
+			</p>
+		</div>
+
+
+		<div class="block_simple">
+			<p class="p-0"><span id="LOAD" class="one">LOAD DATABASES</span></p>
+			<p>
+				<span class="two_s">SOURCE /path_name_base;</span> - Загрузить базу. (работает когда ты внутри базы)<br>
+				<span class="two_s"></span> -  <br>
+			</p>
+		</div>
+
+
+		<div class="block_simple">
+			<p class="p-0"><span id="CREATE" class="one">CREATE</span></p>
+			<p>
+				<span class="two_s">CREATE DATABASE name_base;</span> - Создать базу данных. <br>
+						<code class="code_style">
+						&nbsp;	CREATE DATABASE name_dase character set latinl; <span class="comment"> // установить набор символов по умолчанию для всей базы данных :</span><br>
+						</code>
+				<span class="two_s"></span> -  <br>
+			</p>
+		</div>
+
+		<div class="block_simple">
+			<p class="p-0"><span id="USE" class="one">USE</span></p>
+			<p>
+				<span class="two_s">USE name_base;</span> - Использовать базу данных.<br>
+				<span class="two_s"></span> -  <br>
+			</p>
+		</div>
+
+
+		<div class="block_simple">
+			<p class="p-0"><span id="COBWEB" class="one">COBWEB</span></p>
+			<p>
+				<span class="two_s">mysql -u root -p name_base;</span> - Использовать базу данных сразу при входе в SQL.<br>
+				<span class="two_s"></span> -  <br>
+			</p>
+		</div>
+
+
+
+<a class="left" href="../man.html">&#11144;</a>
+<a class="up" href="#up">&#11145;</a>
+  </div>
+
+
+<!-- &nbsp; &lt;  &gt;  + -->
+	<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js"></script>
+    <script type="text/javascript" src="../fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+    <link rel="stylesheet" type="text/css" href="../fancybox/jquery.fancybox-1.3.4.css" media="screen" />
+<script type="text/javascript">
+jQuery(document).ready(function() {
+        jQuery(".fancybox").fancybox();
+});
+</script>
+</body>
+</html>

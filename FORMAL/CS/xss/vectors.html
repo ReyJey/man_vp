@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>CS / XSS / Attack Vectors</title>
+	<link href="../../../man.css" rel="stylesheet" type="text/css">
+  <link href="../../../code_style.css" rel="stylesheet" type="text/css">
+</head>
+<body class="min">
+
+
+	<div id="up" class="main_general_simple main_general_simple_wide_2">
+		<h3 class="title">CS / XSS / Attack Vectors</h3>
+
+
+		<div class="block left_menu right-border">
+				<ul>
+					<li> <a href="#Inline_Script_XSS" class="content_2">Inline Script XSS</a></li><br>
+					<li> <a href="#Event_Handler_XSS " class="content_2">Event Handler XSS </a></li><br>
+				</ul>
+		</div><br>
+
+
+   <div class="block_simple">
+	     <p class="p-0"><span id="Inline_Script_XSS" class="content_2">Inline Script XSS</span></p><hr>
+	     <div class="block_black block_two formatted">
+         <p>&lt;script&gt;<span class="attribute">alert</span>(<span class="value">'XSS'</span>)&lt;/script&gt;</p>
+	       <p>
+           <span class="two_s">URL</span> <br>
+					 <span class="comment">Якщо веб-додаток виводить значення параметра без фільтрації, XSS може спрацювати через URL:</span> <br class="mar_">
+           https://example.com/search?q=&lt;script&gt;<span class="attribute">alert</span>(<span class="value">'XSS'</span>)&lt;/script&gt;<br class="mar_">
+           <span class="comment">Якщо після завантаження сторінки з'являється спливаюче вікно, сайт вразливий до Reflected XSS.</span>
+         </p>
+         <p>
+            <span class="two_s">Forms</span> <br>
+            <span class="comment">Якщо веб-додаток перевіряє введені дані, можна вставити XSS у текстові поля:</span> <br class="mar_">
+            &lt;input type="text" name="name" value="&lt;script&gt;<span class="attribute">alert</span>(<span class="value">'XSS'</span>)&lt;/script&gt;"&gt;<br class="mar_">
+            <span class="comment">Якщо сервер не екранує " у значеннях атрибутів, XSS виконається.</span> <br class="mar_">
+         </p>
+         <p>
+            <span class="two_s">Comments and reviews</span> <br>
+            <span class="comment">Якщо коментарі чи відгуки зберігаються без санітизації, XSS спрацює:</span><br class="mar_">
+            &lt;textarea&gt;&lt;script&gt;<span class="attribute">alert</span>(<span class="value">'XSS'</span>)&lt;/script&gt;&lt;textarea&gt; <br class="mar_">
+            <span class="comment">Коли інші користувачі переглянуть цей коментар, скрипт виконається (Stored XSS).</span>
+         </p>
+         <p>
+            <span class="two_s">Cookies</span> <br>
+            <span class="comment">Якщо веб-додаток виводить cookies у HTML без обробки, XSS можлива:</span><br class="mar_">
+            document.cookie = "username=&lt;script&gt;<span class="attribute">alert</span>(<span class="value">'XSS'</span>)&lt;/script&gt;; <br class="mar_">
+            <span class="comment">Якщо сервер виведе значення username у HTML, код виконається.</span>
+         </p>
+         <p>
+            <span class="two_s">Headers HTTP (User-Agent, Referer, X-Forwarded-For)</span> <br>
+            <span class="comment">Якщо сервер логує або відображає заголовки без фільтрації, можна відправити шкідливий код:</span><br class="mar_">
+            User-Agent: &lt;script&gt;<span class="attribute">alert</span>(<span class="value">'XSS'</span>)&lt;/script&gt; <br class="mar_">
+            <span class="comment">Якщо адміністратор переглядає логи через веб-інтерфейс без escaping, XSS виконається.</span>
+         </p>
+         <p>
+            <span class="two_s">Files (File names, EXIF-meter imagery)</span> <br>
+            <span class="comment">Якщо сервер вставляє ім'я файлу в HTML без перевірки, можна використати XSS:</span><br class="mar_">
+            &lt;script&gt;<span class="attribute">alert</span>(<span class="value">'XSS'</span>)&lt;/script&gt;&lt;.jpg <br class="mar_">
+            <span class="comment">Якщо сервер вставить ім'я файлу у HTML без escaping, XSS виконається.</span>
+         </p>
+         <p>
+            <span class="two_s">Built-in attributes HTML (Event Handlers)</span> <br>
+            <span class="comment">Атрибути, такі як onmouseover, onerror, onload, можуть запускати JavaScript:</span><br class="mar_">
+            &lt;img <span class="attribute">src</span>="broken.jpg" onerror="<span class="attribute">alert</span>(<span class="value">'XSS'</span>)"&gt;<br class="mar_">
+            <span class="comment">Якщо сервер дозволяє вставляти HTML-код, ця XSS виконається при завантаженні зображення.</span>
+         </p>
+         <p class="pm-0">
+            <span class="two_s">Local Storage, Session Storage</span> <br>
+            <span class="comment">Якщо сайт зберігає значення у localStorage та потім використовує його без фільтрації:</span><br class="mar_">
+            localStorage.setItem("name", "&lt;script&gt;<span class="attribute">alert</span>(<span class="value">'XSS'</span>)&lt;/script&gt;"); <br>
+            document.write(localStorage.getItem("name"));<br class="mar_">
+            <span class="comment">Якщо значення виводиться в HTML без фільтрації, XSS виконається.</span>
+         </p>
+	     </div>
+   </div><br><br><br>
+
+
+	 <div class="block_simple">
+			<p class="p-0"><span id="Inline_Script_XSS" class="content_2">Inline Script XSS</span></p><hr>
+			<div class="block_black block_two formatted">
+				 <p>
+					 &lt;img <span class="attribute">src</span>=<span class="value">x</span> onerror=<span class="attribute">alert</span>(<span class="value">'XSS'</span>)&gt; <br class="mar_">
+					 &lt;video <span class="attribute">src</span>=<span class="value">x</span> onerror=<span class="attribute">alert</span>(<span class="value">'XSS'</span>)&gt;&lt;/video&gt; <br class="mar_">
+					 &lt;audio <span class="attribute">src</span>=<span class="value">x</span> onerror=<span class="attribute">alert</span>(<span class="value">'XSS'</span>)&gt;&lt;/audio&gt; <br class="mar_">
+					 &lt;iframe <span class="attribute">src</span>=<span class="value">x</span> onerror=<span class="attribute">alert</span>(<span class="value">'XSS'</span>)&gt;&lt;/iframe&gt; <br class="mar_">
+					 &lt;object <span class="attribute">data</span>=<span class="value">x</span> onerror=<span class="attribute">alert</span>(<span class="value">'XSS'</span>)&gt;&lt;/object&gt; <br class="mar_">
+					 &lt;input <span class="attribute">type</span>=<span class="value">image</span> <span class="attribute">src</span>=<span class="value">x</span> onerror=<span class="attribute">alert</span>(<span class="value">'XSS'</span>)&gt; <br class="mar_">
+					 &lt;link <span class="attribute">rel</span>=<span class="value">"stylesheet"</span> <span class="attribute">src</span>=<span class="value">x</span> onerror=<span class="attribute">alert</span>(<span class="value">'XSS'</span>)&gt; <br class="mar_">
+					 &lt;div <span class="attribute">style</span>=<span class="value">"background:url(x)"</span> onerror=<span class="attribute">alert</span>(<span class="value">'XSS'</span>)&gt;&lt;/div&gt; <br class="mar_">
+				 </p>
+				 <p>
+						<span class="two_s">URL</span> <br>
+						<span class="comment">Якщо веб-додаток відображає значення параметра без обробки, можна вставити XSS:</span><br class="mar_">
+						https://example.com/profile?avatar=&lt;img <span class="attribute">src</span>=<span class="value">x</span> onerror=<span class="attribute">alert</span>(<span class="value">'XSS'</span>)&gt; <br class="mar_">
+						<span class="comment">Якщо браузер намагається завантажити avatar, але не знаходить зображення, виконається JavaScript-код у onerror.</span>
+				 </p>
+				 <p>
+						<span class="two_s">Forms</span> <br>
+						<span class="comment">Якщо веб-додаток дозволяє вставляти HTML у текстові поля без фільтрації:</span><br class="mar_">
+						&lt;input type="text" name="name" value='&lt;img <span class="attribute">src</span>=<span class="value">x</span> onerror=<span class="attribute">alert</span>(<span class="value">'XSS'</span>)&gt;'&gt; <br class="mar_">
+						<span class="comment">При відображенні введених даних у HTML без обробки XSS спрацює.</span>
+				 </p>
+				 <p>
+						<span class="two_s">Comments and reviews</span> <br>
+						<span class="comment">Якщо коментарі не проходять фільтрацію, можна вставити XSS:</span><br class="mar_">
+						&lt;textarea&gt;&lt;img <span class="attribute">src</span>=<span class="value">x</span> onerror=<span class="attribute">alert</span>(<span class="value">'XSS'</span>)&gt;&lt;textarea&gt; <br class="mar_">
+						<span class="comment">При перегляді коментаря браузер виконає код у onerror.</span>
+				 </p>
+				 <p>
+						<span class="two_s">Cookies</span> <br>
+						<span class="comment">Якщо веб-додаток використовує значення cookies без фільтрації, можна задати шкідливий код:</span><br class="mar_">
+						document.cookie = 'profilePic=&lt;img <span class="attribute">src</span>=<span class="value">x</span> onerror=<span class="attribute">alert</span>(<span class="value">'XSS'</span>)&gt;; <br class="mar_">
+						<span class="comment">Якщо сервер вставить profilePic у HTML без обробки, код виконається.</span>
+				 </p>
+				 <p>
+						<span class="two_s">Headers HTTP (User-Agent, Referer, X-Forwarded-For)</span> <br>
+						<span class="comment">Якщо сервер виводить значення заголовків у HTML без перевірки:</span><br class="mar_">
+						User-Agent: &lt;img <span class="attribute">src</span>=<span class="value">x</span> onerror=<span class="attribute">alert</span>(<span class="value">'XSS'</span>)&gt; <br class="mar_">
+						<span class="comment">Якщо адміністратор переглядає логи через веб-інтерфейс без захисту, скрипт може спрацювати.</span>
+				 </p>
+				 <p>
+						<span class="two_s">Files (File names, EXIF metadata)</span> <br>
+						<span class="comment">Якщо веб-додаток відображає ім'я файлу без обробки:</span><br class="mar_">
+						&lt;img src="profile_pictures/&lt;img <span class="attribute">src</span>=<span class="value">x</span> onerror=<span class="attribute">alert</span>(<span class="value">'XSS'</span>)&gt;.jpg"&gt; <br class="mar_">
+						<span class="comment">При перегляді сторінки зображення не завантажиться, але onerror виконає JavaScript.</span>
+				 </p>
+				 <p>
+						<span class="two_s">Built-in attributes HTML (Event Handlers)</span> <br>
+						<span class="comment">Цей метод XSS працює не лише з onerror, а й з іншими подіями:</span><br class="mar_">
+						&lt;audio <span class="attribute">src</span>=<span class="value">x</span> onerror=<span class="attribute">alert</span>(<span class="value">'XSS'</span>)&gt;&lt;/audio&gt; <br class="mar_">
+						&lt;iframe <span class="attribute">src</span>=<span class="value">x</span> onerror=<span class="attribute">alert</span>(<span class="value">'XSS'</span>)&gt;&lt;/iframe&gt; <br class="mar_">
+						&lt;object <span class="attribute">data</span>=<span class="value">x</span> onerror=<span class="attribute">alert</span>(<span class="value">'XSS'</span>)&gt;&lt;/object&gt; <br class="mar_">
+						<span class="comment">Якщо сервер дозволяє вставляти ці теги в HTML, XSS виконається.</span>
+				 </p>
+				 <p>
+						<span class="two_s">Local Storage, Session Storage</span> <br>
+						<span class="comment">Якщо веб-додаток читає значення з localStorage без перевірки:</span><br class="mar_">
+						localStorage.setItem("profilePic", "&lt;img <span class="attribute">src</span>=<span class="value">x</span> onerror=<span class="attribute">alert</span>(<span class="value">'XSS'</span>)&gt;; <br>
+						document.write(localStorage.getItem("profilePic")); <br class="mar_">
+						<span class="comment">Якщо значення виводиться в HTML без фільтрації, скрипт виконається.</span>
+				 </p>
+			</div>
+	 </div><br><br><br>
+
+
+
+
+
+
+
+	 <!-- <div class="block_simple">
+			<p class="p-0"><span id="Nav" class="one">Nav</span></p>
+			<div class="block_black block_two">
+				<p class="pm-0">
+					<a href="qwerty" class="ping_dark_bold">qwerty</a> <br>
+				</p>
+			</div>
+	 </div> -->
+
+
+
+
+
+
+
+
+
+
+<a class="up" href="#up">&#11145;</a>
+  </div>
+<a class="left" href="man.html">&#11144;</a>
+
+<!-- &nbsp; &lt;  &gt; -->
+	<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js"></script>
+    <script type="text/javascript" src="../fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+    <link rel="stylesheet" type="text/css" href="../fancybox/jquery.fancybox-1.3.4.css" media="screen" />
+<script type="text/javascript">
+jQuery(document).ready(function() {
+        jQuery(".fancybox").fancybox();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Cybersecurity / Monitoring</title>
+	<link href="../../man.css" rel="stylesheet" type="text/css">
+</head>
+<body class="min">
+
+
+	<div id="up" class="main_general_simple main_general_simple_wide_2">
+		<h3 class="title">Cybersecurity / Monitoring</h3>
+
+
+		<div class="block left_menu right-border">
+				<ul>
+					<li> <a href="#ОФІЦІЙНІ ОНОВЛЕННЯ" class="content_2">ОФІЦІЙНІ ОНОВЛЕННЯ</a></li><br>
+					<li> <a href="#СОЦІАЛЬНІ МЕРЕЖІ" class="content_2">СОЦІАЛЬНІ МЕРЕЖІ</a></li><br>
+				</ul>
+		</div><br>
+
+
+   <div class="block_simple">
+	     <p class="p-0"><span id="ОФІЦІЙНІ ОНОВЛЕННЯ" class="content_2">ОФІЦІЙНІ ОНОВЛЕННЯ</span></p><hr>
+	     <div class="block_black block_two">
+	       <p class="pm-0">
+           Багато сервісів публікують оновлення у своїх блогах або changelog <br>
+					 - RSS-канали / e-mail розсилки <br><br>
+           <a href="https://slack.com/release-notes" target="_blank" class="ping_dark_bold">slack.com</a> <br>
+           <a href="https://github.blog/" target="_blank" class="ping_dark_bold">github.blog</a> <br><br>
+
+         </p>
+	     </div>
+   </div><br><br><br>
+
+
+	 <div class="block_simple">
+			<p class="p-0"><span id="СОЦІАЛЬНІ МЕРЕЖІ" class="one">СОЦІАЛЬНІ МЕРЕЖІ</span></p><hr>
+			<div class="block_black block_two">
+				<p class="pm-0">
+					Багато компаній публікують анонси у Twitter/X, Reddit або LinkedIn.<br>
+					- Офіційні акаунти компаній або CTO (Chief Technology Officer).<br>
+					- Використовувати TweetDeck або RSS-агрегатори, щоб відстежувати оновлення в реальному часі.<br> <br>
+					<a href="qwerty" target="_blank" class="ping_dark_bold">Twitter/X</a><br>
+					<a href="qwerty" target="_blank" class="ping_dark_bold">Reddit</a> <span class="comment"> // сабреддіти: /r/netsec /r/webdev.</span> <br>
+					<a href="qwerty" target="_blank" class="ping_dark_bold">LinkedIn</a> <br>
+					<a href="https://news.ycombinator.com/" target="_blank" class="ping_dark_bold">HackerNews</a> <br>
+				</p>
+			</div>
+	 </div><br><br><br>
+
+
+
+
+
+
+
+	 <!-- <div class="block_simple">
+			<p class="p-0"><span id="Nav" class="one">Nav</span></p><hr>
+			<div class="block_black block_two">
+				<p class="pm-0">
+					<a href="qwerty" class="ping_dark_bold">qwerty</a> <br>
+				</p>
+			</div>
+	 </div><br><br><br> -->
+
+
+   <!--
+
+
+   ## 🛠 **2. Використовуй автоматизацію для відстеження оновлень**
+   ### ✅ **A. Відслідковуй зміни у коді (GitHub, GitLab, Bitbucket)**
+   Багато компаній мають **публічні репозиторії**, де можна побачити оновлення.
+   - **GitHub:** перевіряй коміти, pull requests і releases.
+   - **Сервіси для моніторингу GitHub:**
+     - [https://github.com/marketplace?type=actions](https://github.com/marketplace?type=actions)
+     - [https://www.gitmemory.com/](https://www.gitmemory.com/)
+
+   ✅ **Що робити?**
+   - Використовувати `GitHub Advanced Search`:
+     ```
+     XSS in:name in:readme
+     ```
+
+   ---
+
+   ### ✅ **B. Використовуй Web-скрейпінг для моніторингу сайтів**
+   Якщо компанія **не має changelog**, ти можеш самостійно моніторити зміни на сайтах.
+   - Інструменти для відстеження змін у веб-інтерфейсі:
+     - **Visualping.io** ([https://visualping.io/](https://visualping.io/)) – сповіщатиме, якщо змінився контент сторінки.
+     - **Distill.io** ([https://distill.io/](https://distill.io/)) – моніторить зміни у HTML-коді.
+     - **WebHooks + Selenium/Puppeteer** – можна налаштувати свій бот для перевірки.
+
+   ✅ **Що робити?**
+   - Відслідковувати сторінки документації API (часто там пишуть про нові фічі).
+   - Моніторити зміни у JavaScript-файлах (можна знайти нові функції, які можуть бути вразливі).
+
+   ---
+
+   ## 🎯 **3. Аналізуй трафік і API-запити**
+   ### ✅ **A. Використовуй Burp Suite або OWASP ZAP**
+   Якщо компанія оновлює **фронтенд** – вони можуть додати нові API-запити.
+   - Перехоплюй та аналізуй трафік за допомогою **Burp Suite**.
+   - Дивись, які **нові ендпоінти з’явилися** після оновлення сайту.
+
+   ✅ **Що робити?**
+   1. Перед оновленням **перехопи весь трафік** і збережи в Burp Suite.
+   2. Після оновлення **зроби те саме**.
+   3. **Порівняй зміни в API-запитах.**
+
+   ---
+
+   ## 🎯 **4. Використовуй пошукові запити для пошуку нових XSS**
+   Якщо компанія **використовує сторонні бібліотеки** – там теж можуть бути XSS.
+   - Використовуй **Google Dorks** для пошуку вразливостей:
+     ```
+     site:example.com inurl:search?q=
+     site:example.com ext:js "script"
+     ```
+   - Використовуй `Wayback Machine` ([https://web.archive.org/](https://web.archive.org/)) для аналізу змін у JavaScript.
+
+   ✅ **Що робити?**
+   - Перевіряти нові JavaScript-файли на сайті.
+   - Аналізувати нові параметри у URL, які можуть бути уразливі до XSS.
+
+   ---
+
+   ## 🏆 **Висновок**
+   🚀 **Якщо ти перший тестуєш нову фічу – у тебе більше шансів знайти XSS!**
+   ✅ **Відстежуй changelog, API-запити, GitHub, соціальні мережі.**
+   ✅ **Використовуй автоматичні інструменти для моніторингу оновлень.**
+
+   **🔍 Хто перший помітить новий баг – той отримає баунті! 🏆** -->
+
+
+
+
+
+
+
+<a class="up" href="#up">&#11145;</a>
+  </div>
+<a class="left" href="man.html">&#11144;</a>
+
+<!-- &nbsp; &lt;  &gt; -->
+	<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js"></script>
+    <script type="text/javascript" src="../fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+    <link rel="stylesheet" type="text/css" href="../fancybox/jquery.fancybox-1.3.4.css" media="screen" />
+<script type="text/javascript">
+jQuery(document).ready(function() {
+        jQuery(".fancybox").fancybox();
+});
+</script>
+</body>
+</html>

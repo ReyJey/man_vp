@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>CS / URL - Parameters</title>
+	<link href="../../man.css" rel="stylesheet" type="text/css">
+</head>
+<body class="min">
+
+
+	<div id="up" class="main_general_simple main_general_simple_wide_2">
+		<h3 class="title">Template_min</h3>
+
+
+		<div class="block left_menu right-border">
+				<ul>
+					<li> <a href="#Nav" class="content_2">Nav</a></li><br>
+					<li> <a href="#Nav" class="content_2">Nav</a></li><br>
+					<li> <a href="#Nav" class="content_2">Nav</a></li><br>
+				</ul>
+		</div><br>
+
+
+   <div class="block_simple">
+	     <p class="p-0"><span id="Nav" class="content_2">Nav</span></p><hr>
+	     <div class="block_black block_two">
+	       <p class="pm-0">
+
+	       </p>
+	     </div>
+   </div><br><br><br>
+
+
+
+
+
+
+<!-- 
+
+   ### **Вразливості, пов’язані з URL-параметрами**
+
+URL-параметри можуть використовуватися для різних атак, крім **XSS**. Ось **основні вразливості**, які можуть виникати через некоректну обробку параметрів у URL:
+
+---
+
+## **🔹 1. Open Redirect (Неавторизований редирект)**
+📌 **Суть:** якщо сайт дозволяє передавати в URL параметр із посиланням (`redirect`, `url`, `next`), зловмисник може підставити шкідливий сайт для фішингової атаки.
+
+**🔹 Уразливі параметри:**
+`redirect`, `next`, `goto`, `return`, `continue`, `url`, `to`, `back`, `dest`, `target`
+
+🔹 **Приклад уразливого URL:**
+```
+https://example.com/login?redirect=http://evil.com
+```
+🔹 **Атака:** жертву можуть змусити перейти за цим посиланням, думаючи, що це безпечний сайт.
+
+🔹 **Як захиститися?**
+✅ Використовувати дозволений список (`whitelist`) безпечних URL.
+✅ Перевіряти, щоб `redirect` не містив зовнішніх доменів.
+
+---
+
+## **🔹 2. SQL Injection (SQLi)**
+📌 **Суть:** якщо параметри передаються в SQL-запити без належної обробки, атакувальник може змінити запит і отримати доступ до бази даних.
+
+**🔹 Уразливі параметри:**
+`id`, `user`, `product`, `category`, `filter`, `order`, `sort`
+
+🔹 **Приклад уразливого URL:**
+```
+https://example.com/product?id=1' OR '1'='1
+```
+🔹 **Атака:** може дозволити отримати всі записи з таблиці.
+
+🔹 **Як захиститися?**
+✅ Використовувати підготовлені запити (`prepared statements`).
+✅ Фільтрувати введені значення (`intval()`, `mysqli_real_escape_string`).
+
+---
+
+## **🔹 3. Cross-Site Request Forgery (CSRF)**
+📌 **Суть:** атакувальник змушує користувача виконати небажану дію на сайті через спеціально сформований URL.
+
+**🔹 Уразливі параметри:**
+`action`, `update`, `delete`, `change`, `edit`, `set`, `remove`
+
+🔹 **Приклад уразливого URL:**
+```
+https://example.com/account?change=email&new=email@evil.com
+```
+🔹 **Атака:** якщо користувач авторизований, зміна може виконатися без його згоди.
+
+🔹 **Як захиститися?**
+✅ Використовувати **CSRF-токени** для всіх важливих запитів.
+✅ Виконувати критичні дії тільки через **POST-запити**.
+
+---
+
+## **🔹 4. Server-Side Request Forgery (SSRF)**
+📌 **Суть:** сайт робить запит до введеного користувачем URL. Атакувальник може вказати внутрішню адресу (`localhost` або `169.254.169.254`) для отримання внутрішніх даних.
+
+**🔹 Уразливі параметри:**
+`url`, `source`, `fetch`, `proxy`, `link`, `callback`
+
+🔹 **Приклад уразливого URL:**
+```
+https://example.com/fetch?url=http://169.254.169.254/latest/meta-data/
+```
+🔹 **Атака:** може дати доступ до конфіденційних даних сервера (наприклад, AWS API keys).
+
+🔹 **Як захиститися?**
+✅ Забороняти запити до **локальних IP-адрес**.
+✅ Використовувати `allowlist` безпечних доменів.
+
+---
+
+## **🔹 5. Remote Code Execution (RCE)**
+📌 **Суть:** якщо параметри передаються в командний рядок без фільтрації, можна виконати довільний код.
+
+**🔹 Уразливі параметри:**
+`cmd`, `exec`, `run`, `process`, `shell`, `script`
+
+🔹 **Приклад уразливого URL:**
+```
+https://example.com/run?cmd=ls -la; rm -rf /
+```
+🔹 **Атака:** дозволяє запускати небезпечні команди на сервері.
+
+🔹 **Як захиститися?**
+✅ Використовувати `escapeshellarg()` і `escapeshellcmd()`.
+✅ Не дозволяти користувачеві передавати команди напряму.
+
+---
+
+## **🔹 6. Host Header Injection**
+📌 **Суть:** атакувальник змінює заголовок `Host` для підробки редиректів або обходу обмежень.
+
+🔹 **Приклад атаки:**
+```
+GET / HTTP/1.1
+Host: evil.com
+```
+🔹 **Атака:** може використати уразливість у перевірці домену для підробки email-посилань, скидання пароля.
+
+🔹 **Як захиститися?**
+✅ Перевіряти `Host` лише за білим списком.
+✅ Використовувати `X-Forwarded-Host` тільки від довірених проксі.
+
+---
+
+## **🔹 7. Log Injection**
+📌 **Суть:** атакувальник може вставити шкідливі символи у журнали логування, що може викликати подальші атаки (наприклад, RCE через аналізатор логів).
+
+🔹 **Приклад уразливого URL:**
+```
+https://example.com/login?user=admin%0A%0D[ERROR] Exploit started
+```
+🔹 **Атака:** може змінити формат логів або ввести шкідливий код.
+
+🔹 **Як захиститися?**
+✅ Екранувати всі введені користувачем дані в логах.
+✅ Використовувати JSON або структуроване логування.
+
+---
+
+## **🔹 8. HTTP Parameter Pollution (HPP)**
+📌 **Суть:** передача **одного параметра кілька разів** може змінити поведінку бекенду або обійти валідацію.
+
+🔹 **Приклад атаки:**
+```
+https://example.com/profile?role=user&role=admin
+```
+🔹 **Атака:** бекенд може прийняти останнє значення (`admin`) або обійти перевірки.
+
+🔹 **Як захиститися?**
+✅ Обробляти лише **перший** або **єдиний** екземпляр параметра.
+✅ Використовувати **чіткі правила парсингу параметрів**.
+
+---
+
+### **🔹 Висновок**
+URL-параметри можуть бути використані для багатьох атак:
+✅ **XSS** → неконтрольоване відображення введених даних.
+✅ **SQLi** → SQL-запити без фільтрації.
+✅ **CSRF** → виконання небажаних дій.
+✅ **Open Redirect** → фішинг через редирект.
+✅ **SSRF** → доступ до внутрішніх ресурсів.
+✅ **RCE** → виконання команд на сервері.
+
+Для безпеки **завжди фільтруй та валідуй всі параметри URL!** 🚀 -->
+
+
+
+
+
+
+
+	 <!-- <div class="block_simple">
+			<p class="p-0"><span id="Nav" class="one">Nav</span></p>
+			<div class="block_black block_two">
+				<p class="pm-0">
+					<a href="qwerty" class="ping_dark_bold">qwerty</a> <br>
+				</p>
+			</div>
+	 </div> -->
+
+
+
+
+
+
+
+
+
+
+<a class="up" href="#up">&#11145;</a>
+  </div>
+<a class="left" href="man.html">&#11144;</a>
+
+<!-- &nbsp; &lt;  &gt; -->
+	<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js"></script>
+    <script type="text/javascript" src="../fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+    <link rel="stylesheet" type="text/css" href="../fancybox/jquery.fancybox-1.3.4.css" media="screen" />
+<script type="text/javascript">
+jQuery(document).ready(function() {
+        jQuery(".fancybox").fancybox();
+});
+</script>
+</body>
+</html>

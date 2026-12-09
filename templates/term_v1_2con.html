@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>QWERTY/qwerty</title>
+	<link href="../../man.css" rel="stylesheet" type="text/css">
+	<link href="../code_style.css" rel="stylesheet" type="text/css">
+</head>
+
+
+<body class="new_style">
+<div class="new_block_row">
+		<div id="show_info" class="resized transparent">
+			<div class="info"></div>
+		</div>
+		<div id="show_info2" class="resized transparent">
+			<div class="info"></div>
+		</div>
+		<div class="main_resized_v3 width-mc">
+				<div class="main_resized_v3 width-mc">
+						<!-- <h3 class="title">ELECTRICAL ENGINEERING / Computer Hardware</h3> -->
+						<p>
+              <span class="nav_0">QWERTY / QWERTY</span><br>
+							├── <span class="nav_1">QWERTY</span> <br>
+							│ &nbsp;  └── <a href="qwerty" class="content show_popup">qwerty</a> <br>
+							</p>
+			   </div>
+		</div>
+</div>
+
+
+
+
+<div> <!-- QWERTY -->
+	<div id="QWERTY" class="d-none">
+			<p><span class="one">QWERTY</span><br>
+  			├── <span class="nav_1">qwerty</span><br>
+				│ &nbsp; ├── <a href="qwerty" class="content show_popup2">qwerty</a>
+      </p>
+			<div id="qwerty" class="d-none">
+					<p class="pm-0">
+
+					</p>
+			</div>
+	</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<div>
+			<div id="LINK" class="d-none">
+					<p><span class="one">LINK</span></p>
+						<p class="pm-0"><span class="two_s">QWERTY</span></p>
+						<div class="block_two">
+							<p class="pm-0">
+								<a href="qwerty" class="link" target="_blank">qwertu</a><br>
+							</p>
+						</div>
+			</div>
+	</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+			<footer>
+					<ul class="list_footer foo">
+						<li><a class="icon" href="../skills.html">&#10700;</a></li>
+						<li><a class="icon" href="../../info.html">&#128712;</a></li>
+						<li><a class="icon content show_popup" href="note">&#128458;</a></li>
+						<li><a class="icon" href="anki.html" target="_blank" href="anki.html">&#9398;</a></li>
+						<li><a class="icon content show_popup" href="LINK">&#9409;</a></li>
+					</ul>
+			</footer>
+
+
+<!-- &nbsp; &lt; &gt; └── -->
+<a class="left" href="../../man.html">&#11144;</a>
+			</div>
+
+
+
+			<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js"></script>
+			<script type="text/javascript" src="../../fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+			<link rel="stylesheet" type="text/css" href="../../fancybox/jquery.fancybox-1.3.4.css" media="screen" />
+			<script type="text/javascript">
+			// Function to initialize Fancybox on all elements with the 'fancybox' class
+			function initializeFancybox() {
+				// Initialize Fancybox for all elements with the 'fancybox' class
+				$(".fancybox").fancybox();
+			}
+			function initializePopup(){
+				var triggerTabList = [].slice.call(document.querySelectorAll('.show_popup2'));
+				triggerTabList.forEach(function(triggerEl) {
+					triggerEl.addEventListener('click', function(e) {
+						e.preventDefault();
+
+						var tabId = this.getAttribute('href');
+						var tabContentElement = document.getElementById(tabId); // Get the actual tab content element
+
+						// Only insert content if the element with the given ID exists
+						if (tabContentElement) {
+							document.querySelector("#show_info2 .info").innerHTML = tabContentElement.innerHTML;
+						} else {
+							// Handle the case where the element doesn't exist (optional)
+							console.warn(`Element with ID ${tabId} does not exist.`);
+						}
+					});
+				});
+			}
+			// Wait for the DOM content to be fully loaded
+			document.addEventListener('DOMContentLoaded', function() {
+				// Initialize Fancybox initially
+				initializeFancybox();
+
+				// Set up a MutationObserver to detect dynamic content changes and re-initialize Fancybox
+				const observer = new MutationObserver(function(mutations) {
+					mutations.forEach(function(mutation) {
+						// Only re-initialize Fancybox if there are added elements with the 'fancybox' class
+						mutation.addedNodes.forEach(function(node) {
+							if (node.nodeType === 1 && node.classList.contains('fancybox')) {
+								initializeFancybox();
+							}
+								initializePopup();
+								console.log(123)
+
+						});
+					});
+				});
+
+				// Observe changes to the #show_info element (targeting only child elements)
+				observer.observe(document.querySelector('#show_info'), { childList: true, subtree: true });
+			});
+
+			// Handle the click event for elements with class 'show_popup'
+			var triggerTabList = [].slice.call(document.querySelectorAll('.show_popup'));
+			triggerTabList.forEach(function(triggerEl) {
+				triggerEl.addEventListener('click', function(e) {
+					e.preventDefault();
+
+					// Get the tab content and insert it into the #show_info element
+					var tabId = this.getAttribute('href');
+					var tabContentElement = document.getElementById(tabId); // Get the actual tab content element
+
+					// Only insert content if the element with the given ID exists
+					if (tabContentElement) {
+						document.querySelector("#show_info .info").innerHTML = tabContentElement.innerHTML;
+
+						// Re-initialize Fancybox after the new content is inserted
+						initializeFancybox();
+					} else {
+						// Handle the case where the element doesn't exist (optional)
+						console.warn(`Element with ID ${tabId} does not exist.`);
+					}
+				});
+			});
+		</script>
+
+
+		<!-- Output in window -->
+			<script>
+			// var triggerTabList = [].slice.call(document.querySelectorAll('.show_popup'))
+			// triggerTabList.forEach(function(triggerEl) {
+			// 	triggerEl.addEventListener('click', function(e) {
+			// 		e.preventDefault();
+			//
+			// 		var tab = $(this).attr('href');
+			// 		$("#show_info .info").html($(`#${tab}`).html());
+			//
+			// 		let el = document.getElementById('show_info');
+			//
+			// 		var tab = $(this).attr('href');
+			// 		$("#show_info .info").html($(`#${tab}`).html());
+			//
+			// 	});
+			//
+			// });
+
+			// function printText(el) {
+			// 	let letterTimeout = 5
+			// 	let text = el.innerHTML
+			// 	let i = 1
+			// 	let print__fn = function() {
+			// 		if (i <= text.length) {
+			// 			el.innerHTML = text.substr(0, i);
+			// 			setTimeout(arguments.callee, letterTimeout);
+			// 		}
+			// 		i++;
+			// 	}
+			// 	print__fn() // init
+			// };
+			</script>
+
+
+
+			<!-- 	<script>
+			$("#show_info").hide();
+
+			var triggerTabList = [].slice.call(document.querySelectorAll('.show_popup'))
+			triggerTabList.forEach(function(triggerEl) {
+				triggerEl.addEventListener('click', function(e) {
+					e.preventDefault();
+
+			$("#show_info").hide("fast");
+					var tab = $(this).attr('href');
+					$("#show_info .info").html($(`#${tab}`).html());
+					$("#show_info").show("fast");
+				});
+
+			});
+
+
+				document.querySelector('.close').addEventListener('click', function(e) {
+					e.preventDefault();
+			$("#show_info").hide("fast");
+
+				});
+			</script> -->
+
+</body>
+
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>CYBERSECURITY/COMA</title>
+	<link href="../../../man.css" rel="stylesheet" type="text/css">
+</head>
+<body class="min">
+
+
+	<div id="up" class="main_general_simple main_general_simple_wide_2">
+		<h3 class="title">CYBERSECURITY / Cross-Origin Messaging Attack</h3>
+
+
+		<div class="block left_menu right-border">
+				<ul>
+					<li> <a href="#Nav" class="content_2">Основи та механізм</a></li><br>
+					<li> <a href="#Nav" class="content_2">Типи атак</a></li><br>
+					<li> <a href="#Nav" class="content_2">Обхід захисту та <br> експлуатація</a></li><br>
+					<li> <a href="#Nav" class="content_2">Захист від атак <br> через postMessage</a></li><br>
+					<li> <a href="#Nav" class="content_2">Інструменти</a></li><br>
+					<li> <a href="#Nav" class="content_2">Приклади атак</a></li><br>
+				</ul>
+		</div><br>
+
+
+   <div class="block_simple">
+	     <p class="p-0"><span id="Nav" class="content_2">Основи та механізм</span></p><hr>
+	     <div class="block_black block_two">
+	       <p class="pm-0">
+					 <a href="qwerty" target="_blank" class="content">Що таке postMessage і міжпроцесна комунікація</a><br class="mar_">
+					 <a href="basic/origin.md" target="_blank" class="content">Що таке Origin і як він використовується</a><br class="mar_">
+					 <a href="qwerty" target="_blank" class="content">Як працює політика Same-Origin у postMessage</a><br class="mar_">
+					 <a href="qwerty" target="_blank" class="content">Де найчастіше зустрічається вразливість</a><br class="mar_">
+					 <a href="qwerty" target="_blank" class="content">Потенційні ризики</a><br class="mar_">
+	       </p>
+	     </div>
+   </div><br><br><br>
+
+
+
+
+
+
+
+
+	 <div class="block_simple">
+			<p class="p-0"><span id="Nav" class="content_2">Типи атак</span></p><hr>
+			<div class="block_black block_two">
+				<p class="pm-0">
+					<a href="qwerty" target="_blank" class="content">Неконтрольована передача повідомлень</a><br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Відсутність перевірки origin</a> <br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Використання * як значення для targetOrigin</a> <br><br>
+
+					<a href="Attacks_intercostal" target="_blank" class="content">Атаки через міждоменну взаємодію</a><br>
+					<a href="types/Attacks_intercostal/impact_window.md" target="_blank" class="content_3"><span class="two_s">|</span> Вплив на вікно (window.open().postMessage)</a> <br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Атаки через iframe</a> <br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Перехоплення повідомлень у about:blank</a> <br><br>
+
+					<a href="qwerty" target="_blank" class="content">Атаки на Service Worker</a><br>
+					<a href="types/Attacks_Service_Worker/Using_PostMessage.md" target="_blank" class="content_3"><span class="two_s">|</span> Використання postMessage для виконання команд</a> <br>
+					<a href="types/Attacks_Service_Worker/Interception_Modification.md" target="_blank" class="content_3"><span class="two_s">|</span> Перехоплення або модифікація повідомлень</a> <br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Обхід авторизації та підвищення привілеїв</a> <br><br>
+
+					<a href="qwerty" target="_blank" class="content">Експлуатація вразливих веб-додатків</a><br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Витік конфіденційних даних</a> <br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Маніпуляція станом додатка через postMessage</a> <br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Використання уразливих бібліотек або фреймворків</a> <br>
+				</p>
+			</div>
+	 </div><br><br><br>
+
+
+
+
+	 <div class="block_simple">
+			<p class="p-0"><span id="Nav" class="content_2">Обхід захисту та експлуатація</span></p><hr>
+			<div class="block_black block_two">
+				<p class="pm-0">
+					<a href="qwerty" target="_blank" class="content">Як перевірка event.origin може бути обійдена</a><br class="mar_">
+					<a href="qwerty" target="_blank" class="content">Використання JSON для обходу фільтрів</a><br class="mar_">
+					<a href="qwerty" target="_blank" class="content">Експлуатація неправильних політик безпеки</a><br class="mar_">
+					<a href="qwerty" target="_blank" class="content">Використання messageEvent.data для маніпуляцій</a><br class="mar_">
+				</p>
+			</div>
+	 </div><br><br><br>
+
+
+
+	 <div class="block_simple">
+			<p class="p-0"><span id="Nav" class="content_2">Захист від атак через postMessage</span></p><hr>
+			<div class="block_black block_two">
+				<p class="pm-0">
+					<a href="qwerty" target="_blank" class="content">Перевірка origin перед обробкою повідомлення</a><br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Використання списку дозволених доменів</a> <br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Строгий контроль targetOrigin</a> <br><br>
+
+					<a href="qwerty" target="_blank" class="content">Захист повідомлень за допомогою токенів</a><br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Додавання підпису або токена в повідомлення</a> <br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Перевірка автентичності даних</a> <br><br>
+
+					<a href="qwerty" target="_blank" class="content">Використання Content Security Policy (CSP)</a><br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Блокування шкідливих скриптів через CSP</a> <br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Контроль джерел, з яких можна отримувати postMessage</a> <br><br>
+
+					<a href="qwerty" target="_blank" class="content">Валідація та обмеження команд</a><br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Обмеження типів повідомлень</a> <br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Використання схеми валідації JSON</a> <br>
+				</p>
+			</div>
+	 </div><br><br><br>
+
+
+
+	 <div class="block_simple">
+			<p class="p-0"><span id="Nav" class="content_2">Інструменти</span></p><hr>
+			<div class="block_black block_two">
+				<p class="pm-0">
+					<a href="qwerty" target="_blank" class="content">Burp Suite – перехоплення та модифікація postMessage</a><br class="mar_">
+					<a href="qwerty" target="_blank" class="content">Chrome DevTools – аналіз переданих повідомлень</a><br class="mar_">
+					<a href="qwerty" target="_blank" class="content">DOM Invader (PortSwigger) – дослідження взаємодії між сторінками</a><br class="mar_">
+					<a href="qwerty" target="_blank" class="content">Custom JavaScript Payloads – генерація та відправка тестових повідомлень</a><br class="mar_">
+				</p>
+			</div>
+	 </div><br><br><br>
+
+
+
+
+
+	 <div class="block_simple">
+			<p class="p-0"><span id="Nav" class="content_2">Приклади атак</span></p><hr>
+			<div class="block_black block_two">
+				<p class="pm-0">
+					<a href="qwerty" target="_blank" class="content">Вразливості в популярних веб-додатках</a><br class="mar_">
+					<a href="qwerty" target="_blank" class="content">Атаки через вбудовані віджети та інтеграції</a><br class="mar_">
+					<a href="qwerty" target="_blank" class="content">Маніпуляція OAuth через postMessage</a><br class="mar_">
+				</p>
+			</div>
+	 </div><br><br><br>
+
+	 <!-- <a href="qwerty" target="_blank" class="content">qwerty</a><br class="mar_">
+	 <a href="" target="_blank" class="content_3"><span class="two_s">|</span> qwer</a> <br> -->
+
+
+
+
+
+	 <!-- <div class="block_simple">
+			<p class="p-0"><span id="Nav" class="one">Nav</span></p>
+			<div class="block_black block_two">
+				<p class="pm-0">
+					<a href="qwerty" target="_blank" class="ping_dark_bold">qwerty</a> <br>
+				</p>
+			</div>
+	 </div> -->
+
+
+
+
+
+
+
+
+
+
+<a class="up" href="#up">&#11145;</a>
+  </div>
+<a class="left" href="../../../man.html">&#11144;</a>
+
+<!-- &nbsp; &lt;  &gt; -->
+	<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js"></script>
+    <script type="text/javascript" src="../fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+    <link rel="stylesheet" type="text/css" href="../fancybox/jquery.fancybox-1.3.4.css" media="screen" />
+<script type="text/javascript">
+jQuery(document).ready(function() {
+        jQuery(".fancybox").fancybox();
+});
+</script>
+</body>
+</html>

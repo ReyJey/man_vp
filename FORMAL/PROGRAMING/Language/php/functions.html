@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>PHP/FUNCTIONS</title>
+	<link href="../man.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+
+
+	<div id="up" class="main_general_simple">
+		<h2 class="line">PHP / FUNCTIONS</h2>
+
+
+		<!-- <div class="block_3">
+				<ul>
+					<li> <a href="#Arrays" class="content">Arrays</a></li>
+				</ul>
+		</div><br> -->
+
+
+    <div class="block_3">
+        <ul>
+          <li> <a href="#Boolean" class="one">Boolean</a></li>
+          <li> <a href="#Variables" class="one">Variables</a></li>
+          <li> <a href="#Strings" class="one">Strings</a></li>
+          <li> <a href="#Arrays" class="one">Arrays</a></li>
+        </ul>
+    </div><br>
+
+    <p class="p-0"><span id="Arrays" class="one">Arrays</span>
+    <div class="block_3">
+        <ul>
+          <li> <a href="#array_sum" class="content">array_sum()</a> <span class="help">| Count</span></li>
+          <li> <a href="#count" class="content">count()</a> <span class="help">| Count</span></li>
+          <li> <a href="#array_key_exists" class="content">array_key_exists()</a> <span class="help">| Search by key</span></li>
+          <li> <a href="#in_array" class="content">in_array()</a> <span class="help">| Search by value</span></li>
+          <li> <a href="#array_search" class="content">array_search()</a> <span class="help">| Search by value</span></li>
+          <li> <a href="#unset" class="content">unset()</a> <span class="help">| Delete</span></li>
+          <li> <a href="#implode" class="content">implode()</a> <span class="help">| Forming</span></li>
+          <li> <a href="#explode" class="content">explode()</a> <span class="help">| Forming</span></li>
+          <li> <a href="#str_split" class="content">str_split()</a><span class="help">| Forming</span></li>
+          <li> <a href="#sort" class="content">sort()</a><span class="help">| Sorts</span></li>
+          <li> <a href="#asort" class="content">asort()</a><span class="help">| Sorts</span></li>
+          <li> <a href="#ksort" class="content">ksort()</a><span class="help">| Sorts</span></li>
+          <li> <a href="#rsort(); arsort(); krsort()" class="content">rsort()</a><span class="help">| Sorts</span></li>
+          <li> <a href="#rsort(); arsort(); krsort()" class="content">arsort()</a><span class="help">| Sorts</span></li>
+          <li> <a href="#rsort(); arsort(); krsort()" class="content">krsort()</a><span class="help">| Sorts</span></li>
+        </ul>
+
+        <ul>
+          <li> <a href="" class="one">Related Topics:</a></li>
+          <li> <a href="arr_type.html" class="topics">Type Array</a></li>
+          <li> <a href="str_func.html" class="topics">Functions String</a></li>
+          <li> <a href="https://snipp.ru/php/echo-array" class="topics">Как вывести PHP массив</a></li>
+        </ul>
+    </div>
+    <p><a href="https://www.php.net/manual/ru/ref.array.php" class="link">www.php.net/manual</a></p>
+
+
+
+
+
+      <div class="block">
+    			<p class="p-0"><span id="array_sum" class="two">array_sum()</span>  - Подсчет общей суммы числовых значений массива.</p>
+    			<p>
+    				- Игнорирует нечисловые значения. <br>
+    				- Если чисел в массиве не будет, то функция array_sum() вернёт «0».
+    		  </p>
+    	</div>
+
+      <div class="block">
+    			<p class="p-0"><span id="count" class="two">count()</span> - Подсчет элементов массива.</p>
+    	</div>
+
+    	<div class="block">
+    			<p class="p-0"><span id="array_key_exists" class="two">array_key_exists()</span> - Поиск ключа или индекса массива.</p>
+    			<p class="p-0">
+    					- Возвращает true если находит. <br><br>
+
+    				<code class="code_style">
+    					<span class="two">#1</span><br>
+    					$products = array('pants' => 4.00,<br>
+    					&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'sweatshot' => 5.00,<br>
+    					&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'snickers' => 8.00);<br><br>
+
+    					if (array_key_exists('sweatshot', $products)) {<br>
+    					  print "Have";<br>
+    					}<br><br>
+
+    					<span class="two">#2</span><br>
+    					$books = array("Изучаем РНР 7 руководство по созданию интерактивных веб-сайтов. Дэвид Скляр.",<br>
+    					&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"PHP и MySQL. Библия программиста ( PDFDrive )");<br><br>
+
+    					if (array_key_exists(1, $books)) {<br>
+    					  print "Have $books[1]";<br>
+    					}<br>
+    				</code>
+         </p>
+    	</div>
+
+    	<div class="block">
+    		<p class="p-0">
+    			<span id="in_array" class="two">in_array()</span> - Поиск по значению.<br>
+    		</p>
+    	</div>
+
+    	<div class="block">
+    		<p class="p-0">
+    			<span id="array_search" class="two">array_search()</span> - Поиск по значению.<br>
+    		</p>
+    	</div>
+
+    <!-- UNSET -->
+    		<div class="block">
+    			<p class="p-0">
+    				<span id="unset" class="two">unset()</span> - Удаление элемента по ключу.<br><br>
+
+    	      <code class="code_style"> <span class="two_s"># ...</span> <br> unset(array[key]);</code><br>
+
+    				<code class="code_style"><br>
+    					<span class="two_s"># ...</span> <br>
+    					$dinner = array("Cola", "Sprite", "Pepsi");<br>
+    					unset($dinner[1]);<br>
+    				</code>
+    			</p>
+    	  </div>
+
+    <!-- IMPLODE -->
+    		<div class="block">
+    			<p class="p-0">
+    				<span id="implode" class="two">implode()</span> - Формирует симфольную строку из элементов массива.<br>
+    			  	<code class="code_style">
+    						$arr = array('one', 'two', 'three');<br><br>
+    						$num = implode(". ", $arr);<br>
+    						print $num; <br>
+    			  	</code>
+    			</p>
+    	  </div>
+
+    <!-- EXPLODE -->
+    			<div class="block">
+    				<p class="p-0">
+    					<span id="explode" class="two">explode()</span> - Формирует из символьной строки массив.<br>
+    				  	<code class="code_style">
+    							$fish = 'Bass, Carp, Pike, Flounder'; <br>
+    							$fish_list = explode(', ', $fish); <br>
+    							print $fish_list[2];<br>
+    				  	</code>
+    				</p>
+    			</div>
+
+    <!-- str_split() -->
+    			<div class="block">
+    				<p class="p-0">
+    					<span id="str_split" class="two">str_split()</span> - Формирует массив из подстроки. <span class="help_cooks"> cooks</span><br>
+    				</p>
+    			</div>
+
+    <!-- SORT -->
+    			<div class="block">
+    				<p class="p-0">
+    					<span id="sort" class="two">sort()</span> - Сортирует массив в порядке возрастания.<br>
+    							<code class="code_style">
+    								$fish = array('Bass', 'Carp', 'Pike', 'Flounder');<br><br>
+
+    								sort($fish);<br><br>
+
+    								foreach ($fish as $key => $value) {<br>
+    								  print "$value &lt;br&gt;";<br>
+    								}<br>
+    							</code>
+    						<span class="red">- Не стоит использовать функцию с асоциативными массивами, так как ключи будут зброшенны.</span>
+    				</p>
+    			</div>
+
+
+    <!-- ASORT -->
+    			<div class="block">
+    				<p class="p-0">
+    					<span id="asort" class="two">asort()</span> - Сортирует массив в порядке возрастания с сохранением порядка ключей.<br>
+    				</p>
+    			</div>
+
+    <!-- KSORT -->
+    			<div class="block">
+    				<p class="p-0">
+    					<span id="ksort" class="two">ksort()</span> - Сортирует массив по ключам в порядке возрастания.<br>
+    				</p>
+    			</div>
+
+    <!-- RSORT . ARSORT . KRSORT -->
+    			<div class="block">
+    				<p class="p-0">
+    					<span id="rsort(); arsort(); krsort()" class="two">rsort(); arsort(); krsort()</span><br>
+    						- Функции антагонисты sort(); asort(); ksort().<br>
+    				</p>
+    			</div>
+
+
+
+
+<a class="up" href="#up">&#11145;</a>
+  </div>
+
+
+<!-- &nbsp; &lt;  &gt;  + -->
+	<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js"></script>
+    <script type="text/javascript" src="../fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+    <link rel="stylesheet" type="text/css" href="../fancybox/jquery.fancybox-1.3.4.css" media="screen" />
+<script type="text/javascript">
+jQuery(document).ready(function() {
+        jQuery(".fancybox").fancybox();
+});
+</script>
+</body>
+</html>

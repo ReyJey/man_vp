@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>SocH/MUSICOLOGY/ANKI</title>
+	<link href="../../man.css" rel="stylesheet" type="text/css">
+	<link href="../code_style.css" rel="stylesheet" type="text/css">
+</head>
+
+
+<body class="new_style">
+<div class="new_block_row">
+		<div id="show_info" class="resized transparent">
+			<div class="info"></div>
+		</div>
+
+		<div class="main_resized_v3 width-mc">
+				<div class="main_resized_v3 width-mc">
+						<p>
+              <span class="nav_0">SocH / MUSICOLOGY</span><br>
+              └── <span class="nav_1">ANKI</span> <br>
+&nbsp; &nbsp;     ├── <a href="НОТНА_СИСТЕМА" class="content show_popup">НОТНА СИСТЕМА</a><br>
+							</p>
+			   </div>
+		</div>
+</div>
+
+
+
+
+
+<div> <!-- НОТНА_СИСТЕМА -->
+		<div id="НОТНА_СИСТЕМА" class="d-none">
+				<p><span class="one">НОТНА СИСТЕМА</span></p>
+				<p><span class="nav_2">Нотний стан</span> - Це п’ять горизонтальних ліній, на яких записуються ноти</p>
+				<p><span class="nav_2">Розташування нот</span> - На лініях - (знизу вгору): E, G, B, D, F ("Every Good Boy Does Fine"). У проміжках - (знизу вгору): F, A, C, E ("FACE"). </p>
+
+		</div>
+</div>
+
+
+
+
+
+<div> <!-- QWERTY -->
+		<div id="QWERTY" class="d-none">
+				<p><span class="one">QWERTY</span></p>
+				<p><span class="nav_2">qwerty</span> - qwertyu</p>
+		</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<div>
+			<div id="LINK" class="d-none">
+					<p><span class="one">LINK</span></p>
+						<p class="pm-0"><span class="two_s">QWERTY</span></p>
+						<div class="block_two">
+							<p class="pm-0">
+								<a href="qwerty" class="link" target="_blank">qwertu</a><br>
+							</p>
+						</div>
+			</div>
+	</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+			<footer>
+					<ul class="list_footer foo">
+						<li><a class="icon" href="../skills.html">&#10700;</a></li>
+						<li><a class="icon" href="../../info.html">&#128712;</a></li>
+						<li><a class="icon content show_popup" href="note">&#128458;</a></li>
+						<li><a class="icon" href="anki.html" target="_blank" href="anki.html">&#9398;</a></li>
+						<li><a class="icon content show_popup" href="LINK">&#9409;</a></li>
+					</ul>
+			</footer>
+
+
+<!-- &nbsp; &lt; &gt; -->
+<a class="left" href="../../man.html">&#11144;</a>
+			</div>
+
+
+
+			<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js"></script>
+			<script type="text/javascript" src="fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+			<link rel="stylesheet" type="text/css" href="fancybox/jquery.fancybox-1.3.4.css" media="screen" />
+			<script type="text/javascript">
+			jQuery(document).ready(function() {
+				jQuery(".fancybox").fancybox();
+			});
+			</script>
+
+
+		<!-- Output in window -->
+			<script>
+			var triggerTabList = [].slice.call(document.querySelectorAll('.show_popup'))
+			triggerTabList.forEach(function(triggerEl) {
+				triggerEl.addEventListener('click', function(e) {
+					e.preventDefault();
+
+					var tab = $(this).attr('href');
+					$("#show_info .info").html($(`#${tab}`).html());
+
+					let el = document.getElementById('show_info');
+
+					var tab = $(this).attr('href');
+					$("#show_info .info").html($(`#${tab}`).html());
+
+				});
+
+			});
+
+			// function printText(el) {
+			// 	let letterTimeout = 5
+			// 	let text = el.innerHTML
+			// 	let i = 1
+			// 	let print__fn = function() {
+			// 		if (i <= text.length) {
+			// 			el.innerHTML = text.substr(0, i);
+			// 			setTimeout(arguments.callee, letterTimeout);
+			// 		}
+			// 		i++;
+			// 	}
+			// 	print__fn() // init
+			// };
+			</script>
+
+
+
+			<!-- 	<script>
+			$("#show_info").hide();
+
+			var triggerTabList = [].slice.call(document.querySelectorAll('.show_popup'))
+			triggerTabList.forEach(function(triggerEl) {
+				triggerEl.addEventListener('click', function(e) {
+					e.preventDefault();
+
+			$("#show_info").hide("fast");
+					var tab = $(this).attr('href');
+					$("#show_info .info").html($(`#${tab}`).html());
+					$("#show_info").show("fast");
+				});
+
+			});
+
+
+				document.querySelector('.close').addEventListener('click', function(e) {
+					e.preventDefault();
+			$("#show_info").hide("fast");
+
+				});
+			</script> -->
+
+</body>
+
+</html>

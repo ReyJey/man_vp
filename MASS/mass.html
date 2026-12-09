@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>MASS/INTERFACE </title>
+	<link href="../man.css" rel="stylesheet" type="text/css">
+	<link href="../code_style.css" rel="stylesheet" type="text/css">
+</head>
+
+
+<body class="new_style">
+<div class="new_block_row">
+		<div id="show_info" class="resized transparent">
+			<div class="info"></div>
+		</div>
+
+		<div class="main_resized_v3 width-mc">
+				<div class="main_resized_v3 width-mc">
+						<!-- <h3 class="title">ELECTRICAL ENGINEERING / Computer Hardware</h3> -->
+            <p>
+              <a href="" class="nav_3">M</a><a href="../man.html" class="nav_3">A</a>N INTERFACE <br>
+├── <span class="nav_1">TEO</span> <br>
+├── <span class="nav_1">FORMAL</span> <br>
+├── <span class="nav_1">NATURAL</span> <br>
+├── <span class="nav_1">SOCIALLY HUMANITARIAN</span> <br>
+│ &nbsp; └── <a href="Geography" class="content show_popup">Geography</a> <br>
+├── <span class="nav_1">VITRUVIANO</span> <br>
+└── <span class="nav_1">WHOLE SISTEM</span> <br>
+							</p>
+			   </div>
+		</div>
+</div>
+
+
+
+
+
+<div> <!-- FORMAL -->
+
+</div>
+
+
+
+<div> <!-- SOCIALLY HUMANITARIAN -->
+		<div id="Geography" class="d-none">
+				<p class="pm-0">
+					<span class="one"><span class="comment">SOCIALLY HUMANITARIAN / </span> Geography</span> <br>
+					├── <a href="SocH/MUSICOLOGY/theory.html" class="content">Основи фізичної географії:</a> <br>
+					└── <a href="SocH/MUSICOLOGY/anki.html" class="content">Anki</a>
+				</p>
+		</div>
+</div>
+
+
+<div> <!-- VITRUVIANO -->
+
+</div>
+
+
+
+
+
+
+<!-- <div>
+		<div id="qwerty" class="d-none">
+				<p class="pm-0">
+					<span class="one"><span class="comment">QWERTY / </span> qwert</span>
+				</p>
+		</div>
+</div> -->
+
+
+
+
+
+
+
+
+
+	<div>
+			<div id="LINK" class="d-none">
+					<p><span class="one">LINK</span></p>
+						<p class="pm-0"><span class="two_s">QWERTY</span></p>
+						<div class="block_two">
+							<p class="pm-0">
+								<a href="qwerty" class="link" target="_blank">qwertu</a><br>
+							</p>
+						</div>
+			</div>
+	</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<footer>
+			<ul class="list_footer foo">
+				<li><a class="icon" href="VITRUVIANO/skills/skills.html">&#10700;</a></li>
+				<li><a class="icon" href="notes.html">&#128458;</a></li>
+				<li><a class="icon" href="accesses/accesses.html">&#128712;</a></li>
+			</ul>
+	</footer>
+
+
+<a class="up" href="#up">&#11145;</a>
+ </div>
+<a class="left" href="man.html">&#11144;</a>
+
+
+
+			<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js"></script>
+			<script type="text/javascript" src="fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+			<link rel="stylesheet" type="text/css" href="fancybox/jquery.fancybox-1.3.4.css" media="screen" />
+			<script type="text/javascript">
+			jQuery(document).ready(function() {
+				jQuery(".fancybox").fancybox();
+			});
+			</script>
+
+
+		<!-- Output in window -->
+			<script>
+			var triggerTabList = [].slice.call(document.querySelectorAll('.show_popup'))
+			triggerTabList.forEach(function(triggerEl) {
+				triggerEl.addEventListener('click', function(e) {
+					e.preventDefault();
+
+					var tab = $(this).attr('href');
+					$("#show_info .info").html($(`#${tab}`).html());
+
+					let el = document.getElementById('show_info');
+
+					var tab = $(this).attr('href');
+					$("#show_info .info").html($(`#${tab}`).html());
+
+				});
+
+			});
+
+			// function printText(el) {
+			// 	let letterTimeout = 5
+			// 	let text = el.innerHTML
+			// 	let i = 1
+			// 	let print__fn = function() {
+			// 		if (i <= text.length) {
+			// 			el.innerHTML = text.substr(0, i);
+			// 			setTimeout(arguments.callee, letterTimeout);
+			// 		}
+			// 		i++;
+			// 	}
+			// 	print__fn() // init
+			// };
+			</script>
+
+
+
+			<!-- 	<script>
+			$("#show_info").hide();
+
+			var triggerTabList = [].slice.call(document.querySelectorAll('.show_popup'))
+			triggerTabList.forEach(function(triggerEl) {
+				triggerEl.addEventListener('click', function(e) {
+					e.preventDefault();
+
+			$("#show_info").hide("fast");
+					var tab = $(this).attr('href');
+					$("#show_info .info").html($(`#${tab}`).html());
+					$("#show_info").show("fast");
+				});
+
+			});
+
+
+				document.querySelector('.close').addEventListener('click', function(e) {
+					e.preventDefault();
+			$("#show_info").hide("fast");
+
+				});
+			</script> -->
+
+</body>
+
+</html>

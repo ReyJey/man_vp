@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>OSINT</title>
+	<link href="../../man.css" rel="stylesheet" type="text/css">
+	<link href="../../code_style.css" rel="stylesheet" type="text/css">
+</head>
+
+
+<body>
+
+		<div id="show_info" class="resized">
+			<div class="info"></div>
+		</div>
+
+
+			<div class="main_resized">
+				<h3 class="line">OSINT</h3>
+
+
+
+<div class="block_33">
+					<!-- First row -->
+					<div class="block_1">
+					  <p class="p-0"><a href="#" class="white_head">GENERAL</a></p>
+							<ul class="list_code">
+								<li> <a href="Links" class="content show_popup">Links</a></li>
+						 </ul><br><br>
+					</div>
+
+
+
+
+				<!-- Second row -->
+				<div class="block_1">
+					<p class="p-0"><a href="#" class="white_head">TWO</a></p>
+					 <ul class="list_code">
+						 <li> <a href="Alphabet" class="content show_popup">qwerty</a></li>
+					</ul><br><br>
+				</div>
+
+
+
+
+			<!-- Third row -->
+			<div class="block_1">
+				<div>
+					<p class="p-0"><a href="#" class="white_head">THREE</a></p>
+					 <ul class="list_code">
+						 <li> <a href="Present_Simple" class="content show_popup">qwerty</a></li>
+					 </ul><br><br>
+				</div>
+			</div>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+																																			<!-- First row -->
+<!-- *****************************************************************************************************************************************************
+***************************************************************************************************************************************************** -->
+<div>
+ 	<div> <!-- GENERAL . GENERAL . GENERAL . GENERAL . GENERAL . GENERAL -->
+				<div id="qwerty" class="d-none">
+					<p class="p-0"><span class="one">qwerty</span></p>
+					<p>
+
+					</p>
+				</div>
+ 	</div>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+																																	<!-- Second row -->
+<!-- *****************************************************************************************************************************************************
+***************************************************************************************************************************************************** -->
+<div>
+	 <div><!-- TWO -->
+			<div id="Alphabet" class="d-none">
+					<p class="p-0"><span class="one">Alphabet</span></p>
+					<p>
+
+					</p>
+			</div>
+   </div>
+</div>
+
+
+
+																																<!-- Third row -->
+<!-- *****************************************************************************************************************************************************
+***************************************************************************************************************************************************** -->
+
+
+  <div>  <!-- THREE -->
+				<div id="Present_Simple" class="d-none">
+						<div class="block_3">
+
+						</div>
+				</div>
+  </div>
+
+
+
+
+
+
+																																		<!-- GENERAL -->
+<!-- ****************************************************************************************************************************************************
+**************************************************************************************************************************************************** -->
+	<div id="Links" class="d-none">
+		<p><span class="one">Links</span></p>
+		<div class="block">
+      <p class="p-0">
+				<span class="two_s">Review</span><br>
+        <a href="https://uk.bellingcat.com/" class="link">bellingcat.com</a><br><br>
+
+				<span class="two_s">Learning</span><br>
+				<a href="https://ru.bellingcat.com/materialy/2021/11/15/first-steps-to-getting-started-in-open-source-research-ru/" class="link">bellingcat.com</a>
+      </p>
+    </div>
+	</div>
+
+
+
+			<footer>
+					<ul class="list_footer foo">
+						<li><a class="icon" href="../skills.html">&#10700;</a></li>
+						<li><a class="icon" href="../notes.html">&#128458;</a></li>
+						<li><a class="icon" href="../info.html">&#128712;</a></li>
+						<li><a class="icon" target="_blank" href="anki.html">&#9398;</a></li>
+						<li><a class="icon content show_popup" href="Links">&#9404;</a></li>
+					</ul>
+			</footer>
+
+
+<!-- &nbsp; &lt; &gt; -->
+<a class="left" href="../man.html">&#11144;</a>
+			</div>
+
+
+
+			<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js"></script>
+			<script type="text/javascript" src="fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+			<link rel="stylesheet" type="text/css" href="fancybox/jquery.fancybox-1.3.4.css" media="screen" />
+			<script type="text/javascript">
+			jQuery(document).ready(function() {
+				jQuery(".fancybox").fancybox();
+			});
+			</script>
+
+
+		<!-- Output in window -->
+			<script>
+			var triggerTabList = [].slice.call(document.querySelectorAll('.show_popup'))
+			triggerTabList.forEach(function(triggerEl) {
+				triggerEl.addEventListener('click', function(e) {
+					e.preventDefault();
+
+					var tab = $(this).attr('href');
+					$("#show_info .info").html($(`#${tab}`).html());
+
+					let el = document.getElementById('show_info');
+
+					var tab = $(this).attr('href');
+					$("#show_info .info").html($(`#${tab}`).html());
+
+				});
+
+			});
+
+			// function printText(el) {
+			// 	let letterTimeout = 5
+			// 	let text = el.innerHTML
+			// 	let i = 1
+			// 	let print__fn = function() {
+			// 		if (i <= text.length) {
+			// 			el.innerHTML = text.substr(0, i);
+			// 			setTimeout(arguments.callee, letterTimeout);
+			// 		}
+			// 		i++;
+			// 	}
+			// 	print__fn() // init
+			// };
+			</script>
+
+
+
+			<!-- 	<script>
+			$("#show_info").hide();
+
+			var triggerTabList = [].slice.call(document.querySelectorAll('.show_popup'))
+			triggerTabList.forEach(function(triggerEl) {
+				triggerEl.addEventListener('click', function(e) {
+					e.preventDefault();
+
+			$("#show_info").hide("fast");
+					var tab = $(this).attr('href');
+					$("#show_info .info").html($(`#${tab}`).html());
+					$("#show_info").show("fast");
+				});
+
+			});
+
+
+				document.querySelector('.close').addEventListener('click', function(e) {
+					e.preventDefault();
+			$("#show_info").hide("fast");
+
+				});
+			</script> -->
+</body>
+
+</html>

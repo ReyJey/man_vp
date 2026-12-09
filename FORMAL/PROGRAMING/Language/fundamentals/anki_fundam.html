@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Fundamentals/Anki</title>
+	<link href="../man.css" rel="stylesheet" type="text/css">
+	<link href="../code_style.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+
+
+	<div id="up" class="main_general_simple">
+		<h2 class="line">Fundamentals / Anki</h2>
+
+
+
+		<div class="block left_menu">
+				<ul>
+					<li> <a href="#PROGRAMMING TYPES" class="content_2">PROGRAMMING TYPES</a></li>
+					<li> <a href="#DATA AND TYPE" class="content_2">DATA AND TYPE</a></li>
+					<li> <a href="#SCOPE" class="content_2">SCOPE</a></li>
+					<li> <a href="#OPERATORS" class="content_2">OPERATORS</a></li>
+					<li> <a href="#CONDITIONS" class="content_2">CONDITIONS</a></li>
+					<li> <a href="#FUNCTIONS" class="content_2">FUNCTIONS</a></li>
+					<li> <a href="#OOP" class="content_2">OOP</a></li>
+					<li> <a href="#ENCODING" class="content_2">ENCODING</a></li>
+					<li> <a href="#TOOLS" class="content_2">TOOLS</a></li>
+					<li> <a href="#OTHER" class="content_2">OTHER</a></li>
+					<li> <a href="#COBWEBS" class="content_2">COBWEBS</a></li>
+				</ul>
+		</div>
+
+
+		<!-- PROGRAMMING TYPES -->
+		<div class="block_simple">
+			<p class="p-0"><span id="PROGRAMMING TYPES" class="one">PROGRAMMING TYPES</span></p>
+			<p>
+				<span class="two_s">- Sistem programming?</span> - розраховано на продуктивність і простоту доступу до внутрішнього апаратного забезпечення, але при цьому мають високорівневі можливості. <br>
+				<span class="two_s"></span> -  <br>
+			</p>
+		</div>
+
+
+
+		<!-- DATA AND TYPE -->
+		<div class="block_simple">
+			<p class="p-0"><span id="DATA AND TYPE" class="one">DATA AND TYPE</span></p>
+			<p>
+				<span class="two_s">- Data Types?</span> - Data Type це інформація про елемент що вкакує на правила яким підкоряється цей тип, наприклад операції які дозволенні над ним. <br>
+				<span class="two_s">- Data Type Conversion? Які види?</span> - *Зміна типу даних *Поділяється на явне/неявне перетворення.<br>
+				<span class="two_s">- Data structures</span> - Cпосіб організації даних<br>
+				<span class="two_s">- Неявне перетворення типів </span> - Автоматичне перетворення типу. Відбувається без спеціального втручання програміста.<br>
+				<span class="two_s">- У яких випадках відбувається неявне перетворення типів? </span> - Це відбувається, коли бінарний оператор має два операнди з різними типами даних. Залежно від оператора один з операндів буде перетворено на тип даних іншого. <br>
+				<span class="two_s">- Явне перетворення типів </span> - Метод перетворення одного типу на інший. <br>
+				<span class="two_s">- Constant</span> - Константа це змінна що зберігає значення яке не може бути зміненно. <br>
+				<span class="two_s">- Variable</span> - Це іменовані області пам'яті, що зберігають інформацію, яка може змінюватися під час виконання програми. <br>
+				<span class="two_s">- Integer</span> - Цілочисельний тип даних. Це ціле негативне / не негативне число, без дробової частини. <br>
+				<span class="two_s">- Floating Point</span> - Тип даних. Являє собою число з дробовою частиною негативне / позитивне. <br>
+				<span class="two_s">- Альтрнативна назва Floating Point?</span> - float, double, real <br>
+				<span class="two_s">- String</span> - Тип даних. Являє собою послідовність символів які зберігаються в константах або змінних.<br>
+				<span class="two_s">- Character</span> - Підтип типу String. Що являє собою окремий символом.<br>
+				<span class="two_s">- Boolean</span> - Тип даних. Являє собою значення true / false що є еквівалентами 0 / 1.<br>
+				<span class="two_s">- Array</span> - Тип даних. Є упорядкованою структурою даних. Значення пов'язані індексами/ключами. <br>
+				<span class="two_s">- Nothing</span> -  Тип даних. Вказує на значення, яке відсутнє або не припустимо.<br>
+				<span class="two_s">- У яких випадках з'являється тип nothing?</span> - Виникає в результаті обчислення в деяких операціях, наприклад, таких як поділ нуль на нуль. <br>
+				<span class="two_s">- </span><br>
+			</p>
+		</div>
+
+
+		<!-- SCOPE -->
+		<div class="block_simple">
+			<p class="p-0"><span id="SCOPE" class="one">SCOPE</span></p>
+			<p>
+				<span class="two_s">- Область видимості змінної?</span> - Это способ об'явить переменную так что она будет доступна или не доступна функции.<br>
+				<span class="two_s">- Типы области видимости переменной</span> - Глобальная . Локальная<br>
+				<span class="two_s">- Что такое локальная область видимости переменной?</span> - Ограниченая обл. видимости переменной. Обратится к перем. можно только если мы находимся в ее обл. видимости.<br>
+				<span class="two_s"></span> -  <br>
+			</p>
+		</div>
+
+
+  	<!-- OPERATORS -->
+		<div class="block_simple">
+			<p class="p-0"><span id="OPERATORS" class="one">OPERATORS</span></p>
+			<p>
+				<span class="two_s">- Асоціативність<sup>r</sup></span> Це правило, яке використовується коли оператори мають рівний пріоритет виконання.<br>
+				<span class="two_s">- Expression - </span> <i>(Вираз)</i> Це конструкція обчислення, в результаті якого видається значення. <br>
+				<span class="two_s">- Logical operators<sup>r</sup></span> - Використовуються для роботи з умовними операторами <br>
+				<span class="two_s">- Складові чи комбіновані оператори<sup>r</sup> </span> [ <b>+=</b> ] [ <b>-=</b> ] [ <b>*=</b> ] [ <b>/=</b> ] [ <b>%=</b> ]  Здійснює арифметичну операцію та присвоює до вже існуючого значення.<br>
+				<span class="two_s">- Operators comparison / relation</span> - Оператори порівнюють значення двох операндів між собою.<br>
+				<span class="two_s">- %</span> Оператор деление по модулю. Делит два числа возвращая остаток от деления.<br>
+				<span class="two_s">- </span><br>
+			</p>
+		</div>
+
+
+		<!-- CONDITIONS -->
+		<div class="block_simple">
+			<p class="p-0"><span id="CONDITIONS" class="one">CONDITIONS</span></p>
+			<p>
+				<span class="two_s">- Conditions or Control Structures or Selection Control Structures</span>  - "Умови". "Керуючі конструкції". "Структури контролю вибору" Це правила послідовності виконання коду. <br>
+				<span class="two_s">- if, else, elseif[elif] - </span>Умовні оператори перевіряють умову та в залежності від результату true/false виконує або ігнорує інструкцію. <br>
+				<span class="two_s">- while</span> - Цикл while виконує ітерацію доки значення є True. <br>
+				<span class="two_s">- do while</span> - Цикл do while виконує ітерацію доки значення є true. Також виконати ітерацію хоча б один раз, навіть якщо значення є false.  <br>
+				<span class="two_s">- for</span> - Цикл складається із трьох виразів. Ініціалізація. Перевірка. Ітерація. Перший вираз ініціалізації виконується на початку циклу один раз. Другий вираз перевірка при кожній ітерації аналізується і якщо результат true виконується у фігурних дужках. Третій вираз ітерація виконується у кожному повторенні.  <br>
+				<span class="two_s"></span> -  <br>
+			</p>
+		</div>
+
+
+		<!-- FUNCTIONS -->
+		<div class="block_simple">
+			<p class="p-0"><span id="FUNCTIONS" class="one">FUNCTIONS</span></p>
+			<p>
+				<span class="two_s">- Аргументи функції?</span> - Аргумент це змінна, що приймає дані і передає її параметру функції.<br>
+				<span class="two_s">- Анононімна функція . Функціональний літерал . Лямбда<sup>r</sup></span> - Функція без імені.<br>
+				<span class="two_s">- Для чого використовується анонімна функція?</span> - Використовуються як аргумент для передачі у функцію вищого порядку.<br>
+				<span class="two_s"></span> -  <br>
+			</p>
+		</div>
+
+
+		<!-- OOP -->
+		<div class="block_simple">
+			<p class="p-0"><span id="OOP" class="one">OOP</span></p>
+			<p>
+				<span class="two_s">- Що таке OOP</span> - Парадигма програмування, основні принципи це: Encapsulation; Inheritance; Polymorphism<br>
+				<span class="two_s">- Class</span> - Тип, що описує об'єкт. Свого роду схема або прототип, на основі якого ствоюється обʼєкт і програмується його поведінка.<br>
+				<span class="two_s">- Object</span> - Екземпляк класу. Це створений обєкт на основі класу.<br>
+				<span class="two_s">- Object інші імена</span> - Екземпляк класу. Instance.<br>
+				<span class="two_s">- Метод класу<sup>r</sup></span> - Функція, що належить класу<br>
+				<span class="two_s">- SOLID</span> - Методи побудови програми з метою покращення коду.<br>
+					<span class="two_s">&nbsp; - SOLID - Single Responsibility Principle</span> - Клас повинен робити щось одне, але якісно.<br>
+					<span class="two_s">&nbsp; - SOLID - Open and Closed Principle</span> - Класи, модулі, функції повині бути здатні до розширення, але не для модифікації.<br>
+				<span class="two_s"></span> -  <br>
+			</p>
+		</div>
+
+
+		<!-- ENCODING -->
+		<div class="block_simple">
+			<p class="p-0"><span id="ENCODING" class="one">ENCODING</span></p>
+			<p>
+				<span class="green_bold">#Byte</span><br>
+					<span class="two_s">- Byte</span> -  Байти складаються з біт. <br>
+					<span class="two_s">&nbsp; How many bits in a byte?</span> - 8 bits. <br>
+				<span class="two_s"></span> -  <br>
+			</p>
+		</div>
+
+
+		<!-- TOOLS -->
+		<div class="block_simple">
+			<p class="p-0"><span id="TOOLS" class="one">TOOLS</span></p>
+			<p>
+				<span class="two_s">- Compiler? Як працює?</span> - * Переводить вихідний код на машинний. * Перекладає одразу весь код. Запускається перед виконанням програми. <br>
+				<span class="two_s"></span> -  <br>
+				<span class="two_s"></span> -  <br>
+			</p>
+		</div>
+
+
+		<!-- OTHER -->
+		<div class="block_simple">
+			<p class="p-0"><span id="OTHER" class="one">OTHER</span></p>
+			<p>
+				<span class="two_s">- Machine Dependent?</span> - Параметр якій змінюється залежно від характеристик апаратного забезпечення. <br>
+				<span class="two_s">- Files</span> - Файли діляться на бінарні і текстові. <br>
+				<span class="two_s">- Що містить символьний рядок?</span> -  Може містити текст і двійкові файли. <br>
+				<span class="two_s">- Keywords</span> - Зарезервовані слова, що використовуються як оператори в конструкціях, функціях. <br>
+				<span class="two_s"></span> -  <br>
+			</p>
+		</div>
+
+
+		<!-- COBWEBS -->
+		<div class="block_simple">
+			<p class="p-0"><span id="COBWEBS" class="one">COBWEBS</span></p>
+			<p>
+				<span class="two_s">- Різниця між пробілами і табами?</span> - Різні символи, зберігаються по різному, займають різну кількість памʼяті. <br>
+				<span class="two_s">- Що можна використовувати в функції?</span> - Conditions, functions, objects.<br>
+				<span class="two_s"></span> -  <br>
+			</p>
+		</div>
+
+
+<a class="left" href="../man.html">&#11144;</a>
+<a class="up" href="#up">&#11145;</a>
+  </div>
+
+
+<!-- &nbsp; &lt;  &gt;  + -->
+	<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js"></script>
+    <script type="text/javascript" src="../fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+    <link rel="stylesheet" type="text/css" href="../fancybox/jquery.fancybox-1.3.4.css" media="screen" />
+<script type="text/javascript">
+jQuery(document).ready(function() {
+        jQuery(".fancybox").fancybox();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Physics</title>
+	<link href="../man.css" rel="stylesheet" type="text/css">
+</head>
+
+
+<body>
+
+		<div id="show_info">
+			<div class="info"></div>
+		</div>
+
+
+			<div class="main">
+				<h2 class="line">Physics</h2>
+
+
+<!-- First row -->
+			<div class="block_33">
+
+					<div class="block_1">
+					  <p class="p-0"><a href="#" class="white_head">GENERAL</a></p>
+							<ul class="list_code">
+								<li> <a href="Links" class="content show_popup">Links</a></li>
+						 </ul><br><br>
+					</div>
+
+
+
+
+<!-- Second row -->
+					<div>
+						<p class="p-0"><a href="#" class="white_head">2222222222</a></p>
+						 <ul class="list_code">
+							  <li> <a href="" class="content show_popup">...........</a></li>
+						</ul><br><br>
+					</div>
+
+
+
+
+<!-- Third row  -->
+					<div>
+						<p class="p-0"><a href="#" class="white_head">33333333</a></p>
+						<ul class="list_code">
+							  <li> <a href="" class="content show_popup">.....</a></li>
+					 </ul><br><br>
+					</div>
+
+			</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+																																			<!-- First row -->
+<!-- *****************************************************************************************************************************************************
+***************************************************************************************************************************************************** -->
+<!-- GENERAL . GENERAL . GENERAL . GENERAL . GENERAL . GENERAL -->
+<div>
+				<div id="Links" class="d-none">
+					<p class="p-0"><span class="one">Links</span></p>
+					<p>
+						<a href="http://www.abitura.com/happy_physics/kaganov7.html" class="link">www.abitura.com</a><br>
+
+					</p>
+				</div>
+</div>
+
+
+
+
+
+
+
+																																	<!-- Second row -->
+<!-- *************************************************************************************************************************************************
+     ************************************************************************************************************************************************* -->
+
+<!-- ############ . ############ . ############ . ############ . ############ -->
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+																																			<!-- Third row  -->
+<!-- *************************************************************************************************************************************************
+		 ************************************************************************************************************************************************* -->
+<div>
+ <!-- ########## . ########## . ########## . ########## . ########## -->
+ <div>
+  <!-- Descriptions -->
+					<div id="Descriptions_oper" class="d-none">
+							<div class="block_3"><p class="p-0"><span class="one">Descriptions</span></p><p><a href="https://en.wikibooks.org/wiki/Programming_Fundamentals/Order_of_Operations" class="link">en.wikibooks.org</a></p></div>
+							<p>
+								 <span class="two">Description</span> <br>
+								 Елемент которы принимает значение(выражение) обрабатывает и вычисляет новое значение(выражение)<br>
+							</p>
+							<p>
+								 <span class="two">Type Operators</span> <br>
+								  <span class="five">Унарный</span> работает с одним операндом<br>
+									<span class="five">Бинарный</span> работает с двума операндами<br>
+									<span class="five">Тернарный</span> работает с тремя операндами<br>
+							</p>
+					</div>
+ </div>
+</div>
+
+
+
+					</div>
+
+<a class="left" href="../man.html">&#11144;</a>
+
+
+	<footer>
+			<ul class="list_footer foo">
+				<li><a class="icon" href="skills.html">&#10700;</a></li>
+				<li><a class="icon" href="info.html">&#128712;</a></li>
+				<li><a class="icon" href="../terminology.html">&#8734;</a></li>
+				<li><a class="" target="_blank" href="anki.html">ANKI</a></li>
+			</ul>
+	</footer>
+			</div>
+	<!-- &nbsp; &lt;  &gt; +      -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<!-- <div class="block">
+		<p>
+			<code class="code_style">
+				<span class="green">dolor</span><span class="two_s">:~$&nbsp;Lorem</span>
+			</code>
+		</p>
+	</div>
+
+	<div class="block_bottom_con">
+		<p class="p_small">
+			<span class="four">Lorem ipsum:</span> <br>
+			Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+		</p>
+	</div> -->
+
+	<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js"></script>
+	<script type="text/javascript" src="fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+	<link rel="stylesheet" type="text/css" href="fancybox/jquery.fancybox-1.3.4.css" media="screen" />
+	<script type="text/javascript">
+	jQuery(document).ready(function() {
+		jQuery(".fancybox").fancybox();
+	});
+	</script>
+
+
+<!-- Output in window -->
+	<script>
+	var triggerTabList = [].slice.call(document.querySelectorAll('.show_popup'))
+	triggerTabList.forEach(function(triggerEl) {
+		triggerEl.addEventListener('click', function(e) {
+			e.preventDefault();
+
+			var tab = $(this).attr('href');
+			$("#show_info .info").html($(`#${tab}`).html());
+
+			let el = document.getElementById('show_info');
+
+			var tab = $(this).attr('href');
+			$("#show_info .info").html($(`#${tab}`).html());
+
+		});
+
+	});
+
+	// function printText(el) {
+	// 	let letterTimeout = 5
+	// 	let text = el.innerHTML
+	// 	let i = 1
+	// 	let print__fn = function() {
+	// 		if (i <= text.length) {
+	// 			el.innerHTML = text.substr(0, i);
+	// 			setTimeout(arguments.callee, letterTimeout);
+	// 		}
+	// 		i++;
+	// 	}
+	// 	print__fn() // init
+	// };
+	</script>
+
+
+
+	<!-- 	<script>
+	$("#show_info").hide();
+
+	var triggerTabList = [].slice.call(document.querySelectorAll('.show_popup'))
+	triggerTabList.forEach(function(triggerEl) {
+		triggerEl.addEventListener('click', function(e) {
+			e.preventDefault();
+
+	$("#show_info").hide("fast");
+			var tab = $(this).attr('href');
+			$("#show_info .info").html($(`#${tab}`).html());
+			$("#show_info").show("fast");
+		});
+
+	});
+
+
+		document.querySelector('.close').addEventListener('click', function(e) {
+			e.preventDefault();
+	$("#show_info").hide("fast");
+
+		});
+	</script> -->
+</body>
+
+</html>

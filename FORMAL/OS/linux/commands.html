@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>LINUX/Commands</title>
+	<link href="../../../man.css" rel="stylesheet" type="text/css">
+	<link href="../../../code_style.css" rel="stylesheet" type="text/css">
+</head>
+
+
+<body class="new_style">
+<div class="new_block_row">
+		<div id="show_info" class="resized">
+			<div class="info"></div>
+		</div>
+
+		<div class="block left_menu">
+				<ul>
+					<li> <a href="#FILES_NAVIGATING" class="two">FILES & NAVIGATING</a></li><br>
+					<li> <a href="#NETWORKING" class="two">NETWORKING</a></li><br>
+					<li> <a href="#PROCESSES" class="two">PROCESSES</a></li><br>
+					<li> <a href="#SISTEM_INFO" class="two">SISTEM INFO</a></li><br>
+					<li> <a href="#COMPRESSING" class="two">COMPRESSING</a></li><br>
+					<li> <a href="#PERMISSIONS" class="two">PERMISSIONS</a></li><br>
+					<li> <a href="#SOME_OTHER" class="two">SOME OTHER</a></li><br>
+					<li> <a href="commands_E.html" class="link ping_dark_bold">EXTENSION</a></li>
+				</ul>
+		</div>
+
+		<div class="main_resized_v3">
+				<div class="main_resized_v3">
+						<h3 class="title">BASIC LINUX COMMANDS</h3>
+
+						<h4 id="FILES_NAVIGATING" class="line">FILES & NAVIGATING</h4>
+						<div class="block">
+								<div class="block_list">
+		              <ul class="list_code">
+										<li> <a href="ls_C" class="content show_popup">ls</a> <span class="help_super_min"> - directory listing</span></li>
+										<li> <a href="cd" class="content show_popup">cd</a> <span class="help_super_min"> - change to home directory</span></li>
+										<li> <a href="pwd" class="content show_popup">pwd</a> <span class="help_super_min"> - show current directory</span></li>
+										<li> <a href="file" class="content show_popup">file</a> <span class="help_super_min"> - determine type of files</span></li>
+										<li> <a href="mkdir" class="content show_popup">mkdir</a> <span class="help_super_min"> - create a directory dir</span></li>
+										<li> <a href="rm" class="content show_popup">rm</a> <span class="help_super_min"> - ....</span></li>
+										<li> <a href="cp" class="content show_popup">cp</a> <span class="help_super_min"> - copy file1 to file2</span></li>
+										<li> <a href="qwert" class="content show_popup">touch</a> <span class="help_super_min"> - create or update file</span></li>
+										<li> <a href="cat" class="content show_popup">cat</a> <span class="help_super_min"> - output contents of file</span></li>
+										<li> <a href="qwert" class="content show_popup">tail</a> <span class="help_super_min"> - output contents of file as it grows</span></li>
+		    				 </ul>
+							 </div>
+						</div>
+
+
+						<h4 id="NETWORKING" class="line">NETWORKING</h4>
+						<div class="block">
+								<div class="block_list">
+		              <ul class="list_code">
+										<li> <a href="qwert" class="content show_popup">ping</a> <span class="help_super_min"> - ping host</span></li>
+										<li> <a href="qwert" class="content show_popup">whois</a> <span class="help_super_min"> - get whois for domain</span></li>
+										<li> <a href="qwert" class="content show_popup">dig</a> <span class="help_super_min"> - get DNS for domain</span></li>
+										<li> <a href="wget" class="content show_popup">wget</a> <span class="help_super_min"> - download file</span></li>
+										<li> <a href="qwert" class="content show_popup">curl</a> <span class="help_super_min"> - outputs the webpage from url</span></li>
+										<li> <a href="qwert" class="content show_popup">ssh</a> <span class="help_super_min"> - connect to host as user</span></li>
+		    				 </ul>
+							 </div>
+						</div>
+
+
+		        <h4 id="PROCESSES" class="line">PROCESSES</h4>
+		        <div class="block">
+		            <div class="block_list">
+		              <ul class="list_code">
+										<li> <a href="ps" class="content show_popup">ps</a> <span class="help_super_min"> - display currently active processes</span></li>
+										<li> <a href="kill" class="content show_popup">kill</a> <span class="help_super_min"> - kill process with process id (pid)</span></li>
+										<li> <a href="killall" class="content show_popup">killall</a> <span class="help_super_min">&nbsp;&nbsp; - kill all processes named proc</span></li>
+		             </ul>
+		           </div>
+		        </div>
+
+
+		        <h4 id="SISTEM_INFO" class="line">SISTEM INFO</h4>
+		        <div class="block">
+		            <div class="block_list">
+		              <ul class="list_code">
+										<li> <a href="man" class="content show_popup">man</a> <span class="help_super_min"> - show manual page for command</span></li>
+										<li> <a href="date" class="content show_popup">date</a> <span class="help_super_min"> - show current date/time</span></li>
+										<li> <a href="cal" class="content show_popup">cal</a> <span class="help_super_min"> - show current calendar</span></li>
+										<li> <a href="uptime" class="content show_popup">uptime</a> <span class="help_super_min"> - show uptime</span></li>
+										<li> <a href="whoami" class="content show_popup">whoami</a> <span class="help_super_min"> - who you're logged in as</span></li>
+										<li> <a href="w" class="content show_popup">w</a> <span class="help_super_min"> - display who is online</span></li>
+										<li> <a href="free" class="content show_popup">free</a> <span class="help_super_min"> - show memory and swap usage</span></li>
+										<li> <a href="du" class="content show_popup">du</a> <span class="help_super_min"> - show directory space usage</span></li>
+										<li> <a href="df" class="content show_popup">df</a> <span class="help_super_min"> - show disk usage</span></li>
+										<li> <a href="uname" class="content show_popup">uname</a> <span class="help_super_min"> - show karnel config</span></li>
+		              </ul>
+		           </div>
+		        </div>
+
+
+
+		        <h4 id="COMPRESSING" class="line">COMPRESSING</h4>
+		        <div class="block">
+		            <div class="block_list">
+		              <ul class="list_code">
+										<li> <a href="tar" class="content show_popup">tar</a> <span class="help_super_min"> - create archive and extract the archive files</span></li>
+		              </ul>
+		           </div>
+		        </div>
+
+
+
+						<h4 id="PERMISSIONS" class="line">PERMISSIONS</h4>
+						<div class="block">
+								<div class="block_list">
+									<ul class="list_code">
+										<li> <a href="chmod" class="content show_popup">chmod</a> <span class="help_super_min"> - changes file modes</span></li>
+									</ul>
+							 </div>
+						</div>
+
+
+						<h4 id="SOME_OTHER" class="line">SOME OTHER</h4>
+						<div class="block">
+								<div class="block_list">
+									<ul class="list_code">
+										<li> <a href="grep" class="content show_popup">grep</a> <span class="help_super_min"> - search in file for pattern</span></li>
+										<li> <a href="locate" class="content show_popup">locate</a> <span class="help_super_min"> - find all instances of file</span></li>
+										<li> <a href="whereis" class="content show_popup">whereis</a> <span class="help_super_min"> - show possible localtions of app</span></li>
+								  </ul>
+							 </div>
+						</div>
+
+			   </div>
+		</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+																																			<!-- First row -->
+<!-- *****************************************************************************************************************************************************
+***************************************************************************************************************************************************** -->
+
+<div> <!-- FILES_NAVIGATING . FILES_NAVIGATING . FILES_NAVIGATING -->
+	<div id="ls_C" class="d-none">
+		<p><span class="one"><span class="comment">FILES NAVIGATING /</span> ls</span></p>
+		  <p>Lists files and directories in the current working directory</p>
+			<p><span class="two_s">Prerequisites</span><br>- None</p>
+
+			<span class="two_s">Syntax</span>
+			<div class="block_two">
+					<code class="code_style">
+						<span class="three">x@linux</span><span class="green_x">:~$ ls [options] [directory]</span>
+					</code>
+		 </div>
+
+
+		 <span class="two_s">Options</span>
+		 <div class="block_two">
+			 <ul>
+				 <li> <span class="green_x">-l </span> <span class="help_super_min"> <span class="white">| displays a detailed list of files and folders</span></span></li>
+				 <li> <span class="green_x">-a </span> <span class="help_super_min"> <span class="white">| display all files, including hidden ones.</span></span></li>
+				 <li> <span class="green_x">-r </span> <span class="help_super_min"> <span class="white">| displays files in reverse order</span></span></li>
+			 </ul>
+		</div>
+
+
+			<span class="two_s">Examples</span>
+			<div class="block_two">
+					<span class="six">Display a specific directory</span><br>
+					<span class="three">x@linux</span><span class="green_x">:~$&nbsp;ls /usr</span><br><br>
+					<span class="six">Display multiple specified directories.</span><br>
+					<span class="three">x@linux</span><span class="green_x">:~$&nbsp;ls ~ /usr /var</span>
+		 </div>
+
+		 <span class="two_s">Link</span><div class="block_two"><a href="https://www.ibm.com/docs/en/aix/7.1?topic=l-ls-command#ls_command__flag_a" class="ping_dark_bold">www.ibm.com</a></div>
+  </div>
+
+	<div id="cat" class="d-none">
+			<p><span class="one"><span class="comment">FILES NAVIGATING /</span> cat</span></p>
+				<p>The cat command reads each File parameter in sequence and writes it to standard output.</p>
+				<p><span class="two_s">Prerequisites</span><br>- None</p>
+
+				<p class="pm-0"><span class="two_s">Syntax</span></p>
+				<div class="block_two">
+						<code class="code_style">
+							<span class="three">x@linux</span><span class="green_x">:~$&nbsp;cat [options] [file1 file2]</span>
+						</code>
+			 </div>
+
+			 <p class="pm-0"><span class="two_s">Options</span></p>
+			 <div class="block_two">
+				 <ul>
+					 <li> <span class="green_x">-b </span> <span class="help_super_min"> <span class="white">| number only non-empty lines</span></span></li>
+					 <li> <span class="green_x">-E </span> <span class="help_super_min"> <span class="white">| shows the $ character at the end of each line</span></span></li>
+					 <li> <span class="green_x">-n </span> <span class="help_super_min"> <span class="white">| numbers all rows</span></span></li>
+					 <li> <span class="green_x">-s </span> <span class="help_super_min"> <span class="white">| removes empty duplicate lines</span></span></li>
+					 <li> <span class="green_x">-T </span> <span class="help_super_min"> <span class="white">| displays tabs as</span></span></li>
+					 <li> <span class="green_x">--help </span> <span class="help_super_min"> <span class="white">| displays help</span></span></li>
+					 <li> <span class="green_x">-v </span> <span class="help_super_min"> <span class="white">| displays the version</span></span></li>
+				 </ul>
+			</div>
+
+				<p class="pm-0"><span class="two_s">Examples</span></p>
+				<div class="block_two">
+						<span class="six">View file contents</span><br>
+						<span class="three">x@linux</span><span class="green_x">:~$&nbsp;cat file</span><br>
+						Content ...
+			 </div>
+
+			 <p class="pm-0"><span class="two_s">Link</span></p>
+			 <div class="block_two"><a href="https://www.ibm.com/docs/en/aix/7.1?topic=c-cat-command" class="ping_dark_bold">www.ibm.com</a></div>
+	</div>
+</div>
+
+
+<div> <!-- NETWORKING . NETWORKING . NETWORKING . NETWORKING -->
+	<div id="wget" class="d-none">
+		<p><span class="one"><span class="comment">NETWORKING /</span> wget</span></p>
+		  <p>The command is for download files, programs, installation packages, keys, scripts, web pages. <br class="mar_"> Supports protocols FTP, HTTP, HTTPS or proxy.  </p>
+			<p><span class="two_s">Prerequisites</span><br>- The wget utility is loaded</p>
+
+			<span class="two_s">Syntax</span>
+			<div class="block_two">
+					<code class="code_style">
+						<span class="three">x@linux</span><span class="green_x">:~$&nbsp;wget [options] link address</span>
+					</code>
+		 </div>
+
+		 <span class="two_s">Options</span>
+		 <div class="block_two">
+			 <ul>
+				 <li> <span class="green_x">-V </span> <span class="help_super_min"> <span class="white">| program version</span></span></li>
+				 <li> <span class="green_x">-O </span> <span class="help_super_min"> <span class="white">| changing the file name</span></span></li>
+				 <li> <span class="green_x">-c </span> <span class="help_super_min"> <span class="white">| restart download after interruption</span></span></li>
+			 </ul>
+		</div>
+
+
+		 <span class="two_s">Examples</span>
+		 <div class="block_two">
+				 <span class="six">Downloading a file</span><br>
+				 <span class="three">x@linux</span><span class="green_x">:~$&nbsp;wget https://name_file.org/latest.zip</span><br><br>
+				 <span class="six">Downloading multiple files</span><br>
+				 <span class="three">x@linux</span><span class="green_x">:~$&nbsp;wget https://name_file_1 https://name_file_2</span><br><br>
+				 <span class="six">Downloading webpage</span><br>
+				 <span class="three">x@linux</span><span class="green_x">:~$&nbsp;wget –mirror -p –convert-links -P ./&amp;amp;amp;lt;Local-Folder&amp;amp;amp;gt; https://address</span>
+		</div>
+
+			<span class="two_s">Downloading the utility</span>
+			<div class="block_two">
+					<span class="six">Debian</span><br>
+					<span class="three">x@linux</span><span class="green_x">:~$&nbsp;apt install wget</span><br><br>
+					<span class="six">CentOS</span><br>
+					<span class="three">x@linux</span><span class="green_x">:~$&nbsp;yum -y install wget</span>
+		 </div>
+
+			 <span class="two_s">Link</span>
+			 <div class="block_two">
+					 <a href="https://www.gnu.org/software/wget/manual/wget.html" class="link">www.gnu.org</a>
+			</div>
+ </div>
+</div>
+
+
+
+<div> <!-- SISTEM INFO . SISTEM INFO . SISTEM INFO . SISTEM INFO -->
+	<div id="man" class="d-none">
+		  <p><span class="one"><span class="comment">SISTEM INFO /</span> man</span></p>
+		  <p>Shows access to detailed information about commands, utilities and system calls.</p>
+			<p><span class="two_s">Prerequisites</span><br>- None</p>
+			<span class="two_s">Syntax</span>
+			<div class="block_two">
+					<code class="code_style">
+						<span class="green_x">man [options] [command]</span>
+					</code>
+		 </div>
+			<span class="two_s">Options</span>
+			<div class="block_two">
+				<ul>
+	        <li> <span class="green_x">-f, --whatis</span> <span class="help"> <span class="white">| Display a short description from the manual page</span></span></li><br>
+					<li> <span class="green_x">hier</span> <span class="help"> <span class="white">| Description of the filesystem hierarchy</span></span></li>
+	      </ul>
+	   </div>
+		 <p class="pm-0"><span class="two_s">Link</span></p>
+		 <div class="block_two"><a href="https://man7.org/linux/man-pages/man1/man.1.html" class="ping_dark_bold">man7.org</a></div>
+</div>
+
+
+
+<div> <!-- PERMISSIONS . PERMISSIONS . PERMISSIONS . PERMISSIONS -->
+	<div id="chmod" class="d-none">
+		<p><span class="one"><span class="comment">PERMISSIONS /</span> chmod</span></p>
+		  <p>Changes file modes</p>
+			<p><span class="two_s">Prerequisites</span><br>- None</p>
+
+			<p class="p-0"><span class="two_s">Linux file permissions</span></p>
+			<div class="block_two">
+				<p class="pm-0">
+					<span class="green_x">r</span> - read<br>
+					<span class="green_x">w</span> - write<br>
+					<span class="green_x">x</span> - execute<br>
+					<span class="green_x">s</span> - execute as superuser<br>
+				</p>
+			</div>
+
+			<p class="p-0"><span class="two_s">Categories of users</span></p>
+			<div class="block_two">
+				<p class="pm-0">
+					<span class="green_x">u</span> - file owner<br>
+					<span class="green_x">g</span> - file group<br>
+					<span class="green_x">o</span> - all other users<br>
+				</p>
+			</div>
+
+			<span class="two_s">Syntax</span>
+			<div class="block_two">
+					<code class="code_style">
+						<span class="three">x@linux</span><span class="green_x">:~$&nbsp;chmod [option] [permission] [directory]</span>
+					</code>
+		 </div>
+		 <span class="two_s">Options</span>
+		 <div class="block_two">
+			 <ul>
+				 <li> <span class="green_x">-c</span> <span class="help"> <span class="white">| display information about all changes</span></span></li>
+				 <li> <span class="green_x">-f</span> <span class="help"> <span class="white">| do not display error messages or warnings</span></span></li>
+				 <li> <span class="green_x">-v</span> <span class="help"> <span class="white">| display detailed report</span></span></li>
+				 <li> <span class="green_x">-R</span> <span class="help"> <span class="white">| enable recursion support</span></span></li>
+				 <li> <span class="green_x">--version</span> <span class="help"> <span class="white">| display utility version</span></span></li>
+			 </ul>
+		</div>
+
+		 <span class="two_s">Examples</span>
+		 <div class="block_two">
+			 <p class="pm-0">
+				 <span class="six">Classical</span><br>
+				 <span class="green_x">"+"</span> - turn on &nbsp; &nbsp; <span class="green_x">"-"</span>  - disable<br><br>
+				 <span class="green_x">u+x</span>  &nbsp; &nbsp; - allow execution for owner<br>
+				 <span class="green_x">ugo+x</span>  &nbsp; - allow execution for everyone<br>
+				 <span class="green_x">ug+x</span>  &nbsp;&nbsp; - allow writing for owner and group<br>
+				 <span class="green_x">o-x</span>  &nbsp; &nbsp; - disallow execution for other users<br>
+				 <span class="green_x">ugo+rwx</span> - allow everything for everyone<br>
+			 </p><br>
+			 <p class="pm-0">
+				 <span class="six">Octal notation format</span><br>
+				 <span class="green_x">0</span> - not allowed<br>
+				 <span class="green_x">1</span> - execution<br>
+				 <span class="green_x">2</span> - write<br>
+				 <span class="green_x">3</span> - execution and write<br>
+				 <span class="green_x">4</span> - read<br>
+				 <span class="green_x">5</span> - execution and read<br>
+				 <span class="green_x">6</span> - read and write<br>
+				 <span class="green_x">7</span> - read write and execution<br><br>
+
+				 <span class="green_x">744</span> - the owner can allow everything, others can only read<br>
+				 <span class="green_x">755</span> - the owner can allow everything, others can only read and execute <br>
+				 <span class="green_x">764</span> - the owner can allow everything, read and write for group, other can only read<br>
+				 <span class="green_x">777</span> - everyone is allowed everything<br>
+			 </p>
+		</div>
+
+		 <span class="two_s">Link</span>
+		 <div class="block_two">
+				 <a href="https://www.ibm.com/docs/en/power6?topic=commands-chmod-command" class="ping_dark_bold">www.ibm.com</a>
+		</div>
+  </div>
+</div>
+
+
+<div> <!-- SOME OTHER . SOME OTHER . SOME OTHER . SOME OTHER -->
+	<div id="qwerty" class="d-none">
+		  <p><span class="one"><span class="comment">qwerty /</span> qwerty</span></p>
+		  <p>qwerty</p>
+			<p><span class="two_s">Prerequisites</span><br>- qwerty</p>
+			<span class="two_s">Syntax</span>
+			<div class="block_two">
+					<code class="code_style">
+						<span class="green_x">qwerty [options] [command]</span>
+					</code>
+		 </div>
+			<span class="two_s">Options</span>
+			<div class="block_two">
+				<ul>
+	        <li> <span class="green_x">qwerty</span> <span class="help"> <span class="white">| qwerty</span></span></li><br>
+	      </ul>
+	   </div>
+		 <p class="pm-0"><span class="two_s">Link</span></p>
+		 <div class="block_two"><a href="" class="ping_dark_bold">qwerty</a></div>
+  </div>
+</div>
+
+
+
+
+
+<!-- <div>
+	<div id="qwerty" class="d-none">
+		<p><span class="one"><span class="comment">QWERTY /</span> qwert</span></p>
+		  <p>Descriptions</p>
+			<p><span class="two_s">Prerequisites</span><br>- qwerty</p>
+			<span class="two">Syntax</span>
+			<div class="block_two">
+					<code class="code_style">
+						qwerty
+					</code>
+		 </div>
+			<span class="two">Options</span>
+			<div class="block_two">
+				<ul>
+	        <li> <span class="three">-qwerty</span> <span class="help"> <span class="white">| qwerty</span></span></li>
+	      </ul>
+	   </div>
+</div> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+			<footer>
+					<ul class="list_footer foo">
+						<li><a class="icon" href="../skills.html">&#10700;</a></li>
+						<li><a class="icon" href="../notes.html">&#128458;</a></li>
+						<li><a class="icon" href="../info.html">&#128712;</a></li>
+						<li><a class="icon" target="_blank" href="anki.html">&#9398;</a></li>
+						<li><a class="icon content show_popup" href="Link">&#9404;</a></li>
+					</ul>
+			</footer>
+
+
+<!-- &nbsp; &lt; &gt; -->
+<a class="left" href="../man.html">&#11144;</a>
+			</div>
+
+
+
+			<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js"></script>
+			<script type="text/javascript" src="fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+			<link rel="stylesheet" type="text/css" href="fancybox/jquery.fancybox-1.3.4.css" media="screen" />
+			<script type="text/javascript">
+			jQuery(document).ready(function() {
+				jQuery(".fancybox").fancybox();
+			});
+			</script>
+
+
+		<!-- Output in window -->
+			<script>
+			var triggerTabList = [].slice.call(document.querySelectorAll('.show_popup'))
+			triggerTabList.forEach(function(triggerEl) {
+				triggerEl.addEventListener('click', function(e) {
+					e.preventDefault();
+
+					var tab = $(this).attr('href');
+					$("#show_info .info").html($(`#${tab}`).html());
+
+					let el = document.getElementById('show_info');
+
+					var tab = $(this).attr('href');
+					$("#show_info .info").html($(`#${tab}`).html());
+
+				});
+
+			});
+
+			// function printText(el) {
+			// 	let letterTimeout = 5
+			// 	let text = el.innerHTML
+			// 	let i = 1
+			// 	let print__fn = function() {
+			// 		if (i <= text.length) {
+			// 			el.innerHTML = text.substr(0, i);
+			// 			setTimeout(arguments.callee, letterTimeout);
+			// 		}
+			// 		i++;
+			// 	}
+			// 	print__fn() // init
+			// };
+			</script>
+
+
+
+			<!-- 	<script>
+			$("#show_info").hide();
+
+			var triggerTabList = [].slice.call(document.querySelectorAll('.show_popup'))
+			triggerTabList.forEach(function(triggerEl) {
+				triggerEl.addEventListener('click', function(e) {
+					e.preventDefault();
+
+			$("#show_info").hide("fast");
+					var tab = $(this).attr('href');
+					$("#show_info .info").html($(`#${tab}`).html());
+					$("#show_info").show("fast");
+				});
+
+			});
+
+
+				document.querySelector('.close').addEventListener('click', function(e) {
+					e.preventDefault();
+			$("#show_info").hide("fast");
+
+				});
+			</script> -->
+
+</body>
+
+</html>

@@ -1,0 +1,119 @@
+
+### LINK ###
+<a href="qwerty" class="link" target="_blank">qwerty</a>
+
+<p class="pm-0"><span class="two_s">Link</span></p>
+<div class="block_two"><a href="qwerty" class="ping_dark_bold">qwerty</a></div>
+
+<a href="https://portswigger.net/burp/documentation/desktop/tools/dashboard" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="10" height="10"> <path d="M320 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l82.7 0L201.4 265.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L448 109.3l0 82.7c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160c0-17.7-14.3-32-32-32L320 0zM80 32C35.8 32 0 67.8 0 112L0 432c0 44.2 35.8 80 80 80l320 0c44.2 0 80-35.8 80-80l0-112c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 112c0 8.8-7.2 16-16 16L80 448c-8.8 0-16-7.2-16-16l0-320c0-8.8 7.2-16 16-16l112 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L80 32z" fill="#ff0078"/></svg></a>
+
+
+
+**LINK**
+<a href="qwerty" target="_blank" class="link">qwerty</a>
+
+
+
+### Classic block: 1
+    <div class="block">
+      <p class="p-0">
+        ......
+      </p>
+    </div>
+
+
+### Classic block: 2
+  	<div class="block_list">
+				<code class="code_style">
+					........
+				</code>
+		</div>
+
+
+
+### LIST ###s
+    <code class="code_style">
+      <ul>
+        <li> <span class="six">aaaa</span> <span class="help_far"> | <span class="yellow_shine">bbbb</span> &nbsp; <span class="dark_blue">cccc</span> </span></li>
+      </ul>
+   </code>
+
+
+   <ul class="list_code">
+     <li> <a href="qwerty" class="content show_popup" target="_blank"><span class="two_s">text</span></a> <span class="white"> text</span> </li>
+   </ul>
+
+
+
+
+
+### TABLE ###
+   <span class="green_two">qwerty</span>
+   <table class="table_base">
+    <tbody>
+      <tr>
+        <td><span class="two_s">qwertyu</span> </td>
+        <td><span class="white">1</span></td>
+        <td><span class="white">2</span></td>
+        <td><span class="white">3</span></td>
+        <td><span class="white">4</span></td>
+      </tr>
+    </tbody>
+  </table>
+
+
+
+
+     <span class="green_two">qwerty</span>
+     <table class="table_base">
+      <tbody>
+        <tr>
+          <td><a href="qwerty" class="content show_popup">qwerty</a> </td>
+          <td><a href="qwerty" class="green_two show_popup">qwerty</a></td>
+        </tr>
+      </tbody>
+    </table>
+
+
+
+
+### Drop list
+<div id="Link" class="d-none">
+  <p><span class="one">Link</span></p>
+  <div class="block_two">
+     <details>
+         <summary class="summ"> <span class="two_s">РИЧЕР</span></summary>
+            <p>
+              qwertyui
+            </p>
+      </details>
+  </div>
+</div>
+
+
+<!-- <div class="block_bottom_con">
+  <p class="p_small">
+    <span class="four">Примечание:</span> <br>
+    Командой ls можно вывести содержимое любого, не только текущего, рабочего каталога, а также получить дополнительную информацию.
+  </p>
+</div> -->
+
+
+
+
+### COMMANDS
+<span class="three">x@linux</span><span class="yellow_shine">:~/Downloads</span><span class="green_x">$ sudo  dpkg -i vivaldi-stable_6.9.3447.51-1_amd64.deb</span>  <br>
+
+
+
+
+&lt;<span class="tag">script</span>
+<span class="attribute"> src</span>=
+<span class="attribute_2">alert</span>
+<span class="attribute_3">INSERT</span>
+<span class="value">qwertyu</span>
+<span class="punctuation">&gt;</span>
+<span class="tag">&lt;/script</span>&gt;
+&lt;script&gt;
+&lt;/div&gt;
+&lt; &gt; &nbsp;

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>CS / XSS / List of URL-Parameters</title>
+	<link href="../../../man.css" rel="stylesheet" type="text/css">
+</head>
+<body class="min">
+
+
+	<div id="up" class="main_general_simple main_general_simple_wide_2">
+		<h3 class="title">Template_min</h3>
+
+
+		<div class="block left_menu right-border">
+				<ul>
+					<li> <a href="#Nav" class="content_2">Nav</a></li><br>
+					<li> <a href="#Nav" class="content_2">Nav</a></li><br>
+					<li> <a href="#Nav" class="content_2">Nav</a></li><br>
+				</ul>
+		</div><br>
+
+
+   <div class="block_simple">
+	     <p class="p-0"><span id="Nav" class="content_2">Nav</span></p><hr>
+	     <div class="block_black block_two">
+	       <p class="pm-0">
+
+	       </p>
+	     </div>
+   </div><br><br><br>
+
+
+
+
+
+
+   <!-- ### **Повний список URL-параметрів, які можуть бути уразливими до XSS**  
+
+#### 🔹 **1. Відображення контенту (Embedding & Rendering)**
+Ці параметри використовуються для вбудовування HTML, JavaScript, або інших ресурсів у сторінку.
+
+- `iframe`, `src`, `url`, `page`, `view`, `template`, `file`, `content`, `load`
+- `embed`, `display`, `show`, `html`, `body`, `code`, `data`
+
+📌 **Ризики**: Якщо сервер вставляє значення цих параметрів у сторінку без фільтрації, можливий **XSS** через `script`, `onerror`, `onclick`, або `javascript:` URL.
+
+🔹 **Приклади уразливих URL:**
+```
+https://example.com/page?view=<script>alert(1)</script>
+https://example.com/embed?src=javascript:alert(1)
+https://example.com/render?content=<img src=x onerror=alert(1)>
+```
+
+---
+
+#### 🔹 **2. Введення користувачем (User Input & Forms)**
+Використовуються для передачі введених даних у форму або пошуковий рядок.
+
+- `q`, `s`, `search`, `query`, `term`, `keyword`
+- `message`, `comment`, `text`, `input`, `post`, `msg`, `description`
+- `name`, `email`, `username`, `user`, `nickname`, `fullname`, `bio`
+
+📌 **Ризики**: Якщо введені дані не екрануються та не проходять фільтрацію перед відображенням на сторінці, можливий **Stored XSS** або **Reflected XSS**.
+
+🔹 **Приклади уразливих URL:**
+```
+https://example.com/search?q=<script>alert(1)</script>
+https://example.com/comments?msg=<img src=x onerror=alert(1)>
+```
+
+---
+
+#### 🔹 **3. Навігація та редиректи (Navigation & Redirection)**
+Ці параметри використовуються для зміни сторінки або її вмісту.
+
+- `redirect`, `next`, `goto`, `return`, `continue`, `url`, `link`
+- `location`, `dest`, `target`, `back`, `path`, `ref`, `to`
+
+📌 **Ризики**: Використання неконтрольованого редиректу може дозволити **Open Redirect** або спричинити XSS через `javascript:` URL.
+
+🔹 **Приклади уразливих URL:**
+```
+https://example.com/redirect?url=javascript:alert(1)
+https://example.com/goto?next=//malicious.com
+```
+
+---
+
+#### 🔹 **4. Виконання JavaScript (Execution & Events)**
+Дозволяють передавати JS-код для виконання або налаштовувати поведінку сторінки.
+
+- `js`, `script`, `callback`, `fn`, `function`, `execute`, `run`, `code`
+- `action`, `event`, `handler`, `trigger`
+
+📌 **Ризики**: Передача довільного JS-коду може спричинити **DOM XSS** або **JSONP XSS**, якщо сервер без перевірки вставляє значення в `script` або `eval()`.
+
+🔹 **Приклади уразливих URL:**
+```
+https://example.com/api?callback=alert(1)
+https://example.com/script?code=alert(1)
+```
+
+---
+
+#### 🔹 **5. Завантаження файлів та мультимедіа (Files & Media)**
+Використовуються для підвантаження файлів або контенту у веб-додатках.
+
+- `file`, `filename`, `doc`, `pdf`, `svg`, `video`, `audio`, `media`, `attachment`
+- `img`, `image`, `icon`, `logo`, `background`, `style`, `css`
+
+📌 **Ризики**: Неконтрольоване завантаження файлів (особливо SVG, HTML) може дозволити XSS.
+
+🔹 **Приклади уразливих URL:**
+```
+https://example.com/view?file=evil.svg
+https://example.com/show?img=data:text/html,<script>alert(1)</script>
+```
+
+---
+
+#### 🔹 **6. Налаштування шаблонів та стилів (Templates & Styling)**
+Параметри, що визначають тему, стиль або шаблон.
+
+- `theme`, `style`, `css`, `layout`, `design`, `color`, `font`
+- `template`, `tpl`, `skin`, `format`
+
+📌 **Ризики**: Якщо значення параметра вставляється в HTML або CSS без фільтрації, можливий **CSS Injection** або **XSS через onerror у background-image**.
+
+🔹 **Приклади уразливих URL:**
+```
+https://example.com/theme?style=<script>alert(1)</script>
+https://example.com/layout?tpl=evil.html
+```
+
+---
+
+#### 🔹 **7. Дати та час (Dates & Time)**
+Зазвичай використовуються для відстеження часу, але іноді можуть містити вразливості.
+
+- `date`, `time`, `year`, `month`, `day`, `timestamp`
+- `calendar`, `schedule`, `event`, `range`, `duration`
+
+📌 **Ризики**: Невірна обробка цих параметрів зазвичай не призводить до XSS, але якщо вони вставляються в JavaScript-код без екранування, можливий DOM XSS.
+
+🔹 **Приклади уразливих URL:**
+```
+https://example.com/calendar?event=<script>alert(1)</script>
+```
+
+---
+
+### **🔹 Висновок**
+Якщо додаток працює з одним із цих параметрів, важливо перевіряти, як вони обробляються. Основні рекомендації для захисту від XSS:
+✅ **Екранування вихідних даних** (`htmlspecialchars`, `encodeURIComponent`).
+✅ **Фільтрація параметрів** (Whitelist підходи для URL).
+✅ **Content Security Policy (CSP)** для блокування шкідливих скриптів.
+✅ **Обмеження `X-Frame-Options`**, `X-Content-Type-Options`, `Referrer-Policy`.
+
+Ці параметри особливо важливі для тестування на XSS під час пентестів або аналізу безпеки. -->
+
+
+
+
+
+
+
+	 <!-- <div class="block_simple">
+			<p class="p-0"><span id="Nav" class="one">Nav</span></p>
+			<div class="block_black block_two">
+				<p class="pm-0">
+					<a href="qwerty" class="ping_dark_bold">qwerty</a> <br>
+				</p>
+			</div>
+	 </div> -->
+
+
+
+
+
+
+
+
+
+
+<a class="up" href="#up">&#11145;</a>
+  </div>
+<a class="left" href="man.html">&#11144;</a>
+
+<!-- &nbsp; &lt;  &gt; -->
+	<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js"></script>
+    <script type="text/javascript" src="../fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+    <link rel="stylesheet" type="text/css" href="../fancybox/jquery.fancybox-1.3.4.css" media="screen" />
+<script type="text/javascript">
+jQuery(document).ready(function() {
+        jQuery(".fancybox").fancybox();
+});
+</script>
+</body>
+</html>

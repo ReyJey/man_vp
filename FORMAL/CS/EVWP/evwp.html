@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>CS/EVWP</title>
+	<link href="../../../man.css" rel="stylesheet" type="text/css">
+</head>
+<body class="min">
+
+
+	<div id="up" class="main_general_simple main_general_simple_wide_4">
+		<h3 class="title">CYBERSECURITY / Exploitation of Vulnerable Web Applications</h3>
+
+
+		<div class="block left_menu right-border">
+				<ul>
+					<li> <a href="#Fundamentals_Mechanisms" class="content_2">Fundamentals & <br> Mechanisms</a></li><br>
+					<li> <a href="#Types_Attacks" class="content_2">Types of Attacks</a></li><br>
+					<li> <a href="#Bypassing_Protections_Exploitation_Techniques" class="content_2">Bypassing Protections <br> & Exploitation <br> Techniques</a></li><br>
+          <li> <a href="#Defense_Mitigation_Strategies" class="content_2">Defense & Mitigation <br> Strategies</a></li><br>
+          <li> <a href="#Tools_for_Exploitation_Analysis" class="content_2">Tools for <br> Exploitation <br> & Analysis</a></li><br>
+          <li> <a href="#Real_World_Exploitation_Examples" class="content_2">Real-World <br> Exploitation Examples</a></li><br>
+				</ul>
+		</div><br>
+
+
+   <div class="block_simple">
+	     <p class="p-0"><span id="Fundamentals_Mechanisms" class="content_2">Fundamentals & Mechanisms</span></p><hr>
+	     <div class="block_black block_two">
+	       <p class="pm-0">
+           <a href="qwerty" target="_blank" class="content">What makes a web application vulnerable?</a><br class="mar_">
+           <a href="qwerty" target="_blank" class="content">Common security flaws in modern web apps</a><br class="mar_">
+           <a href="qwerty" target="_blank" class="content">Attack surface analysis and threat modeling</a><br class="mar_">
+	       </p>
+	     </div>
+   </div><br><br><br>
+
+
+   <div class="block_simple">
+      <p class="p-0"><span id="Types_Attacks" class="content_2">Types of Attacks</span></p><hr>
+      <div class="block_black block_two">
+        <p>
+					<a href="qwerty" target="_blank" class="content">Sensitive Data Exposure</a><br>
+          <a href="Types/Sensitive_Data_Exposure/Leaking_confidential_information_via_JavaScript.md" target="_blank" class="content_3"><span class="two_s">|</span> Leaking confidential information via JavaScript</a> <br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Exfiltrating data through vulnerable APIs</a> <br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Misconfigured CORS leading to data leakage</a> <br>
+        </p><br>
+				<p>
+					<a href="qwerty" target="_blank" class="content">Session and Authentication Attacks</a><br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Hijacking user sessions via insecure cookies</a> <br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Stealing authentication tokens through JavaScript</a> <br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Exploiting OAuth and OpenID misconfigurations</a> <br>
+				</p><br>
+				<p>
+					<a href="qwerty" target="_blank" class="content">Business Logic Abuse</a><br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Bypassing security restrictions through logic flaws</a> <br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Unauthorized access by modifying client-side parameters</a> <br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Abuse of rate limits and resource exhaustion attacks</a> <br>
+				</p><br>
+				<p>
+					<a href="qwerty" target="_blank" class="content">Exploiting Client-Side Security Weaknesses</a><br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Manipulating web app state via localStorage and sessionStorage</a> <br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Extracting information from browser DevTools</a> <br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Breaking CSP, sandbox, and security headers</a> <br>
+				</p><br>
+				<p>
+					<a href="qwerty" target="_blank" class="content">Server-Side Attacks via Client Manipulation</a><br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Exploiting weak input validation through WebSockets</a> <br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Attacks using forged HTTP requests (CSRF, SSRF)</a> <br>
+					<a href="" target="_blank" class="content_3"><span class="two_s">|</span> Abuse of deserialization in web applications</a> <br>
+				</p><br>
+      </div>
+   </div><br><br><br>
+
+
+   <div class="block_simple">
+      <p class="p-0"><span id="Bypassing_Protections_Exploitation_Techniques" class="content_2">Bypassing Protections & Exploitation Techniques</span></p><hr>
+      <div class="block_black block_two">
+        <p class="pm-0">
+					<a href="qwerty" target="_blank" class="content">Exploiting misconfigured Content Security Policy (CSP)</a><br class="mar_">
+					<a href="qwerty" target="_blank" class="content">Abusing WebSockets for unauthorized communication</a><br class="mar_">
+					<a href="qwerty" target="_blank" class="content">Evading input sanitization and web application firewalls (WAF)</a><br class="mar_">
+        </p>
+      </div>
+   </div><br><br><br>
+
+
+   <div class="block_simple">
+      <p class="p-0"><span id="Defense_Mitigation_Strategies" class="content_2">Defense & Mitigation Strategies</span></p><hr>
+      <div class="block_black block_two">
+        <p class="pm-0">
+					<a href="qwerty" target="_blank" class="content">Secure session handling and authentication best practices</a><br class="mar_">
+					<a href="qwerty" target="_blank" class="content">Proper validation and sanitization of user input</a><br class="mar_">
+					<a href="qwerty" target="_blank" class="content">Restricting access to sensitive resources and APIs</a><br class="mar_">
+        </p>
+      </div>
+   </div><br><br><br>
+
+
+   <div class="block_simple">
+      <p class="p-0"><span id="Tools_for_Exploitation_Analysis" class="content_2">Tools for Exploitation & Analysis</span></p><hr>
+      <div class="block_black block_two">
+        <p class="pm-0">
+					<a href="qwerty" target="_blank" class="content">Burp Suite – Web application security testing</a><br class="mar_">
+					<a href="qwerty" target="_blank" class="content">Browser DevTools – Debugging and exploiting client-side weaknesses</a><br class="mar_">
+					<a href="qwerty" target="_blank" class="content">Web Security Testing Frameworks (e.g., ZAP, OWASP Security Shepherd)</a><br class="mar_">
+        </p>
+      </div>
+   </div><br><br><br>
+
+
+   <div class="block_simple">
+      <p class="p-0"><span id="Real_World_Exploitation_Examples" class="content_2">Real-World Exploitation Examples</span></p><hr>
+      <div class="block_black block_two">
+        <p class="pm-0">
+					<a href="qwerty" target="_blank" class="content">Data breaches caused by weak web application security</a><br class="mar_">
+					<a href="qwerty" target="_blank" class="content">Case studies of business logic exploitation in production systems</a><br class="mar_">
+					<a href="qwerty" target="_blank" class="content">Misconfigured security policies leading to account takeovers</a><br class="mar_">
+        </p>
+      </div>
+   </div><br><br><br>
+
+
+
+
+
+
+
+	 <!-- <div class="block_simple">
+			<p class="p-0"><span id="Nav" class="one">Nav</span></p>
+			<div class="block_black block_two">
+				<p class="pm-0">
+					<a href="qwerty" target="_blank" class="ping_dark_bold">qwerty</a> <br>
+				</p>
+			</div>
+	 </div> -->
+
+
+
+
+
+
+
+	 <footer>
+			 <ul class="list_footer foo">
+				 <li><a class="icon" href="VITRUVIANO/skills/skills.html">&#10700;</a></li>
+				 <li><a class="icon" href="notes.html">&#128458;</a></li>
+				 <li><a class="icon" href="info.html">&#128712;</a></li>
+			 </ul>
+	 </footer>
+
+
+<a class="up" href="#up">&#11145;</a>
+  </div>
+<a class="left" href="../../../man.html">&#11144;</a>
+
+<!-- &nbsp; &lt;  &gt; -->
+	<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js"></script>
+    <script type="text/javascript" src="../fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+    <link rel="stylesheet" type="text/css" href="../fancybox/jquery.fancybox-1.3.4.css" media="screen" />
+<script type="text/javascript">
+jQuery(document).ready(function() {
+        jQuery(".fancybox").fancybox();
+});
+</script>
+</body>
+</html>

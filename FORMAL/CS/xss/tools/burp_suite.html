@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>CS / XSS / Tools / Burp Suite</title>
+	<link href="../../../../man.css" rel="stylesheet" type="text/css">
+</head>
+<body class="min">
+
+
+	<div id="up" class="main_general_simple main_general_simple_wide_2">
+		<h3 class="title">CS / XSS / Tools / Burp Suite</h3>
+
+
+		<div class="block left_menu right-border">
+				<ul>
+					<li> <a href="#LINK" class="content_2">LINK</a></li><br>
+					<li> <a href="#INSTALLATION" class="content_2">INSTALLATION</a></li><br>
+					<li> <a href="#UPDATE" class="content_2">UPDATE</a></li><br>
+					<li> <a href="#INTERFACE" class="content_2">INTERFACE</a></li><br>
+          <li> <a href="#SETTINGS" class="content_2">SETTINGS</a></li>
+					<li> <a href="#Burp-Proxy" class="content_2">| Burp-Proxy</a></li>
+					<li> <a href="#Browser_Firefox" class="content_2">| Browser Firefox</a></li>
+					<li> <a href="#CA_Certificate" class="content_2">| CA Certificate</a></li>
+				</ul>
+		</div><br>
+
+
+		<div class="block_simple">
+				<p class="p-0"><span id="LINK" class="content_2">LINK</span></p><hr>
+				<div class="block_black block_two">
+					Documentation - <a href="https://portswigger.net/burp/documentation" class="ping_dark_bold">portswigger.net</a><br>
+					Settings - <a href="https://portswigger.net/burp/documentation/desktop/settings" class="ping_dark_bold">portswigger.net</a><br><br>
+					Learn Brute Force - <a href="https://portswigger.net/support/using-burp-to-brute-force-a-login-page" class="ping_dark_bold">portswigger.net</a><br><br>
+					Firefox Add - <a href="https://addons.mozilla.org/ru/firefox/addon/vigrahak-burp-proxy/" class="ping_dark_bold">addons.mozilla.org</a><br>
+					Firefox Add - <a href="https://addons.mozilla.org/ru/firefox/addon/burp-proxy-toggler-lite/" class="ping_dark_bold">addons.mozilla.org</a><br>
+					Firefox Add - <a href="https://addons.mozilla.org/ru/firefox/addon/foxyproxy-standard/" class="ping_dark_bold">addons.mozilla.org</a><br>
+				</div>
+		</div><br><br><br>
+
+
+   <div class="block_simple">
+	     <p class="p-0"><span id="INSTALLATION" class="content_2">INSTALLATION</span></p><hr>
+	     <div class="block_black block_two">
+				   <span class="content">Link</span><br>
+				   <a href="https://www.geeksforgeeks.org/how-to-install-burp-suit-in-linux-system/" class="ping_dark_bold">www.geeksforgeeks.org</a><br><br>
+           <span class="content">Dowloads</span><br>
+           <p><a href="https://portswigger.net/burp/releases/professional-community-2024-7-5" class="ping_dark_bold" target="_blank">portswigger.net</a></p>
+           <br>
+           <span class="content">Terminal</span>
+           <p class="pm-0">
+             <span class="green_x">$ <span class="green_x">chmod +x</span><span class="white"> burpsuite_community_linux_v2024_7_5.sh</span>  <br class="mar_">
+             <span class="green_x">$ ./</span><span class="white">burpsuite_community_linux_v2024_7_5.sh</span>
+           </p><br><br>
+           <p class="pm-0">
+             Click the "Next"<br class="mar_"><img src="../img/burp_suite_install_1.png" alt=""><br><br><br>
+             Choose where the installation file will be saved and click the "Next"<br class="mar_"><img src="../img/burp_suite_install_2.png" alt=""><br><br><br>
+             Select directory for symlinks<br class="mar_"><img src="../img/burp_suite_install_3.png" alt=""><br><br><br>
+             Click the "Finish"<br class="mar_"><img src="../img/burp_suite_install_4.png" alt=""><br><br><br>
+             Start "Next" <br class="mar_"><img src="../img/burp_suite_install_5.png"  width="600" alt=""><br><br><br>
+             Click on Use Burp Defaults <br class="mar_"><img src="../img/burp_suite_install_6.png"  width="600" alt=""><br><br><br>
+           </p>
+       </div>
+   </div><br><br><br>
+
+
+	 <div class="block_simple">
+			<p class="p-0"><span id="UPDATE" class="one">UPDATE</span></p><hr>
+			<div class="block_black block_two">
+				<p>1. General Menu: click - [Help] / click [Check for Updates]</p>
+				<p>2. Click "Update now"<br class="mar_"><img src="../img/burp_suite_update_1.png"  width="490" alt=""></p><br>
+				<p>3. Redirect on page portswigger.net. Select in the field "JAR" and click "DOWNLOAD" <br class="mar_"><img src="../img/burp_suite_update_2.png" width="490" alt=""></p><br>
+				<p>4. Change the name of the saved file to "burpsuite.jar"</p>
+				<p>5. In the /usr/share/burpsuite directory, change the file "burpsuite.jar to "burpsuite.old</p>
+				<p class="pm-0">6. Move saved file "burpsuite.jar" to /usr/share/burpsuite directory </p>
+			</div>
+	 </div><br><br><br>
+
+
+
+
+	 <div class="block_simple">
+			<p class="p-0"><span id="INTERFACE" class="one">INTERFACE</span></p><hr>
+			<div class="block_black block_two">
+				<span class="content">Main Interface</span> <a href="https://portswigger.net/burp/documentation/desktop/tools" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="10" height="10"> <path d="M320 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l82.7 0L201.4 265.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L448 109.3l0 82.7c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160c0-17.7-14.3-32-32-32L320 0zM80 32C35.8 32 0 67.8 0 112L0 432c0 44.2 35.8 80 80 80l320 0c44.2 0 80-35.8 80-80l0-112c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 112c0 8.8-7.2 16-16 16L80 448c-8.8 0-16-7.2-16-16l0-320c0-8.8 7.2-16 16-16l112 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L80 32z" fill="#ff0078"/></svg></a>
+
+					<p class="pm-0"><br>
+						<img src="../img/burpsuite_interface_1.png" class="center_img" width="800" alt=""><br class="mar_">
+						<span class="green_two">Dashboard </span> - the main desktop, analysis and execution of tasks <br>
+						<span class="green_two">Target</span>  - displayed all URLs that the proxy scans <span class="comment">(the tool allows you to comprehensively scan the entire site, directories and files and build a tree structure)</span> <br>
+						<span class="green_two">Proxy</span>  - proxy scanner, sniffer HTTP-traffic <span class="comment">(works in mode MITM - man-in-the-middle)</span> <br>
+						<span class="green_two">Intruder</span>  - tool for testing, simulation of attacks, conducting pentests<br>
+						<span class="green_two">Repeater</span>  - HTTP request handler that allows you to modify HTTP headers and resend them<br>
+						<span class="green_two">Collaborator</span>  - a network service that allows you to detect invisible vulnerabilities<br>
+						<span class="green_two">Sequencer</span>  - token analysis tool<br>
+						<span class="green_two">Decoder</span>  - a data decoding/encryption tool using various algorithms<br>
+						<span class="green_two">Comparer</span> - a tool for data analysis and comparison<br>
+						<span class="green_two">Logger</span> - records all the HTTP traffic that Burp Suite generates in real-time<br>
+						<span class="green_two">Organizer</span> - a tool that enables you to store and annotate copies of HTTP messages<br>
+						<span class="green_two">Extensions</span> - work with plugins, extensions, applications<br>
+					</p><br><br>
+					<span class="content">Link</span><br><a href="https://portswigger.net/burp/documentation/desktop/tools" class="ping_dark_bold">portswigger.net</a><br><br>
+			</div>
+	 </div><br><br><br>
+
+
+	 <div class="block_simple">
+			<p class="p-0"><span id="SETTINGS" class="one">SETTINGS</span></p><hr>
+			<div class="block_black block_two">
+				  <span id="Burp-Proxy" class="content_2">Burp-Proxy</span><br class="mar_">
+					<p>
+						For BurpSuite to start working as a proxy scanner. <br><br>
+						Specify the local port (localhost) on which the BurpSuite proxy will work. <br>
+						Go to the Proxy -> Proxy Settings ->Proxy Listeners menu and set the appropriate port number. Operating mode — Loopback.
+					</p><br><br>
+					<p class="pm-0">
+						Click the "Proxy"<br class="mar_"><img src="../img/burpsuite_settings_proxy_1.png" class="center_img" width="700" alt=""><br><br>
+						Click the "Proxy Settings" <br> - 127.0.0.1:8080 with the Running checkbox selected, indicating that the listener is active and running
+						<br class="mar_"><img src="../img/burpsuite_settings_proxy_2.png" class="center_img" width="700" alt=""><br><br>
+						In the section "Proxy listeners" click the "Edit" <br> - Bind to port "8080" or any unoccupied <br> - Bind to adress "Loopback only"
+						<br class="mar_"><img src="../img/burpsuite_settings_proxy_3.png" class="center_img" width="670" alt=""><br><br>
+					</p>
+					<p class="pm-0">
+						<span class="content">Link</span><br>
+						<a href="https://portswigger.net/burp/documentation/desktop/external-browser-config/check-listener" class="ping_dark_bold">portswigger.net</a><br>
+					</p><br><br>*<br>*<br>*<br><br>
+
+
+
+					<span id="Browser_Firefox" class="content_2">Browser Firefox</span><br class="mar_">
+					<p class="pm-0">
+						Firefox <span class="green_two">"Settings"</span> <br>
+						Tad <span class="green_two">"General"</span> <br>
+						Section <span class="green_two">"Network Settings"</span> <br>
+						Button <span class="green_two">"Settings"</span> <br><br>
+						<img src="../img/burpsuite_setting_firefox_1.png" class="center_img" width="570" alt=""><br>
+						- Choose the "Manual Proxy Configurtation" <br>
+						- In the "HTTP Proxy" field, write the network port that the BurpSuite proxy is listening on <br>
+						- Enable the check mark "Also use this proxy for HTTPS"
+					</p><br><br>
+					<p class="pm-0"><span class="two_s">Link</span></p>
+					<a href="https://portswigger.net/burp/documentation/desktop/external-browser-config/browser-config-firefox" class="ping_dark_bold">portswigger.net</a><br>
+					<a href="https://portswigger.net/burp/documentation/desktop/external-browser-config/check-browser-configuration" class="ping_dark_bold">portswigger.net</a><br>
+					<a href="https://www.youtube.com/watch?v=x5pR0U2bpwE" class="ping_dark_bold">youtube.com</a>
+					<br><br>*<br>*<br>*<br><br>
+
+
+					<span id="Browser_Firefox" class="content_2">CA Certificate</span><br class="mar_">
+					<p class="pm-0"><span class="green_two">Note</span> </p>
+					<p class="pm-0">The built-in browser does not require a certificate.</p><br><br>
+					<p class="pm-0"><span class="green_two">Link</span></p>
+					<a href="https://portswigger.net/burp/documentation/desktop/external-browser-config/certificate" class="ping_dark_bold">portswigger.net</a>
+			</div>
+	 </div>
+
+
+
+
+
+
+
+
+	 <!-- <div class="block_simple">
+			<p class="p-0"><span id="Nav" class="one">Nav</span></p>
+			<div class="block_black block_two">
+				<p class="pm-0">
+					<a href="qwerty" class="ping_dark_bold">qwerty</a> <br>
+				</p>
+			</div>
+	 </div> -->
+
+
+
+
+
+
+
+
+
+
+<a class="up" href="#up">&#11145;</a>
+  </div>
+<a class="left" href="man.html">&#11144;</a>
+
+<!-- &nbsp; &lt;  &gt; -->
+	<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js"></script>
+    <script type="text/javascript" src="../fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+    <link rel="stylesheet" type="text/css" href="../fancybox/jquery.fancybox-1.3.4.css" media="screen" />
+<script type="text/javascript">
+jQuery(document).ready(function() {
+        jQuery(".fancybox").fancybox();
+});
+</script>
+</body>
+</html>

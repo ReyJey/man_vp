@@ -1,0 +1,626 @@
+<!-- EN -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>LINUX/Commands</title>
+	<link href="man.css" rel="stylesheet" type="text/css">
+</head>
+
+
+<body>
+
+<div id="show_info">
+	<div class="info"></div>
+</div>
+
+
+<div class="main">
+		<h3 class="line">BASIC LINUX COMMANDS</h3>
+
+
+<div class="block_33">
+
+			<div class="block_1">
+			  <p><a href="#" class="subhead">FILES & NAVIGATING</a></p>
+					<ul class="list_code">
+						<li> <a href="ls" class="content show_popup">ls</a> - directory listing</li>
+						<li> <a href="cd" class="content show_popup">cd</a> - change to home directory</li>
+						<li> <a href="pwd" class="content show_popup">pwd</a> - show current directory</li>
+						<li> <a href="file" class="content show_popup">file</a> - determine type of files</li>
+						<li> <a href="mkdir dir" class="content show_popup">mkdir dir</a> - create a directory dir</li>
+						<li> <a href="rm file" class="content show_popup">rm</a> - ....</li>
+						<li> <a href="cp file1 file2" class="content show_popup">cp file1 file2</a> - copy file1 to file2</li>
+						<li> <a href="mv file1 file2" class="content show_popup">mv file1 file2</a> - rename file1 to file2</li>
+						<li> <a href="mv file1 dir/file2" class="content show_popup">mv file1 dir/file2</a> - move file1 to dir as file2</li>
+						<li> <a href="touch file" class="content show_popup">touch file</a> - create or update file</li>
+						<li> <a href="cat file" class="content show_popup">cat file</a> - output contents of file</li>
+						<li> <a href="cat > file" class="content show_popup">cat > file</a> - write standard input into file</li>
+						<li> <a href="cat >> file" class="content show_popup">cat >> file</a> - append standard input into file</li>
+						<li> <a href="tail -f file" class="content show_popup">tail -f file</a> - output contents of file as it grows</li>
+				 </ul><br><br>
+
+				 <p><a href="#" class="subhead">NETWORKING</a></p>
+ 					<ul class="list_code">
+ 						<li> <a href="ping host" class="content show_popup">ping host</a> - ping host</li>
+ 						<li> <a href="whois domain" class="content show_popup">whois domain</a> - get whois for domain</li>
+ 						<li> <a href="dig domain" class="content show_popup">dig domain</a> - get DNS for domain</li>
+ 						<li> <a href="dig -x host" class="content show_popup">dig -x host</a> - reserve lookup host</li>
+						<li> <a href="wget file" class="content show_popup">wget file</a> - download file</li>
+ 						<li> <a href="wget -c file" class="content show_popup">wget -c file</a> - continue stopped download</li>
+ 						<li> <a href="wget -r url" class="content show_popup">wget -r url</a> - recurively download files from url</li>
+						<li> <a href="curl url" class="content show_popup">curl url</a> - outputs the webpage from url</li>
+ 						<li> <a href="curl -o meh.html url" class="content show_popup">curl -o meh.html url</a> - writes the page to meh.html</li>
+ 						<li> <a href="ssh user@host" class="content show_popup">ssh user@host</a> - connect to host as user</li>
+						<li> <a href="ssh -p port user@host" class="content show_popup">ssh -p port user@host</a> - connect using port</li>
+						<li> <a href="ssh -D user@host" class="content show_popup">ssh -D user@host</a> - connect & use bind port</li>
+ 				 </ul><br><br>
+			</div>
+
+
+
+
+
+
+      <!-- Second row -->
+			<div>
+				<p><a href="#" class="subhead">PROCESSES</a></p>
+				 <ul class="list_code">
+					 <li> <a href="ps" class="content show_popup">ps</a> - display currently active processes</li>
+					 <li> <a href="ps aux" class="content show_popup">ps aux</a> - detailed outputs</li>
+					 <li> <a href="kill pid" class="content show_popup">kill pid</a> - kill process with process id (pid)</li>
+					 <li> <a href="killall proc" class="content show_popup">killall proc</a> - kill all processes named proc</li>
+				</ul><br><br>
+
+
+
+				<p><a href="#" class="subhead">SISTEM INFO</a></p>
+				 <ul class="list_code">
+					 <li> <a href="date" class="content show_popup">date</a> - show current date/time</li>
+					 <li> <a href="cal" class="content show_popup">cal</a> - show current calendar</li>
+					 <li> <a href="uptime" class="content show_popup">uptime</a> - show uptime</li>
+					 <li> <a href="whoami" class="content show_popup">whoami</a> - who you're logged in as</li>
+					 <li> <a href="w" class="content show_popup">w</a> - display who is online</li>
+					 <li> <a href="cat/proc/cpuinfo" class="content show_popup">cat/proc/cpuinfo</a> - display cpu info</li>
+					 <li> <a href="cat/proc/meminfo" class="content show_popup">cat/proc/meminfo</a> - memory info</li>
+					 <li> <a href="free" class="content show_popup">free</a> - show memory and swap usage</li>
+					 <li> <a href="du" class="content show_popup">du</a> - show directory space usage</li>
+					 <li> <a href="du -sh" class="content show_popup">du -sh</a> - display readable sizes in GB</li>
+					 <li> <a href="df" class="content show_popup">df</a> - show disk usage</li>
+					 <li> <a href="uname -a" class="content show_popup">uname -a</a> - show karnel config</li>
+				</ul><br><br>
+
+
+			  	<p><a href="#" class="subhead">COMPRESSING</a></p>
+				 <ul class="list_code">
+					 <li> <a href="tar" class="content show_popup">tar</a> - create archive and extract the archive files</li>
+				</ul>
+			</div>
+
+
+
+
+ 			<!-- Third row  -->
+			<div>
+				<p><a href="#" class="subhead">PERMISSIONS</a></p>
+				<ul class="list_code">
+					<li> <a href="chmod octal file" class="content show_popup">chmod octal file</a> - change permissions of file</li>
+					 <div class="ul_left">
+							<li> <a href="4" class="content show_popup">4</a> - read(r)</li>
+							<li> <a href="2" class="content show_popup">2</a> - write(w)</li>
+							<li> <a href="1" class="content show_popup">1</a> - execute(x)</li> <br>
+							<p>order: owner/group/world</p> <br>
+							<li> <a href="chmod777" class="content show_popup">chmod777</a> - rwx for everyone</li>
+							<li> <a href="chmod755" class="content show_popup">chmod755</a> - rw for owner, rx for group world</li>
+					</div>
+			 </ul><br><br>
+
+
+
+
+				 <p><a href="#" class="subhead">SOME OTHER</a></p>
+				 <ul class="list_code">
+					 <li> <a href="grep pattern files" class="content show_popup">grep pattern files</a> - search in file for pattern</li>
+					 <li> <a href="grep -r pattern dir" class="content show_popup">grep -r pattern dir</a> - search for pattern recursively in dir</li>
+					 <li> <a href="locate file" class="content show_popup">locate file</a> - find all instances of file</li>
+					 <li> <a href="whereis app" class="content show_popup">whereis app</a> - show possible localtions of app</li>
+					 <li> <a href="man command" class="content show_popup">man command</a> - show manual page for command</li>
+				</ul>
+			</div>
+
+ </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+																																			<!-- First row -->
+<!-- *****************************************************************************************************************************************************
+***************************************************************************************************************************************************** -->
+<!-- FILES & NAVIGATING . FILES & NAVIGATING . FILES & NAVIGATING . FILES & NAVIGATING . FILES & NAVIGATING -->
+<div>
+		<div id="ls" class="d-none">
+					<p><span class="one">ls</span></p>
+					<p>Выводит список файлов и каталогов в текущем рабочем каталоге.</p>
+
+					<div class="block">
+						<p>
+							<code class="code_style">
+								<span class="green">old@debian</span><span class="two_s">:~$&nbsp;ls</span> <br>
+								<span class="three">Desktop  Documents  Downloads  Music  Pictures  Public  Templates  Videos</span><br><br>
+								<span class="green">old@debian</span><span class="two_s">:~$&nbsp;ls /usr</span> <br>
+								<span class="three">backups  cache  lib  local  lock  log  mail  opt  run  spool  tmp  www</span><br>
+								<span class="comment">// вывод заданой деректории.</span><br><br>
+								<span class="green">old@debian</span><span class="two_s">:~$&nbsp;ls ~ /var</span> <br>
+								<span class="two_s">/home/old:</span><br>
+								<span class="three">Desktop  Documents  Downloads  Music  Pictures  Public  Templates  Videos</span><br>
+								<span class="two_s">/var/:</span><br>
+								<span class="three">backups  cache  lib  local  lock  log  mail  opt  run  spool  tmp  www</span><br>
+								<span class="comment">// вывод нескольких заданных деректорий.</span><br>
+							</code>
+						</p>
+					</div>
+
+					<p><span class="two">Опции:</span></p>
+							<div class="block">
+								<p>
+									<code class="code_style">
+										<span class="green">old@debian</span><span class="two_s">:~$&nbsp;ls -a</span> <span class="comment">// отобразить скрытые файлы.</span> <br>
+										<span class="green">old@debian</span><span class="two_s">:~$&nbsp;ls -l</span> <span class="comment">// отобразить в удобочитаемом виде.</span> <br>
+										<span class="green">old@debian</span><span class="two_s">:~$&nbsp;ls -lt</span> <span class="comment">// отобразить результаты по времени изменений.</span> <br>
+									</code>
+								</p>
+							</div>
+
+						<!-- <div class="block_bottom_con">
+							<p class="p_small">
+								<span class="four">Примечание:</span> <br>
+								Командой ls можно вывести содержимое любого, не только текущего, рабочего каталога, а также получить дополнительную информацию.
+							</p>
+						</div> -->
+		</div>
+
+
+		<div id="cd" class="d-none">
+			<p><span class="one">cd</span></p>
+			<p>Смена текущего рабочего каталога.</p>
+
+			<div class="block">
+				<p>
+					<code class="code_style">
+						<span class="green">old@debian</span><span class="two_s">:~$&nbsp;cd folder_name</span> <br>
+					</code>
+				</p>
+			</div>
+
+						<p>	<span class="two">Абсолютный путь</span></p>
+						<p>
+							Начинается с корневого каталога и проходит через все каталоги от корневого до желаемого. <br>
+							Абсолютный путь способен перенести из любой точки в любую точку.
+						</p>
+									<div class="block">
+										<p>
+											<code class="code_style">
+												<span class="green">old@debian</span><span class="two_s">:~$&nbsp;cd /usr/bin</span>
+											</code>
+										</p>
+									</div>
+						<p>	<span class="two">Относительный путь</span></p>
+						<p>
+							Начинается с текущего каталога и переносит на каталог ниже или выше.
+						</p>
+									<div class="block">
+										<p>
+											<code class="code_style">
+												<span class="green">old@debian</span><span class="two_s">:<b>/usr/bin</b>$&nbsp;cd ..</span> <span class="comment">// на каталог ниже.</span> <br>
+												<span class="green">old@debian</span><span class="two_s">:<b>/usr</b>$&nbsp;cd ./bin</span> <span class="comment">// на каталог выше.</span> <br>
+											</code>
+										</p>
+									</div>
+
+						<p>	<span class="two">Сокращения:</span></p>
+										<div class="block">
+											<p>
+												<code class="code_style">
+													<span class="green">old@debian</span><span class="two_s">:~$&nbsp;cd</span> <span class="comment">// сменить текущий каталог на домашний</span> <br>
+													<span class="green">old@debian</span><span class="two_s">:~$&nbsp;cd - </span> <span class="comment">// сменить на предыдущий каталог.</span> <br>
+												</code>
+											</p>
+										</div>
+
+				<!-- <div class="block_bottom_con">
+					<p class="p_small">
+						<span class="four">Примечание:</span> <br>
+					</p>
+				</div> -->
+		</div>
+
+
+
+		<div id="pwd" class="d-none">
+					<p><span class="one">pwd</span></p>
+					<p>Вывод имени текущего каталога.</p>
+
+					<div class="block">
+						<p>
+							<code class="code_style">
+								<span class="green">old@debian</span><span class="two_s">:~$&nbsp;pwd</span> <br>
+								<span class="three">/home/old</span>
+							</code>
+						</p>
+					</div>
+		</div>
+
+
+		<div id="file" class="d-none">
+					<p><span class="one">file</span></p>
+					<p>Вывод информации о типе данных файла.</p>
+
+					<div class="block">
+						<p>
+							<code class="code_style">
+								<span class="green">old@debian</span><span class="two_s">:~$&nbsp;file <i>name_file</i></span> <br>
+								<span class="three">/home/old</span>
+							</code>
+						</p>
+					</div>
+					<p>
+						<span class="two">Use:</span> <br>- Проверка на безопасность.
+					</p>
+		</div>
+
+
+		<div id="mkdir" class="d-none">
+					<p><span class="one">mkdir</span></p>
+					<!-- <p>Хотя Linux поддерживает длинные имена файлов с пробелами и знаками пун-
+	ктуации, старайтесь не использовать в именах файлов другие знаки пунктуации,
+	кроме точки, дефиса и подчеркивания. Также не используйте пробелы в именах
+	файлов. Наличие пробелов в именах файлов осложняет решение многих задач
+	командной строки — вы это увидите в главе 7. Если необходимо отделить друг
+	от друга слова в имени файла, используйте символы подчеркивания. Потом вы
+	не раз скажете себе спасибо за это.</p> -->
+
+					<div class="block">
+						<p>
+							<code class="code_style">
+								<span class="green">old@debian</span><span class="two_s">:~$&nbsp;pwd</span> <br>
+								<span class="three">/home/old</span>
+							</code>
+						</p>
+					</div>
+		</div>
+
+</div>
+
+
+
+
+
+
+
+
+<!-- NETWORKING . NETWORKING . NETWORKING . NETWORKING . NETWORKING . NETWORKING -->
+<div>
+		<div id="ping_host" class="d-none">
+					<p><span class="one">ping host</span></p>
+					<p>.........</p>
+		</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+                                                                     <!-- Second row -->
+<!-- *****************************************************************************************************************************************************
+***************************************************************************************************************************************************** -->
+
+<!-- PROCESSES . PROCESSES . PROCESSES . PROCESSES . PROCESSES . PROCESSES . PROCESSES -->
+<div>
+		<div id="ps" class="d-none">
+					<p><span class="one">ps</span></p>
+					<p>.........</p>
+		</div>
+</div>
+
+
+<!-- SISTEM INFO . SISTEM INFO . SISTEM INFO . SISTEM INFO . SISTEM INFO . SISTEM INFO  -->
+<div>
+		<div id="date" class="d-none">
+				<div class="block_3"><p><span class="one">date</span></p><p><a href="https://linux-faq.ru/page/komanda-date" class="link">https://linux-faq.ru</a></p></div>
+				<p>
+					- Выводит текущие время и дату. <br>
+					- Перезаписывает системное время.
+				</p>
+				<div class="block">
+					<p>
+						<code class="code_style">
+							<span class="green">old@debian</span><span class="two_s">:~$&nbsp;date</span> <br>
+							<span class="three">Thu 02 Jun 2022 01:07:23 PM EEST</span>
+						</code>
+					</p>
+				</div>
+		</div>
+
+
+		<div id="cal" class="d-none">
+				<div class="block_3"><p><span class="one">cal</span></p><p><a href="#" class="link"></a></p></div>
+				<p>
+					- Выводит календар текущего месяца. <br>
+				</p>
+				<div class="block">
+					<p>
+						<code class="code_style">
+							<span class="green">old@debian</span><span class="two_s">:~$&nbsp;cal</span> <br>
+							<span class="three">
+								&nbsp;&nbsp; June 2022 <br>
+												Su Mo Tu We Th Fr Sa<br>
+		          	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp; 1 &nbsp;2&nbsp;  3&nbsp; 4<br>
+		 					  &nbsp;5&nbsp; 6&nbsp; 7&nbsp; 8&nbsp; 9&nbsp;10&nbsp;11<br>
+								12 13 14 15 16 17 18<br>
+								19 20 21 22 23 24 25<br>
+								26 27 28 29 30  </span>
+						</code>
+					</p>
+				</div>
+				<div class="block_bottom_con">
+					<p class="p_small">
+						<span class="four">Примечание:</span> <br>
+						В Debian Bullseye не предустановленна. <br>
+					<a href="https://installati.one/debian/11/ncal/" class="link">https://installati.one</a>
+					</p>
+				</div>
+		</div>
+
+
+
+		<div id="free" class="d-none">
+				<div class="block_3"><p><span class="one">free</span></p><p><a href="#" class="link"></a></p></div>
+				<p>
+					- Выводит информации об объеме пространства на дисках.
+				</p>
+				<div class="block">
+					<p>
+						<code class="code_style">
+							<span class="green">old@debian</span><span class="two_s">:~$&nbsp;free</span> <br>
+							<span class="three_small">
+							 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;	total  &nbsp;&nbsp;  used   &nbsp;&nbsp;  free  &nbsp;&nbsp;  shared &nbsp;&nbsp; buff/cache  &nbsp;&nbsp;available <br>
+								Mem:  &nbsp; 3909096  &nbsp;1744852      923708  &nbsp;332864  &nbsp;&nbsp;  1240536  &nbsp;&nbsp;&nbsp;&nbsp;  1593752 <br>
+								Swap: &nbsp;999420  &nbsp;   659580  &nbsp;339840
+							</span>
+						</code>
+					</p>
+				</div>
+				<span class="two">Syntax Discribe</span>
+				<p>
+					<span class="output">total</span> - Вся память которая имеется
+				</p>
+		</div>
+
+
+
+		<div id="df" class="d-none">
+				<div class="block_3"><p><span class="one">df</span></p><p><a href="#" class="link"></a></p></div>
+				<p>
+					- Выводит информации об объеме пространства на дисках. <br>
+				</p>
+				<div class="block">
+					<p>
+						<code class="code_style">
+							<span class="green">old@debian</span><span class="two_s">:~$&nbsp;df</span> <br>
+							<span class="three">
+								df: /run/user/1000/doc: Operation not permitted<br>
+								Filesystem &nbsp;&nbsp;     1K-blocks  &nbsp;&nbsp;&nbsp;&nbsp; Used Available Use% Mounted on<br>
+								udev &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1931580  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 0 &nbsp; 1931580  &nbsp; 0% /dev<br>
+								tmpfs &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 390912  &nbsp;&nbsp;&nbsp;&nbsp;  1376  &nbsp;&nbsp;  389536  &nbsp; 1% /run<br>
+								/dev/sda2 &nbsp;&nbsp;&nbsp; 226126372  &nbsp;75839448 138727500  &nbsp;36% /<br>
+								tmpfs &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1954548  &nbsp;&nbsp;&nbsp;&nbsp;  4704 &nbsp;  1949844  &nbsp;  1% /dev/shm<br>
+								tmpfs &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5120  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    4  &nbsp;&nbsp;&nbsp;&nbsp;  5116  &nbsp; 1% /run/lock<br>
+								/dev/sda1 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 523248  &nbsp;&nbsp;&nbsp; 43804  &nbsp;&nbsp;  479444 &nbsp;  9% /boot/efi<br>
+								tmpfs &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 390908  &nbsp;&nbsp;&nbsp;&nbsp;  2484  &nbsp;&nbsp;  388424  &nbsp; 1% /run/user<br>
+						</code>
+					</p>
+				</div>
+		</div>
+</div>
+
+
+
+
+<!-- COMPRESSING . COMPRESSING . COMPRESSING . COMPRESSING . COMPRESSING . COMPRESSING -->
+<div>
+	<div id="tar" class="d-none">
+				<p><span class="one">tar</span></p>
+				<p>Create archive and extract the archive files.</p>
+				<span class="two">Syntax</span>
+				<div class="block">
+					<p>
+						<code class="code_style">
+							<span class="two_s">tar</span> <span class="green_two">[options]</span> <span class="one_little">[file.tar]</span> <span class="test">[file to be archived]</span>
+						</code>
+					</p>
+				</div>
+				<span class="two">Options</span>
+				<div class="block">
+					<p>
+						<code class="code_style">
+							<span class="two_s">-с</span> <span class="simple_text">Creates archive</span><br>
+							<span class="two_s">-x</span> <span class="simple_text">Extract the archive </span><br>
+							<span class="two_s">-f</span> <span class="simple_text">The name of the archive</span><br>
+							<span class="two_s">-t</span> <span class="simple_text">Forms information about the contents of the archive</span><br>
+							<span class="two_s">-v</span> <span class="simple_text">Output information about the process</span>
+						</code>
+					</p>
+				</div>
+				<span class="two">Examples</span>
+				<div class="block">
+					<p>
+						<code class="code_style">
+							<span class="green_two">old@debian</span><span class="two_s">:~$&nbsp;tar -cvf file.tar file</span><br>
+							<span class="comment">// Creation of the archive and output of execution information.</span><br><br>
+
+							<span class="green_two">old@debian</span><span class="two_s">:~$&nbsp;tar -xvf file.tar</span><br>
+							<span class="comment">// Extract the archive and output of execution information.</span><br><br>
+
+							<span class="green_two">old@debian</span><span class="two_s">:~$&nbsp;tar -tvf file.tar</span><br>
+							<span class="comment">// Output information about the contents of the archive.</span>
+						</code>
+					</p>
+				</div>
+				<span class="two">Description</span>
+				<p>Build-in archive.</p><br>
+
+				<span class="two">Links</span><br>
+				<a href="https://www.geeksforgeeks.org/tar-command-linux-examples/" class="link">www.geeksforgeeks.org</a>
+	</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+																																			<!-- Third row  -->
+<!-- *****************************************************************************************************************************************************
+***************************************************************************************************************************************************** -->
+
+<!-- PERMISSIONS . PERMISSIONS . PERMISSIONS . PERMISSIONS . PERMISSIONS . PERMISSIONS -->
+<div>
+		<div id="chmod" class="d-none">
+					<p><span class="one">chmod</span></p>
+					<p>.........</p>
+		</div>
+</div>
+
+
+
+<!-- SOME OTHER . SOME OTHER . SOME OTHER . SOME OTHER . SOME OTHER . SOME OTHER . SOME OTHER -->
+<div>
+		<div id="grep" class="d-none">
+					<p><span class="one">grep</span></p>
+					<p>.........</p>
+		</div>
+</div>
+
+
+
+
+<a class="left" href="../man.html">&#11144;</a>
+
+
+<footer>
+		<ul class="list_footer foo">
+			<li><a class="icon" href="../info.html">&#128712;</a></li>
+		</ul>
+
+		<ul class="list_footer plas foo_2">
+			<li><a class="icon_2" href="linux_com_en.html"><span class="purple">EN</span></a></li>
+			<li><a class="icon_2" href="linux_com_ua.html">UA</a></li>
+			<li><a class="icon_2" href="linux_com_ru.html">RU</a></li>
+		</ul>
+</footer>
+</div>
+
+
+	<!-- &nbsp; &lt;  &gt; + -->
+	<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js"></script>
+	<script type="text/javascript" src="fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+	<link rel="stylesheet" type="text/css" href="fancybox/jquery.fancybox-1.3.4.css" media="screen" />
+	<script type="text/javascript">
+	jQuery(document).ready(function() {
+		jQuery(".fancybox").fancybox();
+	});
+	</script>
+
+
+<!-- Output in window -->
+	<script>
+	var triggerTabList = [].slice.call(document.querySelectorAll('.show_popup'))
+	triggerTabList.forEach(function(triggerEl) {
+		triggerEl.addEventListener('click', function(e) {
+			e.preventDefault();
+
+			var tab = $(this).attr('href');
+			$("#show_info .info").html($(`#${tab}`).html());
+
+			let el = document.getElementById('show_info');
+			printText(el);
+
+		});
+
+	});
+
+	function printText(el) {
+		let letterTimeout = 5
+		let text = el.innerHTML
+		let i = 1
+		let print__fn = function() {
+			if (i <= text.length) {
+				el.innerHTML = text.substr(0, i);
+				setTimeout(arguments.callee, letterTimeout);
+			}
+			i++;
+		}
+		print__fn() // init
+	};
+	</script>
+
+
+
+	<!-- 	<script>
+	$("#show_info").hide();
+
+	var triggerTabList = [].slice.call(document.querySelectorAll('.show_popup'))
+	triggerTabList.forEach(function(triggerEl) {
+		triggerEl.addEventListener('click', function(e) {
+			e.preventDefault();
+
+	$("#show_info").hide("fast");
+			var tab = $(this).attr('href');
+			$("#show_info .info").html($(`#${tab}`).html());
+			$("#show_info").show("fast");
+		});
+
+	});
+
+
+		document.querySelector('.close').addEventListener('click', function(e) {
+			e.preventDefault();
+	$("#show_info").hide("fast");
+
+		});
+	</script> -->
+</body>
+
+</html>

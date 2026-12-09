@@ -1,0 +1,117 @@
+
+
+body {background-color: #05080D;margin: 0px; padding: 0px}
+footer *{font-family: "Source Code Pro", monospace;}
+.foo {font-size: 30px; font-weight: bold; float: left;  position: fixed; bottom: 20px; left: calc(1vw + 10px);}
+.foo_2 {font-size: 12px; font-weight: bold; float: left;  position: fixed; bottom: 20px; right: calc(1vw + 500px);}
+
+p {color: #DED3CC; font-size: 12px; margin-top: 0; font-style: monospace; letter-spacing: 0.4px; margin-bottom: 5px;}
+.p_small {color: #DED3CC; font-size: 12px; margin-top: 0; font-style: monospace; letter-spacing: 0.4px; margin-bottom: 5px;}
+a {color: #03e2ff; font-size: 11px; font-weight: bold; text-decoration: none; letter-spacing: 0px;}
+a:hover {color: #fc49f6;}
+ul {padding-left: 0px; margin-top: 0px; margin-bottom: 1px;}
+.ul_left {margin: 8px 0px 0px 20px;}
+li {list-style: none; line-height: 1.3; letter-spacing: 0.5px; position: relative; font-family: sans-serif;}
+ul.list_footer {display:flex;gap: 30px}
+ul.list_footer.plas {display:flex;gap: 10px !important;}
+ul.list_footer a {font-size: 12px}
+ul.list_footer a.icon{font-size: 30px; font-weight: 500}
+ul.list_footer a.icon_2{font-size: 15px; font-weight: 500}
+i {color: white}
+b {color: #ea88fb;}
+
+.main {width: calc(75% - 100px);padding: 0px 20px;}
+/* .main{width: 100%; box-sizing: border-box;} */
+
+/* FONT */
+.code_style	{background: #000000; color: #ea88fb; font-family: "Source Code Pro", monospace; font-weight: bold;}
+
+
+
+.line {color: white; text-align: center;}
+.one {color: #fbff03; font-size: 13px; font-weight: bold;}
+.one_little {color: #fbff03; font-size: 11px; font-weight: bold;}
+.two {color: #03e2ff; font-size: 12px; font-weight: bold;}
+.two_s {color: #03e2ff; font-size: 11px; font-family:  monospace;}
+.three {color: #fc49f6; font-family: monospace; font-size: 11px;}
+.three_small {color: #fc49f6; font-family: monospace; font-size: 10px;}
+.four {color: #49fc9d; font-size: 13px;}
+.five {color: #ea88fb;; font-weight: bold; background-color: black;}
+.six {color: #ff7d03; font-weight: bold; font-style: monospace;}
+.eight {color: #59fc30; font-family:  monospace; text-align: center; display: block;}
+.red {color: #f71111; font-family:  monospace; text-align: center;}
+.green {color: #59fc30; font-size: 11px; font-family:  monospace; text-align: center;}
+.green_two {color: #1EEC52; font-size: 11px; font-family:  monospace; text-align: center; padding-bottom: 0px;}
+.test {color: #339966; font-size: 11px; font-weight: bold;}
+.subhead{color: #03e2ff; font-size: 14px;}
+.comment {color: rgba(158, 158, 158, 0.78); font-size: 10px; letter-spacing: 0.4px;}
+.output {color: #4caf50}
+.content {color: #03E2FF; font-size: 14px; font-weight: 200; font-family:  monospace;}
+.simple_text {color: #DED3CC; font-size: 11px; font-weight: bold;}
+.link{color: #03e2ff; font-size: 11px; font-family:  monospace; letter-spacing: 0.5px;}
+.purple {color: #fc49f6; font-weight: bold; font-size: 15px}
+
+
+.block_1 {margin-right: 10px;}
+.block{background-color: #05080D; padding: 5px 0px 5px 5px; margin-bottom: 20px;}
+.block > p:last-child {margin-bottom: 0px;}
+.block_3 {display: grid; grid-template-columns: 1fr 1fr;}
+.block_33 {display: grid; grid-template-columns: 1fr 1fr 1fr;}
+.block_bottom_con {position: fixed; bottom: 20px; margin-right: 25px;}
+
+
+.up {font-size: 30px; float: right; position: fixed; bottom: 10px; right: calc(25vw + 35px);}
+
+
+.list_code {color: white; font-size: 13px; margin-top: 0; margin-bottom: 0px; font-style: monospace;}
+
+
+/*show block info*/
+#show_info{
+  position: fixed;
+  top: 0;
+	bottom: 0px;
+    width: 25%;
+    right: 0;
+    text-align: left;
+    border: 0px;
+    color: #03e2ff;
+    margin: 19px;
+		background-color: #243035;
+		padding: 20px;
+}
+
+.d-none{visibility: hidden;}
+
+
+@media screen and (max-width: 1111px) {
+
+	#show_info{
+		width: 35%
+	}
+	.block_33{
+		max-width: 65%;
+		grid-template-columns: 1fr
+	}
+
+}
+
+@media screen and (max-width: 765px) {
+	#show_info {
+    width: calc(100vw - 38px);
+    position: relative;
+    box-sizing: border-box;
+    height: 200px;
+    overflow: auto;
+    resize: none;
+		position: sticky;
+top: 0;
+z-index: 100;
+}
+
+	.block_33{
+		max-width: 100%;
+		grid-template-columns: 1fr
+	}
+
+}

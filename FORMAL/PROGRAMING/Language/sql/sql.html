@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>SQL</title>
+	<link href="../man.css" rel="stylesheet" type="text/css">
+</head>
+
+
+<body>
+
+		<div id="show_info">
+			<div class="info"></div>
+		</div>
+
+
+			<div class="main">
+				<h2 class="line">SQL</h2>
+
+
+<!-- First row -->
+			<div class="block_33">
+
+					<div class="block_1">
+					  <p class="p-0"><a href="#" class="white_head">GENERAL</a></p>
+							<ul class="list_code">
+								<li> <a href="Links" class="content show_popup">Links</a></li>
+								<li> <a href="Description" class="content show_popup">Description</a></li>
+								<li> <a href="Technical_info" class="content show_popup">Technical info</a></li>
+						 </ul><br><br>
+
+						 <p class="p-0"><a href="#" class="white_head">START</a></p>
+ 							<ul class="list_code">
+								<li> <a href="Debian_11_install_MariaDB" class="content show_popup">Debian 11 install MariaDB</a></li>
+ 						 </ul><br><br>
+					</div>
+
+
+
+<!-- Second row -->
+					<div>
+						<p class="p-0"><a href="#" class="white_head">COMMANDS</a></p>
+						 <ul class="list_code">
+								<li> <a href="guide.html" class="link" target="_blank">Guide</a></li>
+						</ul><br><br>
+
+
+						<!-- <p><a href="#" class="white_head">222222222222</a></p>
+						 <ul class="list_code">
+								<li> <a href="#" class="content show_popup">#</a> - </li>
+						</ul><br><br>> -->
+					</div>
+
+
+
+
+<!-- Third row  -->
+					<div>
+						<p class="p-0"><a href="#" class="white_head">DATA TYPES</a></p>
+						<ul class="list_code">
+								<li> <a href="String" class="content show_popup">String</a></li>
+					 </ul><br><br>
+
+
+					  <!-- <p><a href="#" class="white_head">3333333333333</a></p>
+						 <ul class="list_code">
+								<li> <a href="#" class="content show_popup">#</a> - </li>
+						</ul><br><br> -->
+					</div>
+
+			</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+																																			<!-- First row -->
+<!-- *****************************************************************************************************************************************************
+***************************************************************************************************************************************************** -->
+<div>
+ <!-- GENERAL . GENERAL . GENERAL . GENERAL . GENERAL . GENERAL -->
+ <div>
+				<div id="Links" class="d-none">
+					<p class="p-0"><span class="one">Links</span></p>
+					<p>
+						<a href="https://dev.mysql.com/" class="link">dev.mysql.com</a> - Official Doc<br>
+						<a href="https://www.w3schools.com/sql/default.asp" class="link">www.w3schools.com</a> - Manual<br>
+						<a href="https://help.ubuntu.ru/wiki/mysql" class="link">help.ubuntu.ru</a> - Doc Ubuntu<br>
+						<a href="https://meliorem.ru/category/backend/mysql/" class="link">meliorem.ru</a><br>
+						<a href="http://moonexcel.com.ua/%D1%83%D1%80%D0%BE%D0%BA%D0%B8-sql_ru" class="link">moonexcel.com.ua</a><br>
+						<a href="https://phpdelusions.net/mysqli" class="link">phpdelusions.net</a> - Mysqli<br>
+						<a href="https://phpdelusions.net/pdo" class="link">phpdelusions.net</a> - PDO<br>
+						<a href="http://phpfaq.ru/pdo" class="link">phpfaq.ru</a> - PDO<br>
+						<a href="https://tproger.ru/translations/sql-recap/" class="link">tproger.ru</a><br>
+						<a href="https://habr.com/ru/post/564390/" class="link">habr.com</a><br>
+						<a href="" class="link">-</a><br>
+					</p>
+				</div>
+
+
+				<div id="Description" class="d-none">
+					<p><span class="one">Description</span></p>
+					<p>
+						  <span class="two_s">SQL</span> <i>Structured query language - Язык структурированных запросов</i> <br>
+							Используется для управления реляцонными базами данных.
+					</p>
+				</div>
+
+
+				<div id="Technical_info" class="d-none">
+					<p><span class="one">Technical info</span></p>
+					<div class="block">
+						<p class="p-0">
+							<code class="code_style">
+								<span class="six">Конфигурация сервера</span> <span class="four">/etc/mysql/my.cnf.</span>
+							</code>
+						</p>
+					</div>
+				</div>
+ </div>
+
+
+
+
+ <!-- START . START . START . START . START . START . START . START . START . START -->
+ <div>
+			 <div id="Debian_11_install_MariaDB" class="d-none">
+						<p class="p-0"><span class="one">Debian 11 install MariaDB</span></p>
+						<a href="https://www.linuxcapable.com/ru/%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D1%8C-%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-mariadb-10-8-%D0%BD%D0%B0-Debian-11-Bullseye/" class="link">www.linuxcapable.com</a><br>
+						<div class="block">
+		          <p class="p-0">
+		            <code class="code_style">
+									<span class="six">Update</span><br>
+		            	sudo apt update && sudo apt upgrade -y<br><br>
+									<span class="six">Install dependencies</span><br>
+									sudo apt-get install curl software-properties-common dirmngr ca-certificates apt-transport-https -y <br><br>
+									<span class="comment">// MariaDB недоступна в Debian 11 Bullseye, но ее можно импортировать с помощью bash-скрипта MariaDB</span><br>
+									<span class="six">Import</span><br>
+									curl -LsS https://downloads.mariadb.com/MariaDB/mariadb_repo_setup | sudo bash -s -- --mariadb-server-version=10.8 <br><br>
+									<span class="comment">// Если команда не работает, установить пакет curl.</span><br>
+									<span class="six">Install package curl</span><br>
+									sudo apt install curl -y <br><br>
+									<span class="six">Update</span><br>
+									sudo apt update <br><br>
+									<span class="six">Install MariaDB</span><br>
+									sudo apt install mariadb-server mariadb-client -y <br>
+		            </code>
+		          </p>
+	          </div>
+				</div>
+ </div>
+</div>
+
+
+
+
+
+
+
+																																			<!-- Second row -->
+<!-- *****************************************************************************************************************************************************
+***************************************************************************************************************************************************** -->
+<!-- COMMANDS . COMMANDS. COMMANDS . COMMANDS . COMMANDS . COMMANDS . COMMANDS -->
+		<div id="Guide" class="d-none">
+			<p><span class="one">Guide</span></p>
+		</div>
+
+
+
+
+
+
+
+
+																																			<!-- Third row  -->
+<!-- *****************************************************************************************************************************************************
+***************************************************************************************************************************************************** -->
+<!-- DATA TYPES . DATA TYPES . DATA TYPES . DATA TYPES . DATA TYPES . DATA TYPES .  -->
+<div>
+			<div id="String" class="d-none">
+					 <div class="block_3"><p class="p-0"><span class="one">String</span></p><p><a href="https://www.w3schools.com/sql/sql_datatypes.asp" class="link">www.w3schools.com</a></p></div>
+					 <span class="six">CHAR</span><p>- Строка фиксированой длины. <br>- Может содержать буквы, цифры, спец. символы. <br>- Размер в символах от 0 - 255. <br> <span class="four">Use:</span> Когда строки имеют одинаковую длину (например, аббревиатуры состояний).</p>
+					 <span class="six">VARCHAR</span><p>- Строка переменной длины. <br>- Может содержать буквы, цифры, спец. символы. <br>- Размер в символах от 0 - 65535. <br> <span class="four">Use:</span> Когда строки имеют разную длину.<br> </p>
+					 <span class="six">MEDIUMTEXT</span><p>- Может содержать буквы, цифры, спец. символы. <br>- Размер в символах от 0 - 16,777,215. <br> <span class="four">Use:</span> Для хранения еле. писем, XML док.<br> </p>
+					 <span class="six">LONGTEXT</span><p>- Может содержать буквы, цифры, спец. символы. <br>- Размер в символах от 0 - 4,294,967,295. <br> <span class="four">Use:</span> Для хранения еле. писем, XML док.<br> </p>
+
+					 <span class="two">Commands</span>
+					 <div class="block">
+						 <p class="p-0">
+							 <code class="code_style">
+								 character set
+							 </code>
+						</p>
+					 </div>
+
+					 <span class="two">Syntax</span>
+					 <div class="block">
+						 <p class="p-0">
+							 <code class="code_style">
+								 VARCHAR (20) character set latinl;
+							 </code>
+						</p>
+					 </div>
+			 </div>
+</div>
+
+<a class="left" href="../man.html">&#11144;</a>
+
+
+
+	<footer>
+			<ul class="list_footer foo">
+				<li><a class="icon" href="../skills.html">&#10700;</a></li>
+				<li><a class="icon" href="../info.html">&#128712;</a></li>
+				<li><a class="icon" href="../terminology.html">&#8734;</a></li>
+				<li><a class="" target="_blank" href="anki.html">ANKI</a></li>
+			</ul>
+	</footer>
+			</div>
+
+
+
+	<!-- &nbsp; &lt;  &gt; + -->
+	<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js"></script>
+	<script type="text/javascript" src="fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+	<link rel="stylesheet" type="text/css" href="fancybox/jquery.fancybox-1.3.4.css" media="screen" />
+	<script type="text/javascript">
+	jQuery(document).ready(function() {
+		jQuery(".fancybox").fancybox();
+	});
+	</script>
+
+
+<!-- Output in window -->
+<script>
+var triggerTabList = [].slice.call(document.querySelectorAll('.show_popup'))
+triggerTabList.forEach(function(triggerEl) {
+	triggerEl.addEventListener('click', function(e) {
+		e.preventDefault();
+
+		var tab = $(this).attr('href');
+		$("#show_info .info").html($(`#${tab}`).html());
+
+		let el = document.getElementById('show_info');
+
+		var tab = $(this).attr('href');
+		$("#show_info .info").html($(`#${tab}`).html());
+
+	});
+
+});
+
+// function printText(el) {
+// 	let letterTimeout = 5
+// 	let text = el.innerHTML
+// 	let i = 1
+// 	let print__fn = function() {
+// 		if (i <= text.length) {
+// 			el.innerHTML = text.substr(0, i);
+// 			setTimeout(arguments.callee, letterTimeout);
+// 		}
+// 		i++;
+// 	}
+// 	print__fn() // init
+// };
+</script>
+
+
+
+<!-- 	<script>
+$("#show_info").hide();
+
+var triggerTabList = [].slice.call(document.querySelectorAll('.show_popup'))
+triggerTabList.forEach(function(triggerEl) {
+	triggerEl.addEventListener('click', function(e) {
+		e.preventDefault();
+
+$("#show_info").hide("fast");
+		var tab = $(this).attr('href');
+		$("#show_info .info").html($(`#${tab}`).html());
+		$("#show_info").show("fast");
+	});
+
+});
+
+
+	document.querySelector('.close').addEventListener('click', function(e) {
+		e.preventDefault();
+$("#show_info").hide("fast");
+
+	});
+</script> -->
+</body>
+
+</html>

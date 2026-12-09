@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>FORMAL/OS_ARCHITECTURE/Sysytem_Instalation</title>
+	<link href="../../../../man.css" rel="stylesheet" type="text/css">
+	<link href="../code_style.css" rel="stylesheet" type="text/css">
+</head>
+
+
+<body class="new_style">
+<div class="new_block_row">
+		<div id="show_info" class="resized transparent">
+			<div class="info"></div>
+		</div>
+
+		<div class="main_resized_v3 width-mc">
+				<div class="main_resized_v3 width-mc">
+						<p>
+              <span class="nav_0">QFORMAL / OS ARCHITECTURE / Sysytem Instalation / W</span><br>
+              ├── <span class="nav_1">Preparation</span> <br>
+	            │ &nbsp; ├── <a href="Distributions" class="content show_popup">Distributions</a> <br>
+              │ &nbsp; ├── <a href="USB_creation" class="content show_popup">USB creation</a> <br>
+							│ &nbsp; ├── <a href="qwerty" class="content show_popup">Backup</a> <br>
+							│ &nbsp; └── <a href="BIOS" class="content show_popup">Settings BIOS/UEFI</a> <br>
+							├── <span class="nav_1">Installation Process</span> <br>
+							│ &nbsp; ├── <a href="Link" class="content show_popup">Link</a> <br>
+							│ &nbsp; ├── <a href="Partition_disk" class="content show_popup">Partition disk</a> <br>
+							│ &nbsp; └── <a href="Installing_the_bootloader" class="content show_popup">Installing the bootloader</a> <br>
+							└── <span class="nav_1">After Installation Steps</span> <br>
+							 &nbsp; &nbsp; └── <a href="System_Optimization" class="content show_popup">System Optimization</a> <br>
+							</p>
+			   </div>
+		</div>
+</div>
+
+
+
+
+
+<div> <!-- Preparation -->
+	<div id="Distributions" class="d-none">
+			<p><span class="one"><span class="comment">Preparation</span> / Distributions</span></p>
+			<p><span class="content">Downloads</span><br class="mar_">
+				<span class="content_3">Windows 10</span> - <a href="https://www.microsoft.com/uk-ua/software-download/windows10ISO" class="link" target="_blank">www.microsoft.com</a><br>
+			</p><br>
+	</div>
+
+
+	<div id="USB_creation" class="d-none">
+			<p><span class="one"><span class="comment">Preparation</span> / USB creation</span></p>
+			<p><span class="content">Ventoy</span><br class="mar_">
+				• <span class="content_3">Dowloads</span> - <a href="https://www.ventoy.net/en/download.html" class="link" target="_blank">www.ventoy.net</a> <br class="mar_">
+				• <span class="content_3">Unzip the archive</span> - <span class="content_5">tar -xzf ventoy-*.linux.tar.gz</span> <br class="mar_">
+				• <span class="content_3">Permissions</span> - VentoyGUI.x86_64 / Properties / Permissions / Execute: ✅ Allow executing file as  program <br class="mar_">
+				• <span class="content_3">Run</span> - <span class="content_5">./VentoyGUI.x86_64</span> <br class="mar_">
+			</p>
+	</div>
+
+	<div id="BIOS" class="d-none">
+			<p><span class="one"><span class="comment">Preparation</span> / Settings BIOS/UEFI</span></p>
+	</div>
+</div>
+
+
+<div> <!-- Installation Process -->
+	<div id="Link" class="d-none">
+			<p><span class="one"><span class="comment">Installation Process</span> / Starting the Installation</span></p>
+	</div>
+	<div id="Partition_disk" class="d-none">
+			<p><span class="one"><span class="comment">Installation Process</span> / Partition_disk</span></p>
+	</div>
+
+
+	<div id="Installing_the_bootloader" class="d-none">
+			<p><span class="content">Installing the bootloader</span><br class="mar_">
+
+			</p>
+	</div>
+</div>
+
+
+
+
+<div> <!-- After Installation Steps -->
+	<div id="System_Optimization" class="d-none">
+			<p><span class="one"><span class="comment">After Installation Steps</span> / System Optimization</span></p>
+			<p>
+				• <span class="content_3">News and interests</span> - Turn off <br><br>
+				• <span class="content_3">Search</span> - Show search icon <br><br>
+				• <span class="content_3">Startup</span> - Start / Settings / Apps / Startup <br class="mar_">
+				&nbsp; - Microsoft Edge <br>
+				&nbsp; - Microsoft OneDrive <br><br>
+				• <span class="content_3">Delete</span> - Win + I → Apps → Apps & features → Microsoft<br class="mar_">
+				&nbsp; - OneDrive <br>
+				&nbsp; - Cortana <br>
+				&nbsp; - Xbox Console Companion <br>
+				&nbsp; - Xbox Live <br>
+				&nbsp; - Copilot <br>
+				&nbsp; - Microsofs 365 Copilot <br><br>
+				• <span class="content_3">services.msc</span> - Startup type: choose Disabled <br class="mar_">
+				&nbsp; - Print Spooler <br>
+				&nbsp; - Windows Error Reporting Service <br>
+				&nbsp; - Touch Keyboard and Handwriting Panel <br>
+				&nbsp; - Bluetooth Audio Gateway Service <br>
+				&nbsp; - Bluetooth Support Service<br>
+				&nbsp; - Bluetooth User Support Service<br>
+				&nbsp; - Secondary Logon <br>
+				&nbsp; - Dolby DAX2 API Service <br>
+				&nbsp; - Geolocation Service <br><br>
+				• <span class="content_3">Turn Windows features on or off</span> - Search → Turn Windows features on or off <br class="mar_">
+				- Internet Explorer 11 <br>
+				- Microsoft Print to PDF <br><br>
+				• <span class="content_3">Visual effects</span> <br class="mar_">
+				&nbsp; - Win + R → sysdm.cpl → Advanced → In the Performance block → click Settings <br>
+				&nbsp; &nbsp; - Animate windows when minimizing and maximizing (collapse animation) <br>
+				&nbsp; &nbsp; - Animate controls and elements inside windows <br>
+				&nbsp; &nbsp; - Fade or slide menus into view <br>
+				&nbsp; &nbsp; - Fade out menu items after clicking <br>
+				&nbsp; &nbsp; - Fade/slide tooltips <br>
+				&nbsp; &nbsp; - Show shadows under windows <br>
+				&nbsp; &nbsp; - Show shadows under mouse pointer <br>
+				&nbsp; &nbsp; - Show thumbnails instead of icons (if maximum performance is required) <br>
+				&nbsp; &nbsp; - Smooth edges of screen fonts (makes the text ugly) <br> <br>
+				&nbsp; &nbsp; Or choose a ready-made mode: Adjust for best performance <br><br>
+				• <span class="content_3">Personalization</span> - Settings → Personalization → Colore → Transparency effects → Off <br><br>
+				• <span class="content_3">PowerShell</span> - Run as administrator <br class="mar_">
+				&nbsp; - winget uninstall "Phone Link"
+			</p>
+	</div>
+</div>
+
+
+
+
+
+<div> <!-- QWERTY -->
+	<div id="qwerty" class="d-none">
+			<p><span class="one"><span class="comment">QWERTY</span> / qwerty</span></p>
+			<p>qwerty</p>
+	</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<div>
+			<div id="LINK" class="d-none">
+					<p><span class="one">LINK</span></p>
+						<p class="pm-0"><span class="two_s">QWERTY</span></p>
+						<div class="block_two">
+							<p class="pm-0">
+								<a href="qwerty" class="link" target="_blank">qwertu</a><br>
+							</p>
+						</div>
+			</div>
+	</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+			<footer>
+					<ul class="list_footer foo">
+						<li><a class="icon" href="../skills.html">&#10700;</a></li>
+						<li><a class="icon" href="../../info.html">&#128712;</a></li>
+						<li><a class="icon content show_popup" href="note">&#128458;</a></li>
+						<li><a class="icon" href="anki.html" target="_blank" href="anki.html">&#9398;</a></li>
+						<li><a class="icon content show_popup" href="LINK">&#9409;</a></li>
+					</ul>
+			</footer>
+
+
+<!-- &nbsp; &lt; &gt; -->
+<a class="left" href="../../man.html">&#11144;</a>
+			</div>
+
+
+
+			<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js"></script>
+			<script type="text/javascript" src="fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+			<link rel="stylesheet" type="text/css" href="fancybox/jquery.fancybox-1.3.4.css" media="screen" />
+			<script type="text/javascript">
+			jQuery(document).ready(function() {
+				jQuery(".fancybox").fancybox();
+			});
+			</script>
+
+
+		<!-- Output in window -->
+			<script>
+			var triggerTabList = [].slice.call(document.querySelectorAll('.show_popup'))
+			triggerTabList.forEach(function(triggerEl) {
+				triggerEl.addEventListener('click', function(e) {
+					e.preventDefault();
+
+					var tab = $(this).attr('href');
+					$("#show_info .info").html($(`#${tab}`).html());
+
+					let el = document.getElementById('show_info');
+
+					var tab = $(this).attr('href');
+					$("#show_info .info").html($(`#${tab}`).html());
+
+				});
+
+			});
+
+			// function printText(el) {
+			// 	let letterTimeout = 5
+			// 	let text = el.innerHTML
+			// 	let i = 1
+			// 	let print__fn = function() {
+			// 		if (i <= text.length) {
+			// 			el.innerHTML = text.substr(0, i);
+			// 			setTimeout(arguments.callee, letterTimeout);
+			// 		}
+			// 		i++;
+			// 	}
+			// 	print__fn() // init
+			// };
+			</script>
+
+
+
+			<!-- 	<script>
+			$("#show_info").hide();
+
+			var triggerTabList = [].slice.call(document.querySelectorAll('.show_popup'))
+			triggerTabList.forEach(function(triggerEl) {
+				triggerEl.addEventListener('click', function(e) {
+					e.preventDefault();
+
+			$("#show_info").hide("fast");
+					var tab = $(this).attr('href');
+					$("#show_info .info").html($(`#${tab}`).html());
+					$("#show_info").show("fast");
+				});
+
+			});
+
+
+				document.querySelector('.close').addEventListener('click', function(e) {
+					e.preventDefault();
+			$("#show_info").hide("fast");
+
+				});
+			</script> -->
+
+</body>
+
+</html>

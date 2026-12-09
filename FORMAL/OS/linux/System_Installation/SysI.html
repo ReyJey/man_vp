@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>FORMAL/OS_ARCHITECTURE/Sysytem_Instalation</title>
+	<link href="../../../../man.css" rel="stylesheet" type="text/css">
+	<link href="../code_style.css" rel="stylesheet" type="text/css">
+</head>
+
+
+<body class="new_style">
+<div class="new_block_row">
+		<div id="show_info" class="resized transparent">
+			<div class="info"></div>
+		</div>
+
+		<div class="main_resized_v3 width-mc">
+				<div class="main_resized_v3 width-mc">
+						<p>
+              <span class="nav_0">FORMAL / OS ARCHITECTURE / Sysytem Instalation / L</span><br>
+              ├── <span class="nav_1">Preparation</span> <br>
+	            │ &nbsp; ├── <a href="Distributions" class="content show_popup">Distributions</a> <br>
+              │ &nbsp; ├── <a href="USB_creation" class="content show_popup">USB creation</a> <br>
+							│ &nbsp; ├── <a href="qwerty" class="content show_popup">Backup</a> <br>
+							│ &nbsp; └── <a href="BIOS" class="content show_popup">Settings BIOS/UEFI</a> <br>
+							├── <span class="nav_1">Installation Process</span> <br>
+							│ &nbsp; ├── <a href="Link" class="content show_popup">Link</a> <br>
+							│ &nbsp; ├── <a href="Partition_disk" class="content show_popup">Partition disk</a> <br>
+							│ &nbsp; └── <a href="Installing_the_bootloader" class="content show_popup">Installing the bootloader</a> <br>
+							├── <span class="nav_1">After Installation Steps</span> <br>
+							</p>
+			   </div>
+		</div>
+</div>
+
+
+
+
+
+<div> <!-- Preparation -->
+	<div id="Distributions" class="d-none">
+			<p><span class="one"><span class="comment">Preparation</span> / Distributions</span></p>
+			<p><span class="content">Downloads</span><br class="mar_">
+				<span class="content_3">Dedian</span> - <a href="https://www.debian.org/distrib/" class="link" target="_blank">https://www.debian.org/distrib/</a><br>
+			</p><br>
+
+			<p><span class="content">Checksum verification</span><br class="mar_">
+				<span class="content_5">sha256sum debian-version.iso</span><br>
+			</p>
+	</div>
+
+
+	<div id="USB_creation" class="d-none">
+			<p><span class="one"><span class="comment">Preparation</span> / USB creation</span></p>
+			<p><span class="content">dd</span><br class="mar_">
+				<span class="content_3">Find USB device</span><br>
+				<span class="content_5">lsblk</span><br><br>
+				<span class="content_3">Unmount USB</span><br>
+				<span class="content_5">sudo umount /dev/sdb*</span><br><br>
+				<span class="content_3">Burn ISO</span><br>
+				<span class="content_5">sudo dd if=/home/user/Dowloads/debian-version.iso of=/dev/sdb bs=4M status=progress</span><br><br>
+				<span class="content_3">Safely removing USB</span><br>
+				<span class="content_5">sudo eject /dev/sdb</span>
+			</p>
+	</div>
+
+	<div id="BIOS" class="d-none">
+			<p><span class="one"><span class="comment">Preparation</span> / Settings BIOS/UEFI</span></p>
+			<p><span class="content">Enter BIOS/UEFI</span><br class="mar_">
+				F2, F10, F12, Del, Esc.<br><br>
+				<span class="content_3">Change download order</span><br>
+				Menu BIOS/UEFI - Section: Boot or Boot Priority.<br>
+				Set USB drive as the first boot device <br>
+				To be displayed as "USB", "Removable Device", or USB manufacturer's name
+			</p>
+			<p><span class="content">Launching the boot menu</span><br class="mar_">
+				F9, F12, F11, Esc. <br><br>
+			</p>
+			<p><span class="content">Hardware</span><br class="mar_">
+				<span class="content_3">ThinkPad X260</span><br>
+				• Boot Menu - F12
+			</p>
+	</div>
+</div>
+
+
+<div> <!-- Installation Process -->
+	<div id="Link" class="d-none">
+			<p><span class="one"><span class="comment">Installation Process</span> / Starting the Installation</span></p>
+			<p><a href="https://www.debian.org/releases/stable/installmanual" class="link" target="_blank">www.debian.org</a> - Official Debian Installation Guide<br></p>
+	</div>
+	<div id="Partition_disk" class="d-none">
+			<p><span class="one"><span class="comment">Installation Process</span> / Partition_disk</span></p>
+			<p><span class="content">Manual</span><br class="mar_">
+				<span class="content_3">Recommended section structure</span><br>
+				EFI-розділ (для UEFI-систем):<br>
+				• Розмір: 100–500 МБ.<br>
+				• Файлова система: FAT32.<br>
+				• Точка монтування: /boot/efi.<br><br>
+				Кореневий розділ (/):<br>
+				• Розмір: 10–20 ГБ (або більше для додаткових програм).<br>
+				• Файлова система: ext4 (або btrfs/xfs).<br><br>
+				Розділ підкачки (swap):<br>
+				• Розмір: 1–2x розмір RAM (наприклад, 4 ГБ для 4 ГБ RAM) або 2–4 ГБ для сучасних систем.<br>
+				• Тип: swap area.<br><br>
+				Домашній розділ (/home) (опціонально):<br>
+				• Розмір: залишок вільного простору.<br>
+				• Файлова система: ext4.<br>
+				• Використовується для особистих файлів користувачів.<br><br><br>
+
+				<span class="content_3">Step by Step</span><br>
+				1. Manual <br>
+				2. FREE SPACE - Create a new partition - Size - Primary - Done <span class="comment"> # /</span> <br>
+				3. FREE SPACE - Create a new partition - Size - Logical - Use as: swap - Done <span class="comment"> # swap</span> <br>
+				4. FREE SPACE - Create a new partition - Size - Logical - Done <span class="comment"> # /home</span>
+			</p>
+	</div>
+
+
+	<div id="Installing_the_bootloader" class="d-none">
+			<p><span class="content">Installing the bootloader</span><br class="mar_">
+				Dual boot setup
+			</p>
+	</div>
+</div>
+
+
+
+
+
+<div> <!-- QWERTY -->
+	<div id="qwerty" class="d-none">
+			<p><span class="one"><span class="comment">QWERTY</span> / qwerty</span></p>
+			<p>qwerty</p>
+	</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<div>
+			<div id="LINK" class="d-none">
+					<p><span class="one">LINK</span></p>
+						<p class="pm-0"><span class="two_s">QWERTY</span></p>
+						<div class="block_two">
+							<p class="pm-0">
+								<a href="qwerty" class="link" target="_blank">qwertu</a><br>
+							</p>
+						</div>
+			</div>
+	</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+			<footer>
+					<ul class="list_footer foo">
+						<li><a class="icon" href="../skills.html">&#10700;</a></li>
+						<li><a class="icon" href="../../info.html">&#128712;</a></li>
+						<li><a class="icon content show_popup" href="note">&#128458;</a></li>
+						<li><a class="icon" href="anki.html" target="_blank" href="anki.html">&#9398;</a></li>
+						<li><a class="icon content show_popup" href="LINK">&#9409;</a></li>
+					</ul>
+			</footer>
+
+
+<!-- &nbsp; &lt; &gt; -->
+<a class="left" href="../../man.html">&#11144;</a>
+			</div>
+
+
+
+			<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js"></script>
+			<script type="text/javascript" src="fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+			<link rel="stylesheet" type="text/css" href="fancybox/jquery.fancybox-1.3.4.css" media="screen" />
+			<script type="text/javascript">
+			jQuery(document).ready(function() {
+				jQuery(".fancybox").fancybox();
+			});
+			</script>
+
+
+		<!-- Output in window -->
+			<script>
+			var triggerTabList = [].slice.call(document.querySelectorAll('.show_popup'))
+			triggerTabList.forEach(function(triggerEl) {
+				triggerEl.addEventListener('click', function(e) {
+					e.preventDefault();
+
+					var tab = $(this).attr('href');
+					$("#show_info .info").html($(`#${tab}`).html());
+
+					let el = document.getElementById('show_info');
+
+					var tab = $(this).attr('href');
+					$("#show_info .info").html($(`#${tab}`).html());
+
+				});
+
+			});
+
+			// function printText(el) {
+			// 	let letterTimeout = 5
+			// 	let text = el.innerHTML
+			// 	let i = 1
+			// 	let print__fn = function() {
+			// 		if (i <= text.length) {
+			// 			el.innerHTML = text.substr(0, i);
+			// 			setTimeout(arguments.callee, letterTimeout);
+			// 		}
+			// 		i++;
+			// 	}
+			// 	print__fn() // init
+			// };
+			</script>
+
+
+
+			<!-- 	<script>
+			$("#show_info").hide();
+
+			var triggerTabList = [].slice.call(document.querySelectorAll('.show_popup'))
+			triggerTabList.forEach(function(triggerEl) {
+				triggerEl.addEventListener('click', function(e) {
+					e.preventDefault();
+
+			$("#show_info").hide("fast");
+					var tab = $(this).attr('href');
+					$("#show_info .info").html($(`#${tab}`).html());
+					$("#show_info").show("fast");
+				});
+
+			});
+
+
+				document.querySelector('.close').addEventListener('click', function(e) {
+					e.preventDefault();
+			$("#show_info").hide("fast");
+
+				});
+			</script> -->
+
+</body>
+
+</html>
