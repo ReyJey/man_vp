@@ -1,5 +1,5 @@
 Learn
-http://google-gruyere.appspot.com/
+https://google-gruyere.appspot.com/
 Щоб зрозуміти XSS і XSRF, вам потрібно розуміти однакову політику походження, тому вам слід прочитати весь Посібник із безпеки браузера Google. Тоді прочитайте сторінки OWASP про XSS і XSRF. Для SQL Injection це повністю залежить від платформи бази даних. Найголовніше, що вам потрібно знати SQL, перш ніж ви зможете зрозуміти SQL Injection.
 https://wiki.owasp.org/index.php/Web_Application_Penetration_Testing
 https://book.hacktricks.xyz/pentesting-web/xss-cross-site-scripting
@@ -7,7 +7,7 @@ https://book.hacktricks.xyz/pentesting-web/xss-cross-site-scripting
 
 
 Генератор XSS
-http://websecurity.com.ua/xss_generator/
+https://websecurity.com.ua/xss_generator/
 
 
 Рсурси для тренування

@@ -60,7 +60,7 @@ sudo snap install emacs --classic
    - Переконайтеся, що ви виконали `sudo apt install snapd`.
    - Якщо пакет недоступний, перевірте, чи увімкнено репозиторій `main` у `/etc/apt/sources.list`. Наприклад:
      ```bash
-     deb http://deb.debian.org/debian bookworm main
+     deb https://deb.debian.org/debian bookworm main
      ```
 
 2. **Проблеми з доступом до Snap-пакетів**:

@@ -52,7 +52,7 @@ URL-параметри можуть використовуватися для р
 
 🔹 **Приклад уразливого URL:**
 ```
-https://example.com/login?redirect=http://evil.com
+https://example.com/login?redirect=https://evil.com
 ```
 🔹 **Атака:** жертву можуть змусити перейти за цим посиланням, думаючи, що це безпечний сайт.
 
@@ -106,7 +106,7 @@ https://example.com/account?change=email&new=email@evil.com
 
 🔹 **Приклад уразливого URL:**
 ```
-https://example.com/fetch?url=http://169.254.169.254/latest/meta-data/
+https://example.com/fetch?url=https://169.254.169.254/latest/meta-data/
 ```
 🔹 **Атака:** може дати доступ до конфіденційних даних сервера (наприклад, AWS API keys).
 
@@ -220,7 +220,7 @@ URL-параметри можуть бути використані для ба�
 <a class="left" href="man.html">&#11144;</a>
 
 <!-- &nbsp; &lt;  &gt; -->
-	<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js"></script>
+	<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js"></script>
     <script type="text/javascript" src="../fancybox/jquery.fancybox-1.3.4.pack.js"></script>
     <link rel="stylesheet" type="text/css" href="../fancybox/jquery.fancybox-1.3.4.css" media="screen" />
 <script type="text/javascript">
